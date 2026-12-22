@@ -1,0 +1,917 @@
+[
+  {
+    "exerciseId": "EX000664",
+    "name": "Calf Raise",
+    "bodyParts": [
+      "Calves"
+    ],
+    "targetMuscles": [
+      "Gastrocnemius"
+    ],
+    "secondaryMuscles": [
+      "Soleus"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Isolation Push",
+    "forceType": "Push",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Set up and adjust the barbell to your height.",
+      "Align your body to target the gastrocnemius safely.",
+      "Lower the load under control, focusing on stretch mechanics.",
+      "Press or pull forcefully to return to the starting position."
+    ],
+    "tips": [
+      "Pause at bottom stretch and top squeeze",
+      "Keep your core braced throughout"
+    ],
+    "commonMistakes": [
+      "Bouncing weights quickly",
+      "Do not lock joints aggressively"
+    ],
+    "alternatives": [
+      "EX000665",
+      "EX000666",
+      "EX000667"
+    ],
+    "tags": [
+      "calves",
+      "barbell",
+      "isolation",
+      "lower_body",
+      "hypertrophy",
+      "strength",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX000665",
+    "name": "Single-Arm Barbell Calf Raise",
+    "bodyParts": [
+      "Calves"
+    ],
+    "targetMuscles": [
+      "Gastrocnemius"
+    ],
+    "secondaryMuscles": [
+      "Soleus"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Isolation Push",
+    "forceType": "Push",
+    "mechanic": "Isolation",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Set up and adjust the barbell to your height.",
+      "Align your body to target the gastrocnemius safely.",
+      "Lower the load under control, focusing on stretch mechanics.",
+      "Press or pull forcefully to return to the starting position."
+    ],
+    "tips": [
+      "Pause at bottom stretch and top squeeze",
+      "Keep your core braced throughout"
+    ],
+    "commonMistakes": [
+      "Bouncing weights quickly",
+      "Do not lock joints aggressively"
+    ],
+    "alternatives": [
+      "EX000664",
+      "EX000666",
+      "EX000667"
+    ],
+    "tags": [
+      "calves",
+      "barbell",
+      "isolation",
+      "lower_body",
+      "hypertrophy",
+      "strength",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX000666",
+    "name": "Alternating Barbell Calf Raise",
+    "bodyParts": [
+      "Calves"
+    ],
+    "targetMuscles": [
+      "Gastrocnemius"
+    ],
+    "secondaryMuscles": [
+      "Soleus"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Isolation Push",
+    "forceType": "Push",
+    "mechanic": "Isolation",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Set up and adjust the barbell to your height.",
+      "Align your body to target the gastrocnemius safely.",
+      "Lower the load under control, focusing on stretch mechanics.",
+      "Press or pull forcefully to return to the starting position."
+    ],
+    "tips": [
+      "Pause at bottom stretch and top squeeze",
+      "Keep your core braced throughout"
+    ],
+    "commonMistakes": [
+      "Bouncing weights quickly",
+      "Do not lock joints aggressively"
+    ],
+    "alternatives": [
+      "EX000664",
+      "EX000665",
+      "EX000667"
+    ],
+    "tags": [
+      "calves",
+      "barbell",
+      "isolation",
+      "lower_body",
+      "hypertrophy",
+      "strength",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX000667",
+    "name": "Tempo Barbell Calf Raise",
+    "bodyParts": [
+      "Calves"
+    ],
+    "targetMuscles": [
+      "Gastrocnemius"
+    ],
+    "secondaryMuscles": [
+      "Soleus"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Isolation Push",
+    "forceType": "Push",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Set up and adjust the barbell to your height.",
+      "Align your body to target the gastrocnemius safely.",
+      "Lower the load under control, focusing on stretch mechanics.",
+      "Press or pull forcefully to return to the starting position."
+    ],
+    "tips": [
+      "Pause at bottom stretch and top squeeze",
+      "Keep your core braced throughout"
+    ],
+    "commonMistakes": [
+      "Bouncing weights quickly",
+      "Do not lock joints aggressively"
+    ],
+    "alternatives": [
+      "EX000664",
+      "EX000665",
+      "EX000666"
+    ],
+    "tags": [
+      "calves",
+      "barbell",
+      "isolation",
+      "lower_body",
+      "hypertrophy",
+      "strength",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX000668",
+    "name": "Dumbbell Calf Raise",
+    "bodyParts": [
+      "Calves"
+    ],
+    "targetMuscles": [
+      "Gastrocnemius"
+    ],
+    "secondaryMuscles": [
+      "Soleus"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Isolation Push",
+    "forceType": "Push",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Set up and adjust the dumbbell to your height.",
+      "Align your body to target the gastrocnemius safely.",
+      "Lower the load under control, focusing on stretch mechanics.",
+      "Press or pull forcefully to return to the starting position."
+    ],
+    "tips": [
+      "Pause at bottom stretch and top squeeze",
+      "Keep your core braced throughout"
+    ],
+    "commonMistakes": [
+      "Bouncing weights quickly",
+      "Do not lock joints aggressively"
+    ],
+    "alternatives": [
+      "EX000664",
+      "EX000665",
+      "EX000666"
+    ],
+    "tags": [
+      "calves",
+      "dumbbell",
+      "isolation",
+      "lower_body",
+      "hypertrophy",
+      "strength",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX000669",
+    "name": "Single-Arm Dumbbell Calf Raise",
+    "bodyParts": [
+      "Calves"
+    ],
+    "targetMuscles": [
+      "Gastrocnemius"
+    ],
+    "secondaryMuscles": [
+      "Soleus"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Isolation Push",
+    "forceType": "Push",
+    "mechanic": "Isolation",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Set up and adjust the dumbbell to your height.",
+      "Align your body to target the gastrocnemius safely.",
+      "Lower the load under control, focusing on stretch mechanics.",
+      "Press or pull forcefully to return to the starting position."
+    ],
+    "tips": [
+      "Pause at bottom stretch and top squeeze",
+      "Keep your core braced throughout"
+    ],
+    "commonMistakes": [
+      "Bouncing weights quickly",
+      "Do not lock joints aggressively"
+    ],
+    "alternatives": [
+      "EX000664",
+      "EX000665",
+      "EX000666"
+    ],
+    "tags": [
+      "calves",
+      "dumbbell",
+      "isolation",
+      "lower_body",
+      "hypertrophy",
+      "strength",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX000670",
+    "name": "Alternating Dumbbell Calf Raise",
+    "bodyParts": [
+      "Calves"
+    ],
+    "targetMuscles": [
+      "Gastrocnemius"
+    ],
+    "secondaryMuscles": [
+      "Soleus"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Isolation Push",
+    "forceType": "Push",
+    "mechanic": "Isolation",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Set up and adjust the dumbbell to your height.",
+      "Align your body to target the gastrocnemius safely.",
+      "Lower the load under control, focusing on stretch mechanics.",
+      "Press or pull forcefully to return to the starting position."
+    ],
+    "tips": [
+      "Pause at bottom stretch and top squeeze",
+      "Keep your core braced throughout"
+    ],
+    "commonMistakes": [
+      "Bouncing weights quickly",
+      "Do not lock joints aggressively"
+    ],
+    "alternatives": [
+      "EX000664",
+      "EX000665",
+      "EX000666"
+    ],
+    "tags": [
+      "calves",
+      "dumbbell",
+      "isolation",
+      "lower_body",
+      "hypertrophy",
+      "strength",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX000671",
+    "name": "Tempo Dumbbell Calf Raise",
+    "bodyParts": [
+      "Calves"
+    ],
+    "targetMuscles": [
+      "Gastrocnemius"
+    ],
+    "secondaryMuscles": [
+      "Soleus"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Isolation Push",
+    "forceType": "Push",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Set up and adjust the dumbbell to your height.",
+      "Align your body to target the gastrocnemius safely.",
+      "Lower the load under control, focusing on stretch mechanics.",
+      "Press or pull forcefully to return to the starting position."
+    ],
+    "tips": [
+      "Pause at bottom stretch and top squeeze",
+      "Keep your core braced throughout"
+    ],
+    "commonMistakes": [
+      "Bouncing weights quickly",
+      "Do not lock joints aggressively"
+    ],
+    "alternatives": [
+      "EX000664",
+      "EX000665",
+      "EX000666"
+    ],
+    "tags": [
+      "calves",
+      "dumbbell",
+      "isolation",
+      "lower_body",
+      "hypertrophy",
+      "strength",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX000672",
+    "name": "Machine Calf Raise",
+    "bodyParts": [
+      "Calves"
+    ],
+    "targetMuscles": [
+      "Gastrocnemius"
+    ],
+    "secondaryMuscles": [
+      "Soleus"
+    ],
+    "equipments": [
+      "Machine"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Isolation Push",
+    "forceType": "Push",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Set up and adjust the machine to your height.",
+      "Align your body to target the gastrocnemius safely.",
+      "Lower the load under control, focusing on stretch mechanics.",
+      "Press or pull forcefully to return to the starting position."
+    ],
+    "tips": [
+      "Pause at bottom stretch and top squeeze",
+      "Keep your core braced throughout"
+    ],
+    "commonMistakes": [
+      "Bouncing weights quickly",
+      "Do not lock joints aggressively"
+    ],
+    "alternatives": [
+      "EX000664",
+      "EX000665",
+      "EX000666"
+    ],
+    "tags": [
+      "calves",
+      "machine",
+      "isolation",
+      "lower_body",
+      "hypertrophy",
+      "strength",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX000673",
+    "name": "Smith Machine Calf Raise",
+    "bodyParts": [
+      "Calves"
+    ],
+    "targetMuscles": [
+      "Gastrocnemius"
+    ],
+    "secondaryMuscles": [
+      "Soleus"
+    ],
+    "equipments": [
+      "Smith Machine"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Isolation Push",
+    "forceType": "Push",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Set up and adjust the smith machine to your height.",
+      "Align your body to target the gastrocnemius safely.",
+      "Lower the load under control, focusing on stretch mechanics.",
+      "Press or pull forcefully to return to the starting position."
+    ],
+    "tips": [
+      "Pause at bottom stretch and top squeeze",
+      "Keep your core braced throughout"
+    ],
+    "commonMistakes": [
+      "Bouncing weights quickly",
+      "Do not lock joints aggressively"
+    ],
+    "alternatives": [
+      "EX000664",
+      "EX000665",
+      "EX000666"
+    ],
+    "tags": [
+      "calves",
+      "smith machine",
+      "isolation",
+      "lower_body",
+      "hypertrophy",
+      "strength",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX000674",
+    "name": "Kettlebell Calf Raise",
+    "bodyParts": [
+      "Calves"
+    ],
+    "targetMuscles": [
+      "Gastrocnemius"
+    ],
+    "secondaryMuscles": [
+      "Soleus"
+    ],
+    "equipments": [
+      "Kettlebell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Isolation Push",
+    "forceType": "Push",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Set up and adjust the kettlebell to your height.",
+      "Align your body to target the gastrocnemius safely.",
+      "Lower the load under control, focusing on stretch mechanics.",
+      "Press or pull forcefully to return to the starting position."
+    ],
+    "tips": [
+      "Pause at bottom stretch and top squeeze",
+      "Keep your core braced throughout"
+    ],
+    "commonMistakes": [
+      "Bouncing weights quickly",
+      "Do not lock joints aggressively"
+    ],
+    "alternatives": [
+      "EX000664",
+      "EX000665",
+      "EX000666"
+    ],
+    "tags": [
+      "calves",
+      "kettlebell",
+      "isolation",
+      "lower_body",
+      "hypertrophy",
+      "strength",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX000675",
+    "name": "Single-Arm Kettlebell Calf Raise",
+    "bodyParts": [
+      "Calves"
+    ],
+    "targetMuscles": [
+      "Gastrocnemius"
+    ],
+    "secondaryMuscles": [
+      "Soleus"
+    ],
+    "equipments": [
+      "Kettlebell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Isolation Push",
+    "forceType": "Push",
+    "mechanic": "Isolation",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Set up and adjust the kettlebell to your height.",
+      "Align your body to target the gastrocnemius safely.",
+      "Lower the load under control, focusing on stretch mechanics.",
+      "Press or pull forcefully to return to the starting position."
+    ],
+    "tips": [
+      "Pause at bottom stretch and top squeeze",
+      "Keep your core braced throughout"
+    ],
+    "commonMistakes": [
+      "Bouncing weights quickly",
+      "Do not lock joints aggressively"
+    ],
+    "alternatives": [
+      "EX000664",
+      "EX000665",
+      "EX000666"
+    ],
+    "tags": [
+      "calves",
+      "kettlebell",
+      "isolation",
+      "lower_body",
+      "hypertrophy",
+      "strength",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX000676",
+    "name": "Alternating Kettlebell Calf Raise",
+    "bodyParts": [
+      "Calves"
+    ],
+    "targetMuscles": [
+      "Gastrocnemius"
+    ],
+    "secondaryMuscles": [
+      "Soleus"
+    ],
+    "equipments": [
+      "Kettlebell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Isolation Push",
+    "forceType": "Push",
+    "mechanic": "Isolation",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Set up and adjust the kettlebell to your height.",
+      "Align your body to target the gastrocnemius safely.",
+      "Lower the load under control, focusing on stretch mechanics.",
+      "Press or pull forcefully to return to the starting position."
+    ],
+    "tips": [
+      "Pause at bottom stretch and top squeeze",
+      "Keep your core braced throughout"
+    ],
+    "commonMistakes": [
+      "Bouncing weights quickly",
+      "Do not lock joints aggressively"
+    ],
+    "alternatives": [
+      "EX000664",
+      "EX000665",
+      "EX000666"
+    ],
+    "tags": [
+      "calves",
+      "kettlebell",
+      "isolation",
+      "lower_body",
+      "hypertrophy",
+      "strength",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX000677",
+    "name": "Tempo Kettlebell Calf Raise",
+    "bodyParts": [
+      "Calves"
+    ],
+    "targetMuscles": [
+      "Gastrocnemius"
+    ],
+    "secondaryMuscles": [
+      "Soleus"
+    ],
+    "equipments": [
+      "Kettlebell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Isolation Push",
+    "forceType": "Push",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Set up and adjust the kettlebell to your height.",
+      "Align your body to target the gastrocnemius safely.",
+      "Lower the load under control, focusing on stretch mechanics.",
+      "Press or pull forcefully to return to the starting position."
+    ],
+    "tips": [
+      "Pause at bottom stretch and top squeeze",
+      "Keep your core braced throughout"
+    ],
+    "commonMistakes": [
+      "Bouncing weights quickly",
+      "Do not lock joints aggressively"
+    ],
+    "alternatives": [
+      "EX000664",
+      "EX000665",
+      "EX000666"
+    ],
+    "tags": [
+      "calves",
+      "kettlebell",
+      "isolation",
+      "lower_body",
+      "hypertrophy",
+      "strength",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX000678",
+    "name": "Bodyweight Calf Raise",
+    "bodyParts": [
+      "Calves"
+    ],
+    "targetMuscles": [
+      "Gastrocnemius"
+    ],
+    "secondaryMuscles": [
+      "Soleus"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Isolation Push",
+    "forceType": "Push",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Set up and adjust the bodyweight to your height.",
+      "Align your body to target the gastrocnemius safely.",
+      "Lower the load under control, focusing on stretch mechanics.",
+      "Press or pull forcefully to return to the starting position."
+    ],
+    "tips": [
+      "Pause at bottom stretch and top squeeze",
+      "Keep your core braced throughout"
+    ],
+    "commonMistakes": [
+      "Bouncing weights quickly",
+      "Do not lock joints aggressively"
+    ],
+    "alternatives": [
+      "EX000664",
+      "EX000665",
+      "EX000666"
+    ],
+    "tags": [
+      "calves",
+      "bodyweight",
+      "isolation",
+      "lower_body",
+      "hypertrophy",
+      "strength",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Medium",
+      "spineLoad": "None",
+      "recommendedRest": 60
+    }
+  }
+]

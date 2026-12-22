@@ -1,0 +1,1632 @@
+[
+  {
+    "exerciseId": "EX_FULLBODY_001",
+    "name": "Burpee",
+    "bodyParts": [
+      "Full Body"
+    ],
+    "targetMuscles": [
+      "Full Body Power"
+    ],
+    "secondaryMuscles": [
+      "Chest",
+      "Core",
+      "Legs"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Full Body",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the burpee movement.",
+      "Engage your entire body, locking in your core and keeping your spine neutral.",
+      "Execute the complex lift/movement pattern cleanly, coordinating legs and upper body.",
+      "Control the weight back to the floor or starting position."
+    ],
+    "tips": [
+      "Prioritize form and safety over heavy weights.",
+      "Warm up thoroughly before performing full body explosive lifts."
+    ],
+    "commonMistakes": [
+      "Losing core tension mid-movement.",
+      "Using jerky movements rather than smooth, coordinated power."
+    ],
+    "alternatives": [],
+    "tags": [
+      "full_body",
+      "bodyweight",
+      "compound",
+      "power"
+    ],
+    "ai": {
+      "fatigueScore": 7,
+      "recoveryHours": 48,
+      "skillLevel": 2,
+      "jointStress": "Medium",
+      "spineLoad": "Medium",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_FULLBODY_002",
+    "name": "Burpee Pull-Up",
+    "bodyParts": [
+      "Full Body"
+    ],
+    "targetMuscles": [
+      "Full Body Power"
+    ],
+    "secondaryMuscles": [
+      "Back",
+      "Chest",
+      "Core",
+      "Legs"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Advanced",
+    "exerciseType": "Compound",
+    "movementPattern": "Full Body",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the burpee pull-up movement.",
+      "Engage your entire body, locking in your core and keeping your spine neutral.",
+      "Execute the complex lift/movement pattern cleanly, coordinating legs and upper body.",
+      "Control the weight back to the floor or starting position."
+    ],
+    "tips": [
+      "Prioritize form and safety over heavy weights.",
+      "Warm up thoroughly before performing full body explosive lifts."
+    ],
+    "commonMistakes": [
+      "Losing core tension mid-movement.",
+      "Using jerky movements rather than smooth, coordinated power."
+    ],
+    "alternatives": [],
+    "tags": [
+      "full_body",
+      "bodyweight",
+      "compound",
+      "power"
+    ],
+    "ai": {
+      "fatigueScore": 9,
+      "recoveryHours": 72,
+      "skillLevel": 3,
+      "jointStress": "High",
+      "spineLoad": "Medium",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_FULLBODY_003",
+    "name": "Man Maker",
+    "bodyParts": [
+      "Full Body"
+    ],
+    "targetMuscles": [
+      "Full Body Power"
+    ],
+    "secondaryMuscles": [
+      "Back",
+      "Chest",
+      "Shoulders",
+      "Legs"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Advanced",
+    "exerciseType": "Compound",
+    "movementPattern": "Full Body",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the man maker movement.",
+      "Engage your entire body, locking in your core and keeping your spine neutral.",
+      "Execute the complex lift/movement pattern cleanly, coordinating legs and upper body.",
+      "Control the weight back to the floor or starting position."
+    ],
+    "tips": [
+      "Prioritize form and safety over heavy weights.",
+      "Warm up thoroughly before performing full body explosive lifts."
+    ],
+    "commonMistakes": [
+      "Losing core tension mid-movement.",
+      "Using jerky movements rather than smooth, coordinated power."
+    ],
+    "alternatives": [],
+    "tags": [
+      "full_body",
+      "dumbbell",
+      "compound",
+      "power"
+    ],
+    "ai": {
+      "fatigueScore": 9,
+      "recoveryHours": 72,
+      "skillLevel": 3,
+      "jointStress": "High",
+      "spineLoad": "Medium",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_FULLBODY_004",
+    "name": "Devil Press",
+    "bodyParts": [
+      "Full Body"
+    ],
+    "targetMuscles": [
+      "Full Body Power"
+    ],
+    "secondaryMuscles": [
+      "Shoulders",
+      "Chest",
+      "Back",
+      "Legs"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Advanced",
+    "exerciseType": "Compound",
+    "movementPattern": "Full Body",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the devil press movement.",
+      "Engage your entire body, locking in your core and keeping your spine neutral.",
+      "Execute the complex lift/movement pattern cleanly, coordinating legs and upper body.",
+      "Control the weight back to the floor or starting position."
+    ],
+    "tips": [
+      "Prioritize form and safety over heavy weights.",
+      "Warm up thoroughly before performing full body explosive lifts."
+    ],
+    "commonMistakes": [
+      "Losing core tension mid-movement.",
+      "Using jerky movements rather than smooth, coordinated power."
+    ],
+    "alternatives": [],
+    "tags": [
+      "full_body",
+      "dumbbell",
+      "compound",
+      "power"
+    ],
+    "ai": {
+      "fatigueScore": 9,
+      "recoveryHours": 72,
+      "skillLevel": 3,
+      "jointStress": "High",
+      "spineLoad": "Medium",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_FULLBODY_005",
+    "name": "Thruster",
+    "bodyParts": [
+      "Full Body"
+    ],
+    "targetMuscles": [
+      "Full Body Power"
+    ],
+    "secondaryMuscles": [
+      "Quadriceps",
+      "Shoulders",
+      "Triceps"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Full Body",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand holding weights in the front-rack position, feet shoulder-width apart.",
+      "Lower into a full front squat, keeping your torso as upright as possible.",
+      "Explosively drive back up to standing, transferring force into an overhead shoulder press.",
+      "Lower the weights back to your shoulders and immediately begin the next rep."
+    ],
+    "tips": [
+      "Prioritize form and safety over heavy weights.",
+      "Warm up thoroughly before performing full body explosive lifts."
+    ],
+    "commonMistakes": [
+      "Losing core tension mid-movement.",
+      "Using jerky movements rather than smooth, coordinated power."
+    ],
+    "alternatives": [],
+    "tags": [
+      "full_body",
+      "barbell",
+      "compound",
+      "power"
+    ],
+    "ai": {
+      "fatigueScore": 7,
+      "recoveryHours": 48,
+      "skillLevel": 2,
+      "jointStress": "Medium",
+      "spineLoad": "High",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_FULLBODY_006",
+    "name": "Single-Arm Dumbbell Thruster",
+    "bodyParts": [
+      "Full Body"
+    ],
+    "targetMuscles": [
+      "Full Body Power"
+    ],
+    "secondaryMuscles": [
+      "Quadriceps",
+      "Shoulders",
+      "Triceps"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Full Body",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand holding weights in the front-rack position, feet shoulder-width apart.",
+      "Lower into a full front squat, keeping your torso as upright as possible.",
+      "Explosively drive back up to standing, transferring force into an overhead shoulder press.",
+      "Lower the weights back to your shoulders and immediately begin the next rep."
+    ],
+    "tips": [
+      "Prioritize form and safety over heavy weights.",
+      "Warm up thoroughly before performing full body explosive lifts."
+    ],
+    "commonMistakes": [
+      "Losing core tension mid-movement.",
+      "Using jerky movements rather than smooth, coordinated power."
+    ],
+    "alternatives": [],
+    "tags": [
+      "full_body",
+      "dumbbell",
+      "compound",
+      "power"
+    ],
+    "ai": {
+      "fatigueScore": 7,
+      "recoveryHours": 48,
+      "skillLevel": 2,
+      "jointStress": "Medium",
+      "spineLoad": "High",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_FULLBODY_007",
+    "name": "Barbell Thruster",
+    "bodyParts": [
+      "Full Body"
+    ],
+    "targetMuscles": [
+      "Full Body Power"
+    ],
+    "secondaryMuscles": [
+      "Quadriceps",
+      "Shoulders",
+      "Triceps"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Full Body",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand holding weights in the front-rack position, feet shoulder-width apart.",
+      "Lower into a full front squat, keeping your torso as upright as possible.",
+      "Explosively drive back up to standing, transferring force into an overhead shoulder press.",
+      "Lower the weights back to your shoulders and immediately begin the next rep."
+    ],
+    "tips": [
+      "Prioritize form and safety over heavy weights.",
+      "Warm up thoroughly before performing full body explosive lifts."
+    ],
+    "commonMistakes": [
+      "Losing core tension mid-movement.",
+      "Using jerky movements rather than smooth, coordinated power."
+    ],
+    "alternatives": [],
+    "tags": [
+      "full_body",
+      "barbell",
+      "compound",
+      "power"
+    ],
+    "ai": {
+      "fatigueScore": 7,
+      "recoveryHours": 48,
+      "skillLevel": 2,
+      "jointStress": "Medium",
+      "spineLoad": "High",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_FULLBODY_008",
+    "name": "Kettlebell Thruster",
+    "bodyParts": [
+      "Full Body"
+    ],
+    "targetMuscles": [
+      "Full Body Power"
+    ],
+    "secondaryMuscles": [
+      "Quadriceps",
+      "Shoulders",
+      "Triceps"
+    ],
+    "equipments": [
+      "Other"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Full Body",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand holding weights in the front-rack position, feet shoulder-width apart.",
+      "Lower into a full front squat, keeping your torso as upright as possible.",
+      "Explosively drive back up to standing, transferring force into an overhead shoulder press.",
+      "Lower the weights back to your shoulders and immediately begin the next rep."
+    ],
+    "tips": [
+      "Prioritize form and safety over heavy weights.",
+      "Warm up thoroughly before performing full body explosive lifts."
+    ],
+    "commonMistakes": [
+      "Losing core tension mid-movement.",
+      "Using jerky movements rather than smooth, coordinated power."
+    ],
+    "alternatives": [],
+    "tags": [
+      "full_body",
+      "other",
+      "compound",
+      "power"
+    ],
+    "ai": {
+      "fatigueScore": 7,
+      "recoveryHours": 48,
+      "skillLevel": 2,
+      "jointStress": "Medium",
+      "spineLoad": "High",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_FULLBODY_009",
+    "name": "Clean",
+    "bodyParts": [
+      "Full Body"
+    ],
+    "targetMuscles": [
+      "Full Body Power"
+    ],
+    "secondaryMuscles": [
+      "Hamstrings",
+      "Quadriceps",
+      "Glutes",
+      "Upper Back"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Advanced",
+    "exerciseType": "Compound",
+    "movementPattern": "Olympic Lift",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand over the bar with feet hip-width apart. Grip the bar slightly wider than shoulder-width.",
+      "Deadlift the bar up, keeping it close to your shins.",
+      "Extend your hips and knees explosively, shrugging your shoulders to pull the bar upward.",
+      "Drop under the bar, catching it on your shoulders (front rack), and stand up from the squat."
+    ],
+    "tips": [
+      "Prioritize form and safety over heavy weights.",
+      "Warm up thoroughly before performing full body explosive lifts."
+    ],
+    "commonMistakes": [
+      "Losing core tension mid-movement.",
+      "Using jerky movements rather than smooth, coordinated power."
+    ],
+    "alternatives": [],
+    "tags": [
+      "full_body",
+      "barbell",
+      "compound",
+      "power"
+    ],
+    "ai": {
+      "fatigueScore": 9,
+      "recoveryHours": 72,
+      "skillLevel": 3,
+      "jointStress": "High",
+      "spineLoad": "High",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_FULLBODY_010",
+    "name": "Hang Clean",
+    "bodyParts": [
+      "Full Body"
+    ],
+    "targetMuscles": [
+      "Full Body Power"
+    ],
+    "secondaryMuscles": [
+      "Hamstrings",
+      "Glutes",
+      "Upper Back"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Advanced",
+    "exerciseType": "Compound",
+    "movementPattern": "Olympic Lift",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand over the bar with feet hip-width apart. Grip the bar slightly wider than shoulder-width.",
+      "Deadlift the bar up, keeping it close to your shins.",
+      "Extend your hips and knees explosively, shrugging your shoulders to pull the bar upward.",
+      "Drop under the bar, catching it on your shoulders (front rack), and stand up from the squat."
+    ],
+    "tips": [
+      "Prioritize form and safety over heavy weights.",
+      "Warm up thoroughly before performing full body explosive lifts."
+    ],
+    "commonMistakes": [
+      "Losing core tension mid-movement.",
+      "Using jerky movements rather than smooth, coordinated power."
+    ],
+    "alternatives": [],
+    "tags": [
+      "full_body",
+      "barbell",
+      "compound",
+      "power"
+    ],
+    "ai": {
+      "fatigueScore": 9,
+      "recoveryHours": 72,
+      "skillLevel": 3,
+      "jointStress": "High",
+      "spineLoad": "High",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_FULLBODY_011",
+    "name": "Power Clean",
+    "bodyParts": [
+      "Full Body"
+    ],
+    "targetMuscles": [
+      "Full Body Power"
+    ],
+    "secondaryMuscles": [
+      "Hamstrings",
+      "Glutes",
+      "Upper Back"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Olympic Lift",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand over the bar with feet hip-width apart. Grip the bar slightly wider than shoulder-width.",
+      "Deadlift the bar up, keeping it close to your shins.",
+      "Extend your hips and knees explosively, shrugging your shoulders to pull the bar upward.",
+      "Drop under the bar, catching it on your shoulders (front rack), and stand up from the squat."
+    ],
+    "tips": [
+      "Prioritize form and safety over heavy weights.",
+      "Warm up thoroughly before performing full body explosive lifts."
+    ],
+    "commonMistakes": [
+      "Losing core tension mid-movement.",
+      "Using jerky movements rather than smooth, coordinated power."
+    ],
+    "alternatives": [],
+    "tags": [
+      "full_body",
+      "barbell",
+      "compound",
+      "power"
+    ],
+    "ai": {
+      "fatigueScore": 7,
+      "recoveryHours": 48,
+      "skillLevel": 2,
+      "jointStress": "Medium",
+      "spineLoad": "High",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_FULLBODY_012",
+    "name": "Muscle Clean",
+    "bodyParts": [
+      "Full Body"
+    ],
+    "targetMuscles": [
+      "Full Body Power"
+    ],
+    "secondaryMuscles": [
+      "Hamstrings",
+      "Glutes",
+      "Upper Back",
+      "Biceps"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Olympic Lift",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand over the bar with feet hip-width apart. Grip the bar slightly wider than shoulder-width.",
+      "Deadlift the bar up, keeping it close to your shins.",
+      "Extend your hips and knees explosively, shrugging your shoulders to pull the bar upward.",
+      "Drop under the bar, catching it on your shoulders (front rack), and stand up from the squat."
+    ],
+    "tips": [
+      "Prioritize form and safety over heavy weights.",
+      "Warm up thoroughly before performing full body explosive lifts."
+    ],
+    "commonMistakes": [
+      "Losing core tension mid-movement.",
+      "Using jerky movements rather than smooth, coordinated power."
+    ],
+    "alternatives": [],
+    "tags": [
+      "full_body",
+      "barbell",
+      "compound",
+      "power"
+    ],
+    "ai": {
+      "fatigueScore": 7,
+      "recoveryHours": 48,
+      "skillLevel": 2,
+      "jointStress": "Medium",
+      "spineLoad": "High",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_FULLBODY_013",
+    "name": "Clean and Jerk",
+    "bodyParts": [
+      "Full Body"
+    ],
+    "targetMuscles": [
+      "Full Body Power"
+    ],
+    "secondaryMuscles": [
+      "Legs",
+      "Shoulders",
+      "Upper Back"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Advanced",
+    "exerciseType": "Compound",
+    "movementPattern": "Olympic Lift",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand over the bar with feet hip-width apart. Grip the bar slightly wider than shoulder-width.",
+      "Deadlift the bar up, keeping it close to your shins.",
+      "Extend your hips and knees explosively, shrugging your shoulders to pull the bar upward.",
+      "Drop under the bar, catching it on your shoulders (front rack), and stand up from the squat."
+    ],
+    "tips": [
+      "Prioritize form and safety over heavy weights.",
+      "Warm up thoroughly before performing full body explosive lifts."
+    ],
+    "commonMistakes": [
+      "Losing core tension mid-movement.",
+      "Using jerky movements rather than smooth, coordinated power."
+    ],
+    "alternatives": [],
+    "tags": [
+      "full_body",
+      "barbell",
+      "compound",
+      "power"
+    ],
+    "ai": {
+      "fatigueScore": 9,
+      "recoveryHours": 72,
+      "skillLevel": 3,
+      "jointStress": "High",
+      "spineLoad": "High",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_FULLBODY_014",
+    "name": "Power Clean and Jerk",
+    "bodyParts": [
+      "Full Body"
+    ],
+    "targetMuscles": [
+      "Full Body Power"
+    ],
+    "secondaryMuscles": [
+      "Legs",
+      "Shoulders",
+      "Upper Back"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Advanced",
+    "exerciseType": "Compound",
+    "movementPattern": "Olympic Lift",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand over the bar with feet hip-width apart. Grip the bar slightly wider than shoulder-width.",
+      "Deadlift the bar up, keeping it close to your shins.",
+      "Extend your hips and knees explosively, shrugging your shoulders to pull the bar upward.",
+      "Drop under the bar, catching it on your shoulders (front rack), and stand up from the squat."
+    ],
+    "tips": [
+      "Prioritize form and safety over heavy weights.",
+      "Warm up thoroughly before performing full body explosive lifts."
+    ],
+    "commonMistakes": [
+      "Losing core tension mid-movement.",
+      "Using jerky movements rather than smooth, coordinated power."
+    ],
+    "alternatives": [],
+    "tags": [
+      "full_body",
+      "barbell",
+      "compound",
+      "power"
+    ],
+    "ai": {
+      "fatigueScore": 9,
+      "recoveryHours": 72,
+      "skillLevel": 3,
+      "jointStress": "High",
+      "spineLoad": "High",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_FULLBODY_015",
+    "name": "Snatch",
+    "bodyParts": [
+      "Full Body"
+    ],
+    "targetMuscles": [
+      "Full Body Power"
+    ],
+    "secondaryMuscles": [
+      "Legs",
+      "Shoulders",
+      "Upper Back",
+      "Core"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Advanced",
+    "exerciseType": "Compound",
+    "movementPattern": "Olympic Lift",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the snatch movement.",
+      "Engage your entire body, locking in your core and keeping your spine neutral.",
+      "Execute the complex lift/movement pattern cleanly, coordinating legs and upper body.",
+      "Control the weight back to the floor or starting position."
+    ],
+    "tips": [
+      "Prioritize form and safety over heavy weights.",
+      "Warm up thoroughly before performing full body explosive lifts."
+    ],
+    "commonMistakes": [
+      "Losing core tension mid-movement.",
+      "Using jerky movements rather than smooth, coordinated power."
+    ],
+    "alternatives": [],
+    "tags": [
+      "full_body",
+      "barbell",
+      "compound",
+      "power"
+    ],
+    "ai": {
+      "fatigueScore": 9,
+      "recoveryHours": 72,
+      "skillLevel": 3,
+      "jointStress": "High",
+      "spineLoad": "High",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_FULLBODY_016",
+    "name": "Power Snatch",
+    "bodyParts": [
+      "Full Body"
+    ],
+    "targetMuscles": [
+      "Full Body Power"
+    ],
+    "secondaryMuscles": [
+      "Legs",
+      "Shoulders",
+      "Upper Back",
+      "Core"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Advanced",
+    "exerciseType": "Compound",
+    "movementPattern": "Olympic Lift",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the power snatch movement.",
+      "Engage your entire body, locking in your core and keeping your spine neutral.",
+      "Execute the complex lift/movement pattern cleanly, coordinating legs and upper body.",
+      "Control the weight back to the floor or starting position."
+    ],
+    "tips": [
+      "Prioritize form and safety over heavy weights.",
+      "Warm up thoroughly before performing full body explosive lifts."
+    ],
+    "commonMistakes": [
+      "Losing core tension mid-movement.",
+      "Using jerky movements rather than smooth, coordinated power."
+    ],
+    "alternatives": [],
+    "tags": [
+      "full_body",
+      "barbell",
+      "compound",
+      "power"
+    ],
+    "ai": {
+      "fatigueScore": 9,
+      "recoveryHours": 72,
+      "skillLevel": 3,
+      "jointStress": "High",
+      "spineLoad": "High",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_FULLBODY_017",
+    "name": "Hang Power Snatch",
+    "bodyParts": [
+      "Full Body"
+    ],
+    "targetMuscles": [
+      "Full Body Power"
+    ],
+    "secondaryMuscles": [
+      "Legs",
+      "Shoulders",
+      "Upper Back",
+      "Core"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Advanced",
+    "exerciseType": "Compound",
+    "movementPattern": "Olympic Lift",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the hang power snatch movement.",
+      "Engage your entire body, locking in your core and keeping your spine neutral.",
+      "Execute the complex lift/movement pattern cleanly, coordinating legs and upper body.",
+      "Control the weight back to the floor or starting position."
+    ],
+    "tips": [
+      "Prioritize form and safety over heavy weights.",
+      "Warm up thoroughly before performing full body explosive lifts."
+    ],
+    "commonMistakes": [
+      "Losing core tension mid-movement.",
+      "Using jerky movements rather than smooth, coordinated power."
+    ],
+    "alternatives": [],
+    "tags": [
+      "full_body",
+      "barbell",
+      "compound",
+      "power"
+    ],
+    "ai": {
+      "fatigueScore": 9,
+      "recoveryHours": 72,
+      "skillLevel": 3,
+      "jointStress": "High",
+      "spineLoad": "High",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_FULLBODY_018",
+    "name": "Dumbbell Snatch",
+    "bodyParts": [
+      "Full Body"
+    ],
+    "targetMuscles": [
+      "Full Body Power"
+    ],
+    "secondaryMuscles": [
+      "Hamstrings",
+      "Shoulders",
+      "Core"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Olympic Lift",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the dumbbell snatch movement.",
+      "Engage your entire body, locking in your core and keeping your spine neutral.",
+      "Execute the complex lift/movement pattern cleanly, coordinating legs and upper body.",
+      "Control the weight back to the floor or starting position."
+    ],
+    "tips": [
+      "Prioritize form and safety over heavy weights.",
+      "Warm up thoroughly before performing full body explosive lifts."
+    ],
+    "commonMistakes": [
+      "Losing core tension mid-movement.",
+      "Using jerky movements rather than smooth, coordinated power."
+    ],
+    "alternatives": [],
+    "tags": [
+      "full_body",
+      "dumbbell",
+      "compound",
+      "power"
+    ],
+    "ai": {
+      "fatigueScore": 7,
+      "recoveryHours": 48,
+      "skillLevel": 2,
+      "jointStress": "Medium",
+      "spineLoad": "High",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_FULLBODY_019",
+    "name": "Kettlebell Snatch",
+    "bodyParts": [
+      "Full Body"
+    ],
+    "targetMuscles": [
+      "Full Body Power"
+    ],
+    "secondaryMuscles": [
+      "Hamstrings",
+      "Shoulders",
+      "Core"
+    ],
+    "equipments": [
+      "Other"
+    ],
+    "difficulty": "Advanced",
+    "exerciseType": "Compound",
+    "movementPattern": "Olympic Lift",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the kettlebell snatch movement.",
+      "Engage your entire body, locking in your core and keeping your spine neutral.",
+      "Execute the complex lift/movement pattern cleanly, coordinating legs and upper body.",
+      "Control the weight back to the floor or starting position."
+    ],
+    "tips": [
+      "Prioritize form and safety over heavy weights.",
+      "Warm up thoroughly before performing full body explosive lifts."
+    ],
+    "commonMistakes": [
+      "Losing core tension mid-movement.",
+      "Using jerky movements rather than smooth, coordinated power."
+    ],
+    "alternatives": [],
+    "tags": [
+      "full_body",
+      "other",
+      "compound",
+      "power"
+    ],
+    "ai": {
+      "fatigueScore": 9,
+      "recoveryHours": 72,
+      "skillLevel": 3,
+      "jointStress": "High",
+      "spineLoad": "High",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_FULLBODY_020",
+    "name": "Turkish Get-Up",
+    "bodyParts": [
+      "Full Body"
+    ],
+    "targetMuscles": [
+      "Full Body Power"
+    ],
+    "secondaryMuscles": [
+      "Shoulders",
+      "Core",
+      "Legs"
+    ],
+    "equipments": [
+      "Other"
+    ],
+    "difficulty": "Advanced",
+    "exerciseType": "Compound",
+    "movementPattern": "Full Body",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the turkish get-up movement.",
+      "Engage your entire body, locking in your core and keeping your spine neutral.",
+      "Execute the complex lift/movement pattern cleanly, coordinating legs and upper body.",
+      "Control the weight back to the floor or starting position."
+    ],
+    "tips": [
+      "Prioritize form and safety over heavy weights.",
+      "Warm up thoroughly before performing full body explosive lifts."
+    ],
+    "commonMistakes": [
+      "Losing core tension mid-movement.",
+      "Using jerky movements rather than smooth, coordinated power."
+    ],
+    "alternatives": [],
+    "tags": [
+      "full_body",
+      "other",
+      "compound",
+      "power"
+    ],
+    "ai": {
+      "fatigueScore": 9,
+      "recoveryHours": 72,
+      "skillLevel": 3,
+      "jointStress": "High",
+      "spineLoad": "Medium",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_FULLBODY_021",
+    "name": "Kettlebell Swing",
+    "bodyParts": [
+      "Full Body"
+    ],
+    "targetMuscles": [
+      "Full Body Power"
+    ],
+    "secondaryMuscles": [
+      "Hamstrings",
+      "Glutes",
+      "Core"
+    ],
+    "equipments": [
+      "Other"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Hip Hinge",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the kettlebell swing movement.",
+      "Engage your entire body, locking in your core and keeping your spine neutral.",
+      "Execute the complex lift/movement pattern cleanly, coordinating legs and upper body.",
+      "Control the weight back to the floor or starting position."
+    ],
+    "tips": [
+      "Prioritize form and safety over heavy weights.",
+      "Warm up thoroughly before performing full body explosive lifts."
+    ],
+    "commonMistakes": [
+      "Losing core tension mid-movement.",
+      "Using jerky movements rather than smooth, coordinated power."
+    ],
+    "alternatives": [],
+    "tags": [
+      "full_body",
+      "other",
+      "compound",
+      "power"
+    ],
+    "ai": {
+      "fatigueScore": 5,
+      "recoveryHours": 36,
+      "skillLevel": 1,
+      "jointStress": "Medium",
+      "spineLoad": "Medium",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_FULLBODY_022",
+    "name": "American Kettlebell Swing",
+    "bodyParts": [
+      "Full Body"
+    ],
+    "targetMuscles": [
+      "Full Body Power"
+    ],
+    "secondaryMuscles": [
+      "Hamstrings",
+      "Glutes",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Other"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Hip Hinge",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the american kettlebell swing movement.",
+      "Engage your entire body, locking in your core and keeping your spine neutral.",
+      "Execute the complex lift/movement pattern cleanly, coordinating legs and upper body.",
+      "Control the weight back to the floor or starting position."
+    ],
+    "tips": [
+      "Prioritize form and safety over heavy weights.",
+      "Warm up thoroughly before performing full body explosive lifts."
+    ],
+    "commonMistakes": [
+      "Losing core tension mid-movement.",
+      "Using jerky movements rather than smooth, coordinated power."
+    ],
+    "alternatives": [],
+    "tags": [
+      "full_body",
+      "other",
+      "compound",
+      "power"
+    ],
+    "ai": {
+      "fatigueScore": 7,
+      "recoveryHours": 48,
+      "skillLevel": 2,
+      "jointStress": "Medium",
+      "spineLoad": "Medium",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_FULLBODY_023",
+    "name": "Farmer's Carry",
+    "bodyParts": [
+      "Full Body"
+    ],
+    "targetMuscles": [
+      "Full Body Power"
+    ],
+    "secondaryMuscles": [
+      "Grip Muscles",
+      "Trapezius",
+      "Core",
+      "Legs"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Carry",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the farmer's carry movement.",
+      "Engage your entire body, locking in your core and keeping your spine neutral.",
+      "Execute the complex lift/movement pattern cleanly, coordinating legs and upper body.",
+      "Control the weight back to the floor or starting position."
+    ],
+    "tips": [
+      "Prioritize form and safety over heavy weights.",
+      "Warm up thoroughly before performing full body explosive lifts."
+    ],
+    "commonMistakes": [
+      "Losing core tension mid-movement.",
+      "Using jerky movements rather than smooth, coordinated power."
+    ],
+    "alternatives": [],
+    "tags": [
+      "full_body",
+      "dumbbell",
+      "compound",
+      "power"
+    ],
+    "ai": {
+      "fatigueScore": 5,
+      "recoveryHours": 36,
+      "skillLevel": 1,
+      "jointStress": "Medium",
+      "spineLoad": "Medium",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_FULLBODY_024",
+    "name": "Suitcase Carry",
+    "bodyParts": [
+      "Full Body"
+    ],
+    "targetMuscles": [
+      "Full Body Power"
+    ],
+    "secondaryMuscles": [
+      "Obliques",
+      "Grip Muscles"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Carry",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the suitcase carry movement.",
+      "Engage your entire body, locking in your core and keeping your spine neutral.",
+      "Execute the complex lift/movement pattern cleanly, coordinating legs and upper body.",
+      "Control the weight back to the floor or starting position."
+    ],
+    "tips": [
+      "Prioritize form and safety over heavy weights.",
+      "Warm up thoroughly before performing full body explosive lifts."
+    ],
+    "commonMistakes": [
+      "Losing core tension mid-movement.",
+      "Using jerky movements rather than smooth, coordinated power."
+    ],
+    "alternatives": [],
+    "tags": [
+      "full_body",
+      "dumbbell",
+      "compound",
+      "power"
+    ],
+    "ai": {
+      "fatigueScore": 7,
+      "recoveryHours": 48,
+      "skillLevel": 2,
+      "jointStress": "Medium",
+      "spineLoad": "Medium",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_FULLBODY_025",
+    "name": "Overhead Carry",
+    "bodyParts": [
+      "Full Body"
+    ],
+    "targetMuscles": [
+      "Full Body Power"
+    ],
+    "secondaryMuscles": [
+      "Shoulders",
+      "Core"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Advanced",
+    "exerciseType": "Compound",
+    "movementPattern": "Carry",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the overhead carry movement.",
+      "Engage your entire body, locking in your core and keeping your spine neutral.",
+      "Execute the complex lift/movement pattern cleanly, coordinating legs and upper body.",
+      "Control the weight back to the floor or starting position."
+    ],
+    "tips": [
+      "Prioritize form and safety over heavy weights.",
+      "Warm up thoroughly before performing full body explosive lifts."
+    ],
+    "commonMistakes": [
+      "Losing core tension mid-movement.",
+      "Using jerky movements rather than smooth, coordinated power."
+    ],
+    "alternatives": [],
+    "tags": [
+      "full_body",
+      "dumbbell",
+      "compound",
+      "power"
+    ],
+    "ai": {
+      "fatigueScore": 9,
+      "recoveryHours": 72,
+      "skillLevel": 3,
+      "jointStress": "High",
+      "spineLoad": "Medium",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_FULLBODY_026",
+    "name": "Front Rack Carry",
+    "bodyParts": [
+      "Full Body"
+    ],
+    "targetMuscles": [
+      "Full Body Power"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Upper Back"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Carry",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the front rack carry movement.",
+      "Engage your entire body, locking in your core and keeping your spine neutral.",
+      "Execute the complex lift/movement pattern cleanly, coordinating legs and upper body.",
+      "Control the weight back to the floor or starting position."
+    ],
+    "tips": [
+      "Prioritize form and safety over heavy weights.",
+      "Warm up thoroughly before performing full body explosive lifts."
+    ],
+    "commonMistakes": [
+      "Losing core tension mid-movement.",
+      "Using jerky movements rather than smooth, coordinated power."
+    ],
+    "alternatives": [],
+    "tags": [
+      "full_body",
+      "dumbbell",
+      "compound",
+      "power"
+    ],
+    "ai": {
+      "fatigueScore": 7,
+      "recoveryHours": 48,
+      "skillLevel": 2,
+      "jointStress": "Medium",
+      "spineLoad": "Medium",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_FULLBODY_027",
+    "name": "Sandbag Carry",
+    "bodyParts": [
+      "Full Body"
+    ],
+    "targetMuscles": [
+      "Full Body Power"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Back",
+      "Legs"
+    ],
+    "equipments": [
+      "Other"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Carry",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the sandbag carry movement.",
+      "Engage your entire body, locking in your core and keeping your spine neutral.",
+      "Execute the complex lift/movement pattern cleanly, coordinating legs and upper body.",
+      "Control the weight back to the floor or starting position."
+    ],
+    "tips": [
+      "Prioritize form and safety over heavy weights.",
+      "Warm up thoroughly before performing full body explosive lifts."
+    ],
+    "commonMistakes": [
+      "Losing core tension mid-movement.",
+      "Using jerky movements rather than smooth, coordinated power."
+    ],
+    "alternatives": [],
+    "tags": [
+      "full_body",
+      "other",
+      "compound",
+      "power"
+    ],
+    "ai": {
+      "fatigueScore": 7,
+      "recoveryHours": 48,
+      "skillLevel": 2,
+      "jointStress": "Medium",
+      "spineLoad": "Medium",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_FULLBODY_028",
+    "name": "Sandbag Clean",
+    "bodyParts": [
+      "Full Body"
+    ],
+    "targetMuscles": [
+      "Full Body Power"
+    ],
+    "secondaryMuscles": [
+      "Legs",
+      "Back",
+      "Core"
+    ],
+    "equipments": [
+      "Other"
+    ],
+    "difficulty": "Advanced",
+    "exerciseType": "Compound",
+    "movementPattern": "Full Body",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the sandbag clean movement.",
+      "Engage your entire body, locking in your core and keeping your spine neutral.",
+      "Execute the complex lift/movement pattern cleanly, coordinating legs and upper body.",
+      "Control the weight back to the floor or starting position."
+    ],
+    "tips": [
+      "Prioritize form and safety over heavy weights.",
+      "Warm up thoroughly before performing full body explosive lifts."
+    ],
+    "commonMistakes": [
+      "Losing core tension mid-movement.",
+      "Using jerky movements rather than smooth, coordinated power."
+    ],
+    "alternatives": [],
+    "tags": [
+      "full_body",
+      "other",
+      "compound",
+      "power"
+    ],
+    "ai": {
+      "fatigueScore": 9,
+      "recoveryHours": 72,
+      "skillLevel": 3,
+      "jointStress": "High",
+      "spineLoad": "High",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_FULLBODY_029",
+    "name": "Bear Crawl",
+    "bodyParts": [
+      "Full Body"
+    ],
+    "targetMuscles": [
+      "Full Body Power"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Shoulders",
+      "Legs"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Mobility",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the bear crawl movement.",
+      "Engage your entire body, locking in your core and keeping your spine neutral.",
+      "Execute the complex lift/movement pattern cleanly, coordinating legs and upper body.",
+      "Control the weight back to the floor or starting position."
+    ],
+    "tips": [
+      "Prioritize form and safety over heavy weights.",
+      "Warm up thoroughly before performing full body explosive lifts."
+    ],
+    "commonMistakes": [
+      "Losing core tension mid-movement.",
+      "Using jerky movements rather than smooth, coordinated power."
+    ],
+    "alternatives": [],
+    "tags": [
+      "full_body",
+      "bodyweight",
+      "compound",
+      "power"
+    ],
+    "ai": {
+      "fatigueScore": 7,
+      "recoveryHours": 48,
+      "skillLevel": 2,
+      "jointStress": "Medium",
+      "spineLoad": "Medium",
+      "recommendedRest": 120
+    }
+  }
+]

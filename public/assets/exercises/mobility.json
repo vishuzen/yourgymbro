@@ -1,0 +1,2410 @@
+[
+  {
+    "exerciseId": "EX_MOBILITY_001",
+    "name": "Cat-Cow",
+    "bodyParts": [
+      "Mobility"
+    ],
+    "targetMuscles": [
+      "Spine"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Mobility",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Start on your hands and knees in a tabletop position.",
+      "Inhale, drop your belly down, and lift your chin and chest toward the ceiling (Cow).",
+      "Exhale, pull your belly button toward your spine, and round your back toward the ceiling (Cat).",
+      "Repeat smoothly, syncing the movement with your breath."
+    ],
+    "tips": [
+      "Move deliberately and focus on feeling the articulation of the joints.",
+      "Avoid rushing through the movements; slower is better for mobility."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Forcing joint positions beyond a comfortable range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "mobility",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_MOBILITY_002",
+    "name": "Thoracic Rotation",
+    "bodyParts": [
+      "Mobility"
+    ],
+    "targetMuscles": [
+      "Spine"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Mobility",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare your body for the thoracic rotation routine.",
+      "Move slowly through the entire range of motion, emphasizing control and joint articulation.",
+      "Do not force any positions; work within a pain-free boundary.",
+      "Breathe deeply and hold or repeat as recommended."
+    ],
+    "tips": [
+      "Move deliberately and focus on feeling the articulation of the joints.",
+      "Avoid rushing through the movements; slower is better for mobility."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Forcing joint positions beyond a comfortable range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "mobility",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_MOBILITY_003",
+    "name": "Open Book Stretch",
+    "bodyParts": [
+      "Mobility"
+    ],
+    "targetMuscles": [
+      "Spine"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Mobility",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare your body for the open book stretch routine.",
+      "Move slowly through the entire range of motion, emphasizing control and joint articulation.",
+      "Do not force any positions; work within a pain-free boundary.",
+      "Breathe deeply and hold or repeat as recommended."
+    ],
+    "tips": [
+      "Move deliberately and focus on feeling the articulation of the joints.",
+      "Avoid rushing through the movements; slower is better for mobility."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Forcing joint positions beyond a comfortable range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "mobility",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_MOBILITY_004",
+    "name": "Thread the Needle",
+    "bodyParts": [
+      "Mobility"
+    ],
+    "targetMuscles": [
+      "Spine"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Mobility",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare your body for the thread the needle routine.",
+      "Move slowly through the entire range of motion, emphasizing control and joint articulation.",
+      "Do not force any positions; work within a pain-free boundary.",
+      "Breathe deeply and hold or repeat as recommended."
+    ],
+    "tips": [
+      "Move deliberately and focus on feeling the articulation of the joints.",
+      "Avoid rushing through the movements; slower is better for mobility."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Forcing joint positions beyond a comfortable range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "mobility",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_MOBILITY_005",
+    "name": "World's Greatest Stretch",
+    "bodyParts": [
+      "Mobility"
+    ],
+    "targetMuscles": [
+      "Full Body Power"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Mobility",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare your body for the world's greatest stretch routine.",
+      "Move slowly through the entire range of motion, emphasizing control and joint articulation.",
+      "Do not force any positions; work within a pain-free boundary.",
+      "Breathe deeply and hold or repeat as recommended."
+    ],
+    "tips": [
+      "Move deliberately and focus on feeling the articulation of the joints.",
+      "Avoid rushing through the movements; slower is better for mobility."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Forcing joint positions beyond a comfortable range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "mobility",
+      "bodyweight",
+      "compound",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 0,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_MOBILITY_006",
+    "name": "Child's Pose to Cobra",
+    "bodyParts": [
+      "Mobility"
+    ],
+    "targetMuscles": [
+      "Spine"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Mobility",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare your body for the child's pose to cobra routine.",
+      "Move slowly through the entire range of motion, emphasizing control and joint articulation.",
+      "Do not force any positions; work within a pain-free boundary.",
+      "Breathe deeply and hold or repeat as recommended."
+    ],
+    "tips": [
+      "Move deliberately and focus on feeling the articulation of the joints.",
+      "Avoid rushing through the movements; slower is better for mobility."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Forcing joint positions beyond a comfortable range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "mobility",
+      "bodyweight",
+      "compound",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_MOBILITY_007",
+    "name": "Downward Dog to Upward Dog",
+    "bodyParts": [
+      "Mobility"
+    ],
+    "targetMuscles": [
+      "Full Body Power"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Mobility",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare your body for the downward dog to upward dog routine.",
+      "Move slowly through the entire range of motion, emphasizing control and joint articulation.",
+      "Do not force any positions; work within a pain-free boundary.",
+      "Breathe deeply and hold or repeat as recommended."
+    ],
+    "tips": [
+      "Move deliberately and focus on feeling the articulation of the joints.",
+      "Avoid rushing through the movements; slower is better for mobility."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Forcing joint positions beyond a comfortable range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "mobility",
+      "bodyweight",
+      "compound",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 0,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_MOBILITY_008",
+    "name": "Shoulder CARs",
+    "bodyParts": [
+      "Mobility"
+    ],
+    "targetMuscles": [
+      "Shoulders"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Mobility",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare your body for the shoulder cars routine.",
+      "Move slowly through the entire range of motion, emphasizing control and joint articulation.",
+      "Do not force any positions; work within a pain-free boundary.",
+      "Breathe deeply and hold or repeat as recommended."
+    ],
+    "tips": [
+      "Move deliberately and focus on feeling the articulation of the joints.",
+      "Avoid rushing through the movements; slower is better for mobility."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Forcing joint positions beyond a comfortable range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "mobility",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_MOBILITY_009",
+    "name": "Arm Circles",
+    "bodyParts": [
+      "Mobility"
+    ],
+    "targetMuscles": [
+      "Shoulders"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Mobility",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare your body for the arm circles routine.",
+      "Move slowly through the entire range of motion, emphasizing control and joint articulation.",
+      "Do not force any positions; work within a pain-free boundary.",
+      "Breathe deeply and hold or repeat as recommended."
+    ],
+    "tips": [
+      "Move deliberately and focus on feeling the articulation of the joints.",
+      "Avoid rushing through the movements; slower is better for mobility."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Forcing joint positions beyond a comfortable range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "mobility",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_MOBILITY_010",
+    "name": "Band Shoulder Dislocates",
+    "bodyParts": [
+      "Mobility"
+    ],
+    "targetMuscles": [
+      "Shoulders"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Other"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Mobility",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare your body for the band shoulder dislocates routine.",
+      "Move slowly through the entire range of motion, emphasizing control and joint articulation.",
+      "Do not force any positions; work within a pain-free boundary.",
+      "Breathe deeply and hold or repeat as recommended."
+    ],
+    "tips": [
+      "Move deliberately and focus on feeling the articulation of the joints.",
+      "Avoid rushing through the movements; slower is better for mobility."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Forcing joint positions beyond a comfortable range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "mobility",
+      "other",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_MOBILITY_011",
+    "name": "Wall Slides",
+    "bodyParts": [
+      "Mobility"
+    ],
+    "targetMuscles": [
+      "Shoulders"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Mobility",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare your body for the wall slides routine.",
+      "Move slowly through the entire range of motion, emphasizing control and joint articulation.",
+      "Do not force any positions; work within a pain-free boundary.",
+      "Breathe deeply and hold or repeat as recommended."
+    ],
+    "tips": [
+      "Move deliberately and focus on feeling the articulation of the joints.",
+      "Avoid rushing through the movements; slower is better for mobility."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Forcing joint positions beyond a comfortable range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "mobility",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_MOBILITY_012",
+    "name": "Scapular Push-Up",
+    "bodyParts": [
+      "Mobility"
+    ],
+    "targetMuscles": [
+      "Shoulders"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Mobility",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare your body for the scapular push-up routine.",
+      "Move slowly through the entire range of motion, emphasizing control and joint articulation.",
+      "Do not force any positions; work within a pain-free boundary.",
+      "Breathe deeply and hold or repeat as recommended."
+    ],
+    "tips": [
+      "Move deliberately and focus on feeling the articulation of the joints.",
+      "Avoid rushing through the movements; slower is better for mobility."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Forcing joint positions beyond a comfortable range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "mobility",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_MOBILITY_013",
+    "name": "Scapular Pull-Up",
+    "bodyParts": [
+      "Mobility"
+    ],
+    "targetMuscles": [
+      "Shoulders"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Mobility",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare your body for the scapular pull-up routine.",
+      "Move slowly through the entire range of motion, emphasizing control and joint articulation.",
+      "Do not force any positions; work within a pain-free boundary.",
+      "Breathe deeply and hold or repeat as recommended."
+    ],
+    "tips": [
+      "Move deliberately and focus on feeling the articulation of the joints.",
+      "Avoid rushing through the movements; slower is better for mobility."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Forcing joint positions beyond a comfortable range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "mobility",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 0,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_MOBILITY_014",
+    "name": "Shoulder Pass-Through",
+    "bodyParts": [
+      "Mobility"
+    ],
+    "targetMuscles": [
+      "Shoulders"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Other"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Mobility",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare your body for the shoulder pass-through routine.",
+      "Move slowly through the entire range of motion, emphasizing control and joint articulation.",
+      "Do not force any positions; work within a pain-free boundary.",
+      "Breathe deeply and hold or repeat as recommended."
+    ],
+    "tips": [
+      "Move deliberately and focus on feeling the articulation of the joints.",
+      "Avoid rushing through the movements; slower is better for mobility."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Forcing joint positions beyond a comfortable range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "mobility",
+      "other",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_MOBILITY_015",
+    "name": "Neck Rotation",
+    "bodyParts": [
+      "Mobility"
+    ],
+    "targetMuscles": [
+      "Spine"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Mobility",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare your body for the neck rotation routine.",
+      "Move slowly through the entire range of motion, emphasizing control and joint articulation.",
+      "Do not force any positions; work within a pain-free boundary.",
+      "Breathe deeply and hold or repeat as recommended."
+    ],
+    "tips": [
+      "Move deliberately and focus on feeling the articulation of the joints.",
+      "Avoid rushing through the movements; slower is better for mobility."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Forcing joint positions beyond a comfortable range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "mobility",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_MOBILITY_016",
+    "name": "Neck Flexion",
+    "bodyParts": [
+      "Mobility"
+    ],
+    "targetMuscles": [
+      "Spine"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Mobility",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare your body for the neck flexion routine.",
+      "Move slowly through the entire range of motion, emphasizing control and joint articulation.",
+      "Do not force any positions; work within a pain-free boundary.",
+      "Breathe deeply and hold or repeat as recommended."
+    ],
+    "tips": [
+      "Move deliberately and focus on feeling the articulation of the joints.",
+      "Avoid rushing through the movements; slower is better for mobility."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Forcing joint positions beyond a comfortable range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "mobility",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_MOBILITY_017",
+    "name": "Neck Extension",
+    "bodyParts": [
+      "Mobility"
+    ],
+    "targetMuscles": [
+      "Spine"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Mobility",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare your body for the neck extension routine.",
+      "Move slowly through the entire range of motion, emphasizing control and joint articulation.",
+      "Do not force any positions; work within a pain-free boundary.",
+      "Breathe deeply and hold or repeat as recommended."
+    ],
+    "tips": [
+      "Move deliberately and focus on feeling the articulation of the joints.",
+      "Avoid rushing through the movements; slower is better for mobility."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Forcing joint positions beyond a comfortable range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "mobility",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_MOBILITY_018",
+    "name": "Neck Lateral Flexion",
+    "bodyParts": [
+      "Mobility"
+    ],
+    "targetMuscles": [
+      "Spine"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Mobility",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare your body for the neck lateral flexion routine.",
+      "Move slowly through the entire range of motion, emphasizing control and joint articulation.",
+      "Do not force any positions; work within a pain-free boundary.",
+      "Breathe deeply and hold or repeat as recommended."
+    ],
+    "tips": [
+      "Move deliberately and focus on feeling the articulation of the joints.",
+      "Avoid rushing through the movements; slower is better for mobility."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Forcing joint positions beyond a comfortable range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "mobility",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_MOBILITY_019",
+    "name": "Hip CARs",
+    "bodyParts": [
+      "Mobility"
+    ],
+    "targetMuscles": [
+      "Hips and Thoracic Spine"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Mobility",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare your body for the hip cars routine.",
+      "Move slowly through the entire range of motion, emphasizing control and joint articulation.",
+      "Do not force any positions; work within a pain-free boundary.",
+      "Breathe deeply and hold or repeat as recommended."
+    ],
+    "tips": [
+      "Move deliberately and focus on feeling the articulation of the joints.",
+      "Avoid rushing through the movements; slower is better for mobility."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Forcing joint positions beyond a comfortable range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "mobility",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_MOBILITY_020",
+    "name": "90/90 Hip Rotation",
+    "bodyParts": [
+      "Mobility"
+    ],
+    "targetMuscles": [
+      "Hips and Thoracic Spine"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Mobility",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare your body for the 90/90 hip rotation routine.",
+      "Move slowly through the entire range of motion, emphasizing control and joint articulation.",
+      "Do not force any positions; work within a pain-free boundary.",
+      "Breathe deeply and hold or repeat as recommended."
+    ],
+    "tips": [
+      "Move deliberately and focus on feeling the articulation of the joints.",
+      "Avoid rushing through the movements; slower is better for mobility."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Forcing joint positions beyond a comfortable range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "mobility",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 0,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_MOBILITY_021",
+    "name": "90/90 Hip Switch",
+    "bodyParts": [
+      "Mobility"
+    ],
+    "targetMuscles": [
+      "Hips and Thoracic Spine"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Mobility",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare your body for the 90/90 hip switch routine.",
+      "Move slowly through the entire range of motion, emphasizing control and joint articulation.",
+      "Do not force any positions; work within a pain-free boundary.",
+      "Breathe deeply and hold or repeat as recommended."
+    ],
+    "tips": [
+      "Move deliberately and focus on feeling the articulation of the joints.",
+      "Avoid rushing through the movements; slower is better for mobility."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Forcing joint positions beyond a comfortable range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "mobility",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 0,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_MOBILITY_022",
+    "name": "Hip Airplane",
+    "bodyParts": [
+      "Mobility"
+    ],
+    "targetMuscles": [
+      "Hips and Thoracic Spine"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Advanced",
+    "exerciseType": "Isolation",
+    "movementPattern": "Mobility",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": true,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare your body for the hip airplane routine.",
+      "Move slowly through the entire range of motion, emphasizing control and joint articulation.",
+      "Do not force any positions; work within a pain-free boundary.",
+      "Breathe deeply and hold or repeat as recommended."
+    ],
+    "tips": [
+      "Move deliberately and focus on feeling the articulation of the joints.",
+      "Avoid rushing through the movements; slower is better for mobility."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Forcing joint positions beyond a comfortable range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "mobility",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 0,
+      "skillLevel": 3,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_MOBILITY_023",
+    "name": "Standing Hip Circles",
+    "bodyParts": [
+      "Mobility"
+    ],
+    "targetMuscles": [
+      "Hips and Thoracic Spine"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Mobility",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare your body for the standing hip circles routine.",
+      "Move slowly through the entire range of motion, emphasizing control and joint articulation.",
+      "Do not force any positions; work within a pain-free boundary.",
+      "Breathe deeply and hold or repeat as recommended."
+    ],
+    "tips": [
+      "Move deliberately and focus on feeling the articulation of the joints.",
+      "Avoid rushing through the movements; slower is better for mobility."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Forcing joint positions beyond a comfortable range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "mobility",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_MOBILITY_024",
+    "name": "Deep Squat Hold",
+    "bodyParts": [
+      "Mobility"
+    ],
+    "targetMuscles": [
+      "Hips and Thoracic Spine"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Mobility",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand with feet shoulder-width apart, toes slightly out.",
+      "Lower your hips down into a deep squat position as low as comfortably possible.",
+      "Keep your chest up and heels flat on the floor.",
+      "Hold the position, breathing deeply, allowing your hips to open up."
+    ],
+    "tips": [
+      "Move deliberately and focus on feeling the articulation of the joints.",
+      "Avoid rushing through the movements; slower is better for mobility."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Forcing joint positions beyond a comfortable range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "mobility",
+      "bodyweight",
+      "compound",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_MOBILITY_025",
+    "name": "Deep Squat Pry",
+    "bodyParts": [
+      "Mobility"
+    ],
+    "targetMuscles": [
+      "Hips and Thoracic Spine"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Mobility",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare your body for the deep squat pry routine.",
+      "Move slowly through the entire range of motion, emphasizing control and joint articulation.",
+      "Do not force any positions; work within a pain-free boundary.",
+      "Breathe deeply and hold or repeat as recommended."
+    ],
+    "tips": [
+      "Move deliberately and focus on feeling the articulation of the joints.",
+      "Avoid rushing through the movements; slower is better for mobility."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Forcing joint positions beyond a comfortable range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "mobility",
+      "bodyweight",
+      "compound",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 0,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_MOBILITY_026",
+    "name": "Cossack Squat",
+    "bodyParts": [
+      "Mobility"
+    ],
+    "targetMuscles": [
+      "Hips and Thoracic Spine"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Mobility",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare your body for the cossack squat routine.",
+      "Move slowly through the entire range of motion, emphasizing control and joint articulation.",
+      "Do not force any positions; work within a pain-free boundary.",
+      "Breathe deeply and hold or repeat as recommended."
+    ],
+    "tips": [
+      "Move deliberately and focus on feeling the articulation of the joints.",
+      "Avoid rushing through the movements; slower is better for mobility."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Forcing joint positions beyond a comfortable range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "mobility",
+      "bodyweight",
+      "compound",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 0,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_MOBILITY_027",
+    "name": "Leg Swing Forward and Back",
+    "bodyParts": [
+      "Mobility"
+    ],
+    "targetMuscles": [
+      "Hips and Thoracic Spine"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Mobility",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare your body for the leg swing forward and back routine.",
+      "Move slowly through the entire range of motion, emphasizing control and joint articulation.",
+      "Do not force any positions; work within a pain-free boundary.",
+      "Breathe deeply and hold or repeat as recommended."
+    ],
+    "tips": [
+      "Move deliberately and focus on feeling the articulation of the joints.",
+      "Avoid rushing through the movements; slower is better for mobility."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Forcing joint positions beyond a comfortable range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "mobility",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_MOBILITY_028",
+    "name": "Leg Swing Side to Side",
+    "bodyParts": [
+      "Mobility"
+    ],
+    "targetMuscles": [
+      "Hips and Thoracic Spine"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Mobility",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare your body for the leg swing side to side routine.",
+      "Move slowly through the entire range of motion, emphasizing control and joint articulation.",
+      "Do not force any positions; work within a pain-free boundary.",
+      "Breathe deeply and hold or repeat as recommended."
+    ],
+    "tips": [
+      "Move deliberately and focus on feeling the articulation of the joints.",
+      "Avoid rushing through the movements; slower is better for mobility."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Forcing joint positions beyond a comfortable range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "mobility",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_MOBILITY_029",
+    "name": "Walking Knee Hug",
+    "bodyParts": [
+      "Mobility"
+    ],
+    "targetMuscles": [
+      "Hips and Thoracic Spine"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Mobility",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare your body for the walking knee hug routine.",
+      "Move slowly through the entire range of motion, emphasizing control and joint articulation.",
+      "Do not force any positions; work within a pain-free boundary.",
+      "Breathe deeply and hold or repeat as recommended."
+    ],
+    "tips": [
+      "Move deliberately and focus on feeling the articulation of the joints.",
+      "Avoid rushing through the movements; slower is better for mobility."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Forcing joint positions beyond a comfortable range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "mobility",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_MOBILITY_030",
+    "name": "Walking Quad Stretch",
+    "bodyParts": [
+      "Mobility"
+    ],
+    "targetMuscles": [
+      "Hips and Thoracic Spine"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Mobility",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare your body for the walking quad stretch routine.",
+      "Move slowly through the entire range of motion, emphasizing control and joint articulation.",
+      "Do not force any positions; work within a pain-free boundary.",
+      "Breathe deeply and hold or repeat as recommended."
+    ],
+    "tips": [
+      "Move deliberately and focus on feeling the articulation of the joints.",
+      "Avoid rushing through the movements; slower is better for mobility."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Forcing joint positions beyond a comfortable range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "mobility",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_MOBILITY_031",
+    "name": "Walking Hamstring Sweep",
+    "bodyParts": [
+      "Mobility"
+    ],
+    "targetMuscles": [
+      "Hips and Thoracic Spine"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Mobility",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare your body for the walking hamstring sweep routine.",
+      "Move slowly through the entire range of motion, emphasizing control and joint articulation.",
+      "Do not force any positions; work within a pain-free boundary.",
+      "Breathe deeply and hold or repeat as recommended."
+    ],
+    "tips": [
+      "Move deliberately and focus on feeling the articulation of the joints.",
+      "Avoid rushing through the movements; slower is better for mobility."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Forcing joint positions beyond a comfortable range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "mobility",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_MOBILITY_032",
+    "name": "Walking Lunge with Rotation",
+    "bodyParts": [
+      "Mobility"
+    ],
+    "targetMuscles": [
+      "Full Body Power"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Mobility",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare your body for the walking lunge with rotation routine.",
+      "Move slowly through the entire range of motion, emphasizing control and joint articulation.",
+      "Do not force any positions; work within a pain-free boundary.",
+      "Breathe deeply and hold or repeat as recommended."
+    ],
+    "tips": [
+      "Move deliberately and focus on feeling the articulation of the joints.",
+      "Avoid rushing through the movements; slower is better for mobility."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Forcing joint positions beyond a comfortable range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "mobility",
+      "bodyweight",
+      "compound",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 0,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_MOBILITY_033",
+    "name": "Inchworm",
+    "bodyParts": [
+      "Mobility"
+    ],
+    "targetMuscles": [
+      "Full Body Power"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Mobility",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare your body for the inchworm routine.",
+      "Move slowly through the entire range of motion, emphasizing control and joint articulation.",
+      "Do not force any positions; work within a pain-free boundary.",
+      "Breathe deeply and hold or repeat as recommended."
+    ],
+    "tips": [
+      "Move deliberately and focus on feeling the articulation of the joints.",
+      "Avoid rushing through the movements; slower is better for mobility."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Forcing joint positions beyond a comfortable range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "mobility",
+      "bodyweight",
+      "compound",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 0,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_MOBILITY_034",
+    "name": "Ankle CARs",
+    "bodyParts": [
+      "Mobility"
+    ],
+    "targetMuscles": [
+      "Hips and Ankles"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Mobility",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare your body for the ankle cars routine.",
+      "Move slowly through the entire range of motion, emphasizing control and joint articulation.",
+      "Do not force any positions; work within a pain-free boundary.",
+      "Breathe deeply and hold or repeat as recommended."
+    ],
+    "tips": [
+      "Move deliberately and focus on feeling the articulation of the joints.",
+      "Avoid rushing through the movements; slower is better for mobility."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Forcing joint positions beyond a comfortable range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "mobility",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_MOBILITY_035",
+    "name": "Ankle Circles",
+    "bodyParts": [
+      "Mobility"
+    ],
+    "targetMuscles": [
+      "Hips and Ankles"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Mobility",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare your body for the ankle circles routine.",
+      "Move slowly through the entire range of motion, emphasizing control and joint articulation.",
+      "Do not force any positions; work within a pain-free boundary.",
+      "Breathe deeply and hold or repeat as recommended."
+    ],
+    "tips": [
+      "Move deliberately and focus on feeling the articulation of the joints.",
+      "Avoid rushing through the movements; slower is better for mobility."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Forcing joint positions beyond a comfortable range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "mobility",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_MOBILITY_036",
+    "name": "Knee Over Toe Mobilization",
+    "bodyParts": [
+      "Mobility"
+    ],
+    "targetMuscles": [
+      "Hips and Ankles"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Mobility",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare your body for the knee over toe mobilization routine.",
+      "Move slowly through the entire range of motion, emphasizing control and joint articulation.",
+      "Do not force any positions; work within a pain-free boundary.",
+      "Breathe deeply and hold or repeat as recommended."
+    ],
+    "tips": [
+      "Move deliberately and focus on feeling the articulation of the joints.",
+      "Avoid rushing through the movements; slower is better for mobility."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Forcing joint positions beyond a comfortable range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "mobility",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_MOBILITY_037",
+    "name": "Heel Toe Rock",
+    "bodyParts": [
+      "Mobility"
+    ],
+    "targetMuscles": [
+      "Hips and Ankles"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Mobility",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare your body for the heel toe rock routine.",
+      "Move slowly through the entire range of motion, emphasizing control and joint articulation.",
+      "Do not force any positions; work within a pain-free boundary.",
+      "Breathe deeply and hold or repeat as recommended."
+    ],
+    "tips": [
+      "Move deliberately and focus on feeling the articulation of the joints.",
+      "Avoid rushing through the movements; slower is better for mobility."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Forcing joint positions beyond a comfortable range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "mobility",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_MOBILITY_038",
+    "name": "Wrist CARs",
+    "bodyParts": [
+      "Mobility"
+    ],
+    "targetMuscles": [
+      "Wrist Flexors"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Mobility",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare your body for the wrist cars routine.",
+      "Move slowly through the entire range of motion, emphasizing control and joint articulation.",
+      "Do not force any positions; work within a pain-free boundary.",
+      "Breathe deeply and hold or repeat as recommended."
+    ],
+    "tips": [
+      "Move deliberately and focus on feeling the articulation of the joints.",
+      "Avoid rushing through the movements; slower is better for mobility."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Forcing joint positions beyond a comfortable range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "mobility",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_MOBILITY_039",
+    "name": "Wrist Circles",
+    "bodyParts": [
+      "Mobility"
+    ],
+    "targetMuscles": [
+      "Wrist Flexors"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Mobility",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare your body for the wrist circles routine.",
+      "Move slowly through the entire range of motion, emphasizing control and joint articulation.",
+      "Do not force any positions; work within a pain-free boundary.",
+      "Breathe deeply and hold or repeat as recommended."
+    ],
+    "tips": [
+      "Move deliberately and focus on feeling the articulation of the joints.",
+      "Avoid rushing through the movements; slower is better for mobility."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Forcing joint positions beyond a comfortable range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "mobility",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_MOBILITY_040",
+    "name": "Palm Rocks",
+    "bodyParts": [
+      "Mobility"
+    ],
+    "targetMuscles": [
+      "Wrist Flexors"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Mobility",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare your body for the palm rocks routine.",
+      "Move slowly through the entire range of motion, emphasizing control and joint articulation.",
+      "Do not force any positions; work within a pain-free boundary.",
+      "Breathe deeply and hold or repeat as recommended."
+    ],
+    "tips": [
+      "Move deliberately and focus on feeling the articulation of the joints.",
+      "Avoid rushing through the movements; slower is better for mobility."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Forcing joint positions beyond a comfortable range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "mobility",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_MOBILITY_041",
+    "name": "Finger Extensions",
+    "bodyParts": [
+      "Mobility"
+    ],
+    "targetMuscles": [
+      "Wrist Flexors"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Mobility",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare your body for the finger extensions routine.",
+      "Move slowly through the entire range of motion, emphasizing control and joint articulation.",
+      "Do not force any positions; work within a pain-free boundary.",
+      "Breathe deeply and hold or repeat as recommended."
+    ],
+    "tips": [
+      "Move deliberately and focus on feeling the articulation of the joints.",
+      "Avoid rushing through the movements; slower is better for mobility."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Forcing joint positions beyond a comfortable range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "mobility",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_MOBILITY_042",
+    "name": "Bear Crawl",
+    "bodyParts": [
+      "Mobility"
+    ],
+    "targetMuscles": [
+      "Full Body Power"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Mobility",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare your body for the bear crawl routine.",
+      "Move slowly through the entire range of motion, emphasizing control and joint articulation.",
+      "Do not force any positions; work within a pain-free boundary.",
+      "Breathe deeply and hold or repeat as recommended."
+    ],
+    "tips": [
+      "Move deliberately and focus on feeling the articulation of the joints.",
+      "Avoid rushing through the movements; slower is better for mobility."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Forcing joint positions beyond a comfortable range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "mobility",
+      "bodyweight",
+      "compound",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 0,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_MOBILITY_043",
+    "name": "Crab Reach",
+    "bodyParts": [
+      "Mobility"
+    ],
+    "targetMuscles": [
+      "Full Body Power"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Mobility",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare your body for the crab reach routine.",
+      "Move slowly through the entire range of motion, emphasizing control and joint articulation.",
+      "Do not force any positions; work within a pain-free boundary.",
+      "Breathe deeply and hold or repeat as recommended."
+    ],
+    "tips": [
+      "Move deliberately and focus on feeling the articulation of the joints.",
+      "Avoid rushing through the movements; slower is better for mobility."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Forcing joint positions beyond a comfortable range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "mobility",
+      "bodyweight",
+      "compound",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 0,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  }
+]

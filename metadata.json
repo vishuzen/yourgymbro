@@ -1,0 +1,6 @@
+{
+  "name": "YourGymBro",
+  "description": "An offline-first gym workout builder, tracker, and progress analyzer featuring customized routines, rest timers, detailed training history, and AI workout recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

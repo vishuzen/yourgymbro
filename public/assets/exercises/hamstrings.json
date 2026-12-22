@@ -1,0 +1,1880 @@
+[
+  {
+    "exerciseId": "EX_HAMSTRINGS_001",
+    "name": "Romanian Deadlift",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Hamstrings"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Erectors"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Hip Hinge",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand with feet shoulder-width apart, holding the barbell/dumbbells in front of your thighs.",
+      "Hinge at your hips, pushing your butt back, and lower the weights keeping your back flat.",
+      "Lower until you feel a deep stretch in your hamstrings, keeping the weights close to your legs.",
+      "Drive your hips forward and squeeze your glutes to return to a standing position."
+    ],
+    "tips": [
+      "Feel the stretch in the back of your thighs.",
+      "Do not round your lower back."
+    ],
+    "commonMistakes": [
+      "Rounding the spine.",
+      "Using lower back momentum instead of contracting the hamstrings."
+    ],
+    "alternatives": [],
+    "tags": [
+      "hamstrings",
+      "barbell",
+      "compound",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 7,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "High",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_HAMSTRINGS_002",
+    "name": "Single-Leg Romanian Deadlift",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Hamstrings"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Core"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Hip Hinge",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand with feet shoulder-width apart, holding the barbell/dumbbells in front of your thighs.",
+      "Hinge at your hips, pushing your butt back, and lower the weights keeping your back flat.",
+      "Lower until you feel a deep stretch in your hamstrings, keeping the weights close to your legs.",
+      "Drive your hips forward and squeeze your glutes to return to a standing position."
+    ],
+    "tips": [
+      "Feel the stretch in the back of your thighs.",
+      "Do not round your lower back."
+    ],
+    "commonMistakes": [
+      "Rounding the spine.",
+      "Using lower back momentum instead of contracting the hamstrings."
+    ],
+    "alternatives": [],
+    "tags": [
+      "hamstrings",
+      "dumbbell",
+      "compound",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 7,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "High",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_HAMSTRINGS_003",
+    "name": "Dumbbell Romanian Deadlift",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Hamstrings"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Erectors"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Hip Hinge",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand with feet shoulder-width apart, holding the barbell/dumbbells in front of your thighs.",
+      "Hinge at your hips, pushing your butt back, and lower the weights keeping your back flat.",
+      "Lower until you feel a deep stretch in your hamstrings, keeping the weights close to your legs.",
+      "Drive your hips forward and squeeze your glutes to return to a standing position."
+    ],
+    "tips": [
+      "Feel the stretch in the back of your thighs.",
+      "Do not round your lower back."
+    ],
+    "commonMistakes": [
+      "Rounding the spine.",
+      "Using lower back momentum instead of contracting the hamstrings."
+    ],
+    "alternatives": [],
+    "tags": [
+      "hamstrings",
+      "dumbbell",
+      "compound",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 7,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "High",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_HAMSTRINGS_004",
+    "name": "Stiff-Leg Deadlift",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Hamstrings"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Erectors"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Hip Hinge",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand with feet shoulder-width apart, holding the barbell/dumbbells in front of your thighs.",
+      "Hinge at your hips, pushing your butt back, and lower the weights keeping your back flat.",
+      "Lower until you feel a deep stretch in your hamstrings, keeping the weights close to your legs.",
+      "Drive your hips forward and squeeze your glutes to return to a standing position."
+    ],
+    "tips": [
+      "Feel the stretch in the back of your thighs.",
+      "Do not round your lower back."
+    ],
+    "commonMistakes": [
+      "Rounding the spine.",
+      "Using lower back momentum instead of contracting the hamstrings."
+    ],
+    "alternatives": [],
+    "tags": [
+      "hamstrings",
+      "barbell",
+      "compound",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 7,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "High",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_HAMSTRINGS_005",
+    "name": "Barbell Good Morning",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Hamstrings"
+    ],
+    "secondaryMuscles": [
+      "Erectors",
+      "Glutes"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Hip Hinge",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the barbell good morning.",
+      "Engage your hamstrings and keep your spine neutral.",
+      "Hinge at the hips or curl the weight by bending your knees.",
+      "Return to the starting position under control."
+    ],
+    "tips": [
+      "Feel the stretch in the back of your thighs.",
+      "Do not round your lower back."
+    ],
+    "commonMistakes": [
+      "Rounding the spine.",
+      "Using lower back momentum instead of contracting the hamstrings."
+    ],
+    "alternatives": [],
+    "tags": [
+      "hamstrings",
+      "barbell",
+      "compound",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "High",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_HAMSTRINGS_006",
+    "name": "Seated Good Morning",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Hamstrings"
+    ],
+    "secondaryMuscles": [
+      "Erectors",
+      "Glutes"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Advanced",
+    "exerciseType": "Compound",
+    "movementPattern": "Hip Hinge",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the seated good morning.",
+      "Engage your hamstrings and keep your spine neutral.",
+      "Hinge at the hips or curl the weight by bending your knees.",
+      "Return to the starting position under control."
+    ],
+    "tips": [
+      "Feel the stretch in the back of your thighs.",
+      "Do not round your lower back."
+    ],
+    "commonMistakes": [
+      "Rounding the spine.",
+      "Using lower back momentum instead of contracting the hamstrings."
+    ],
+    "alternatives": [],
+    "tags": [
+      "hamstrings",
+      "barbell",
+      "compound",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 6,
+      "recoveryHours": 48,
+      "skillLevel": 3,
+      "jointStress": "Low",
+      "spineLoad": "High",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_HAMSTRINGS_007",
+    "name": "Lying Leg Curl",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Hamstrings"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Calves",
+      "Spinal Extensors"
+    ],
+    "equipments": [
+      "Machine"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Position yourself on the leg curl machine, placing the padded lever just below your calf muscles.",
+      "Hold the handles and brace your torso.",
+      "Curl your legs up as far as possible, contracting your hamstrings.",
+      "Slowly extend your legs back to the starting position."
+    ],
+    "tips": [
+      "Feel the stretch in the back of your thighs.",
+      "Do not round your lower back."
+    ],
+    "commonMistakes": [
+      "Rounding the spine.",
+      "Using lower back momentum instead of contracting the hamstrings."
+    ],
+    "alternatives": [],
+    "tags": [
+      "hamstrings",
+      "machine",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_HAMSTRINGS_008",
+    "name": "Seated Leg Curl",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Hamstrings"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Calves",
+      "Spinal Extensors"
+    ],
+    "equipments": [
+      "Machine"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Position yourself on the leg curl machine, placing the padded lever just below your calf muscles.",
+      "Hold the handles and brace your torso.",
+      "Curl your legs up as far as possible, contracting your hamstrings.",
+      "Slowly extend your legs back to the starting position."
+    ],
+    "tips": [
+      "Feel the stretch in the back of your thighs.",
+      "Do not round your lower back."
+    ],
+    "commonMistakes": [
+      "Rounding the spine.",
+      "Using lower back momentum instead of contracting the hamstrings."
+    ],
+    "alternatives": [],
+    "tags": [
+      "hamstrings",
+      "machine",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_HAMSTRINGS_009",
+    "name": "Standing Leg Curl",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Hamstrings"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Calves",
+      "Spinal Extensors"
+    ],
+    "equipments": [
+      "Machine"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Position yourself on the leg curl machine, placing the padded lever just below your calf muscles.",
+      "Hold the handles and brace your torso.",
+      "Curl your legs up as far as possible, contracting your hamstrings.",
+      "Slowly extend your legs back to the starting position."
+    ],
+    "tips": [
+      "Feel the stretch in the back of your thighs.",
+      "Do not round your lower back."
+    ],
+    "commonMistakes": [
+      "Rounding the spine.",
+      "Using lower back momentum instead of contracting the hamstrings."
+    ],
+    "alternatives": [],
+    "tags": [
+      "hamstrings",
+      "machine",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_HAMSTRINGS_010",
+    "name": "Single-Leg Standing Leg Curl",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Hamstrings"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Calves",
+      "Spinal Extensors"
+    ],
+    "equipments": [
+      "Machine"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Position yourself on the leg curl machine, placing the padded lever just below your calf muscles.",
+      "Hold the handles and brace your torso.",
+      "Curl your legs up as far as possible, contracting your hamstrings.",
+      "Slowly extend your legs back to the starting position."
+    ],
+    "tips": [
+      "Feel the stretch in the back of your thighs.",
+      "Do not round your lower back."
+    ],
+    "commonMistakes": [
+      "Rounding the spine.",
+      "Using lower back momentum instead of contracting the hamstrings."
+    ],
+    "alternatives": [],
+    "tags": [
+      "hamstrings",
+      "machine",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_HAMSTRINGS_011",
+    "name": "Single-Leg Seated Leg Curl",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Hamstrings"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Calves",
+      "Spinal Extensors"
+    ],
+    "equipments": [
+      "Machine"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Position yourself on the leg curl machine, placing the padded lever just below your calf muscles.",
+      "Hold the handles and brace your torso.",
+      "Curl your legs up as far as possible, contracting your hamstrings.",
+      "Slowly extend your legs back to the starting position."
+    ],
+    "tips": [
+      "Feel the stretch in the back of your thighs.",
+      "Do not round your lower back."
+    ],
+    "commonMistakes": [
+      "Rounding the spine.",
+      "Using lower back momentum instead of contracting the hamstrings."
+    ],
+    "alternatives": [],
+    "tags": [
+      "hamstrings",
+      "machine",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_HAMSTRINGS_012",
+    "name": "Single-Leg Lying Leg Curl",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Hamstrings"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Calves",
+      "Spinal Extensors"
+    ],
+    "equipments": [
+      "Machine"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Position yourself on the leg curl machine, placing the padded lever just below your calf muscles.",
+      "Hold the handles and brace your torso.",
+      "Curl your legs up as far as possible, contracting your hamstrings.",
+      "Slowly extend your legs back to the starting position."
+    ],
+    "tips": [
+      "Feel the stretch in the back of your thighs.",
+      "Do not round your lower back."
+    ],
+    "commonMistakes": [
+      "Rounding the spine.",
+      "Using lower back momentum instead of contracting the hamstrings."
+    ],
+    "alternatives": [],
+    "tags": [
+      "hamstrings",
+      "machine",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_HAMSTRINGS_013",
+    "name": "Nordic Hamstring Curl",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Hamstrings"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Calves",
+      "Spinal Extensors"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Advanced",
+    "exerciseType": "Compound",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the nordic hamstring curl.",
+      "Engage your hamstrings and keep your spine neutral.",
+      "Hinge at the hips or curl the weight by bending your knees.",
+      "Return to the starting position under control."
+    ],
+    "tips": [
+      "Feel the stretch in the back of your thighs.",
+      "Do not round your lower back."
+    ],
+    "commonMistakes": [
+      "Rounding the spine.",
+      "Using lower back momentum instead of contracting the hamstrings."
+    ],
+    "alternatives": [],
+    "tags": [
+      "hamstrings",
+      "bodyweight",
+      "compound",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 6,
+      "recoveryHours": 48,
+      "skillLevel": 3,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_HAMSTRINGS_014",
+    "name": "Assisted Nordic Curl",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Hamstrings"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Calves",
+      "Spinal Extensors"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the assisted nordic curl.",
+      "Engage your hamstrings and keep your spine neutral.",
+      "Hinge at the hips or curl the weight by bending your knees.",
+      "Return to the starting position under control."
+    ],
+    "tips": [
+      "Feel the stretch in the back of your thighs.",
+      "Do not round your lower back."
+    ],
+    "commonMistakes": [
+      "Rounding the spine.",
+      "Using lower back momentum instead of contracting the hamstrings."
+    ],
+    "alternatives": [],
+    "tags": [
+      "hamstrings",
+      "bodyweight",
+      "compound",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_HAMSTRINGS_015",
+    "name": "Glute-Ham Raise",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Hamstrings"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Erectors"
+    ],
+    "equipments": [
+      "Machine"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the glute-ham raise.",
+      "Engage your hamstrings and keep your spine neutral.",
+      "Hinge at the hips or curl the weight by bending your knees.",
+      "Return to the starting position under control."
+    ],
+    "tips": [
+      "Feel the stretch in the back of your thighs.",
+      "Do not round your lower back."
+    ],
+    "commonMistakes": [
+      "Rounding the spine.",
+      "Using lower back momentum instead of contracting the hamstrings."
+    ],
+    "alternatives": [],
+    "tags": [
+      "hamstrings",
+      "machine",
+      "compound",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_HAMSTRINGS_016",
+    "name": "Reverse Hyperextension",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Hamstrings"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Erectors"
+    ],
+    "equipments": [
+      "Machine"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Extension",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the reverse hyperextension.",
+      "Engage your hamstrings and keep your spine neutral.",
+      "Hinge at the hips or curl the weight by bending your knees.",
+      "Return to the starting position under control."
+    ],
+    "tips": [
+      "Feel the stretch in the back of your thighs.",
+      "Do not round your lower back."
+    ],
+    "commonMistakes": [
+      "Rounding the spine.",
+      "Using lower back momentum instead of contracting the hamstrings."
+    ],
+    "alternatives": [],
+    "tags": [
+      "hamstrings",
+      "machine",
+      "compound",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_HAMSTRINGS_017",
+    "name": "Stability Ball Leg Curl",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Hamstrings"
+    ],
+    "secondaryMuscles": [
+      "Glutes"
+    ],
+    "equipments": [
+      "Other"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the stability ball leg curl.",
+      "Engage your hamstrings and keep your spine neutral.",
+      "Hinge at the hips or curl the weight by bending your knees.",
+      "Return to the starting position under control."
+    ],
+    "tips": [
+      "Feel the stretch in the back of your thighs.",
+      "Do not round your lower back."
+    ],
+    "commonMistakes": [
+      "Rounding the spine.",
+      "Using lower back momentum instead of contracting the hamstrings."
+    ],
+    "alternatives": [],
+    "tags": [
+      "hamstrings",
+      "other",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_HAMSTRINGS_018",
+    "name": "Single-Leg Stability Ball Leg Curl",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Hamstrings"
+    ],
+    "secondaryMuscles": [
+      "Glutes"
+    ],
+    "equipments": [
+      "Other"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the single-leg stability ball leg curl.",
+      "Engage your hamstrings and keep your spine neutral.",
+      "Hinge at the hips or curl the weight by bending your knees.",
+      "Return to the starting position under control."
+    ],
+    "tips": [
+      "Feel the stretch in the back of your thighs.",
+      "Do not round your lower back."
+    ],
+    "commonMistakes": [
+      "Rounding the spine.",
+      "Using lower back momentum instead of contracting the hamstrings."
+    ],
+    "alternatives": [],
+    "tags": [
+      "hamstrings",
+      "other",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_HAMSTRINGS_019",
+    "name": "Slider Leg Curl",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Hamstrings"
+    ],
+    "secondaryMuscles": [
+      "Glutes"
+    ],
+    "equipments": [
+      "Other"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the slider leg curl.",
+      "Engage your hamstrings and keep your spine neutral.",
+      "Hinge at the hips or curl the weight by bending your knees.",
+      "Return to the starting position under control."
+    ],
+    "tips": [
+      "Feel the stretch in the back of your thighs.",
+      "Do not round your lower back."
+    ],
+    "commonMistakes": [
+      "Rounding the spine.",
+      "Using lower back momentum instead of contracting the hamstrings."
+    ],
+    "alternatives": [],
+    "tags": [
+      "hamstrings",
+      "other",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_HAMSTRINGS_020",
+    "name": "Single-Leg Slider Leg Curl",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Hamstrings"
+    ],
+    "secondaryMuscles": [
+      "Glutes"
+    ],
+    "equipments": [
+      "Other"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the single-leg slider leg curl.",
+      "Engage your hamstrings and keep your spine neutral.",
+      "Hinge at the hips or curl the weight by bending your knees.",
+      "Return to the starting position under control."
+    ],
+    "tips": [
+      "Feel the stretch in the back of your thighs.",
+      "Do not round your lower back."
+    ],
+    "commonMistakes": [
+      "Rounding the spine.",
+      "Using lower back momentum instead of contracting the hamstrings."
+    ],
+    "alternatives": [],
+    "tags": [
+      "hamstrings",
+      "other",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_HAMSTRINGS_021",
+    "name": "Cable Pull-Through",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Hamstrings"
+    ],
+    "secondaryMuscles": [
+      "Glutes"
+    ],
+    "equipments": [
+      "Cable"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Hip Hinge",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the cable pull-through.",
+      "Engage your hamstrings and keep your spine neutral.",
+      "Hinge at the hips or curl the weight by bending your knees.",
+      "Return to the starting position under control."
+    ],
+    "tips": [
+      "Feel the stretch in the back of your thighs.",
+      "Do not round your lower back."
+    ],
+    "commonMistakes": [
+      "Rounding the spine.",
+      "Using lower back momentum instead of contracting the hamstrings."
+    ],
+    "alternatives": [],
+    "tags": [
+      "hamstrings",
+      "cable",
+      "compound",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_HAMSTRINGS_022",
+    "name": "Single-Leg Cable Pull-Through",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Hamstrings"
+    ],
+    "secondaryMuscles": [
+      "Glutes"
+    ],
+    "equipments": [
+      "Cable"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Hip Hinge",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the single-leg cable pull-through.",
+      "Engage your hamstrings and keep your spine neutral.",
+      "Hinge at the hips or curl the weight by bending your knees.",
+      "Return to the starting position under control."
+    ],
+    "tips": [
+      "Feel the stretch in the back of your thighs.",
+      "Do not round your lower back."
+    ],
+    "commonMistakes": [
+      "Rounding the spine.",
+      "Using lower back momentum instead of contracting the hamstrings."
+    ],
+    "alternatives": [],
+    "tags": [
+      "hamstrings",
+      "cable",
+      "compound",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_HAMSTRINGS_023",
+    "name": "Kettlebell Swing",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Hamstrings"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Cardiovascular System"
+    ],
+    "equipments": [
+      "Other"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Hip Hinge",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand with feet slightly wider than shoulder-width, holding the kettlebell/dumbbell in front of you.",
+      "Hinge at your hips, bending slightly at the knees, and swing the weight between your legs.",
+      "Explosively drive your hips forward to swing the weight up to chest height.",
+      "Let the weight swing back down between your legs in a controlled hinge motion."
+    ],
+    "tips": [
+      "Feel the stretch in the back of your thighs.",
+      "Do not round your lower back."
+    ],
+    "commonMistakes": [
+      "Rounding the spine.",
+      "Using lower back momentum instead of contracting the hamstrings."
+    ],
+    "alternatives": [],
+    "tags": [
+      "hamstrings",
+      "other",
+      "compound",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 7,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_HAMSTRINGS_024",
+    "name": "American Kettlebell Swing",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Hamstrings"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Shoulders",
+      "Cardiovascular System"
+    ],
+    "equipments": [
+      "Other"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Hip Hinge",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand with feet slightly wider than shoulder-width, holding the kettlebell/dumbbell in front of you.",
+      "Hinge at your hips, bending slightly at the knees, and swing the weight between your legs.",
+      "Explosively drive your hips forward to swing the weight up to chest height.",
+      "Let the weight swing back down between your legs in a controlled hinge motion."
+    ],
+    "tips": [
+      "Feel the stretch in the back of your thighs.",
+      "Do not round your lower back."
+    ],
+    "commonMistakes": [
+      "Rounding the spine.",
+      "Using lower back momentum instead of contracting the hamstrings."
+    ],
+    "alternatives": [],
+    "tags": [
+      "hamstrings",
+      "other",
+      "compound",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 7,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_HAMSTRINGS_025",
+    "name": "Single-Arm Kettlebell Swing",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Hamstrings"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Core"
+    ],
+    "equipments": [
+      "Other"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Hip Hinge",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand with feet slightly wider than shoulder-width, holding the kettlebell/dumbbell in front of you.",
+      "Hinge at your hips, bending slightly at the knees, and swing the weight between your legs.",
+      "Explosively drive your hips forward to swing the weight up to chest height.",
+      "Let the weight swing back down between your legs in a controlled hinge motion."
+    ],
+    "tips": [
+      "Feel the stretch in the back of your thighs.",
+      "Do not round your lower back."
+    ],
+    "commonMistakes": [
+      "Rounding the spine.",
+      "Using lower back momentum instead of contracting the hamstrings."
+    ],
+    "alternatives": [],
+    "tags": [
+      "hamstrings",
+      "other",
+      "compound",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 7,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_HAMSTRINGS_026",
+    "name": "Dumbbell Swing",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Hamstrings"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Cardiovascular System"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Hip Hinge",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand with feet slightly wider than shoulder-width, holding the kettlebell/dumbbell in front of you.",
+      "Hinge at your hips, bending slightly at the knees, and swing the weight between your legs.",
+      "Explosively drive your hips forward to swing the weight up to chest height.",
+      "Let the weight swing back down between your legs in a controlled hinge motion."
+    ],
+    "tips": [
+      "Feel the stretch in the back of your thighs.",
+      "Do not round your lower back."
+    ],
+    "commonMistakes": [
+      "Rounding the spine.",
+      "Using lower back momentum instead of contracting the hamstrings."
+    ],
+    "alternatives": [],
+    "tags": [
+      "hamstrings",
+      "dumbbell",
+      "compound",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 7,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_HAMSTRINGS_027",
+    "name": "Cable Leg Curl",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Hamstrings"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Calves",
+      "Spinal Extensors"
+    ],
+    "equipments": [
+      "Cable"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the cable leg curl.",
+      "Engage your hamstrings and keep your spine neutral.",
+      "Hinge at the hips or curl the weight by bending your knees.",
+      "Return to the starting position under control."
+    ],
+    "tips": [
+      "Feel the stretch in the back of your thighs.",
+      "Do not round your lower back."
+    ],
+    "commonMistakes": [
+      "Rounding the spine.",
+      "Using lower back momentum instead of contracting the hamstrings."
+    ],
+    "alternatives": [],
+    "tags": [
+      "hamstrings",
+      "cable",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_HAMSTRINGS_028",
+    "name": "Ankle Strap Cable Leg Curl",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Hamstrings"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Calves",
+      "Spinal Extensors"
+    ],
+    "equipments": [
+      "Cable"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the ankle strap cable leg curl.",
+      "Engage your hamstrings and keep your spine neutral.",
+      "Hinge at the hips or curl the weight by bending your knees.",
+      "Return to the starting position under control."
+    ],
+    "tips": [
+      "Feel the stretch in the back of your thighs.",
+      "Do not round your lower back."
+    ],
+    "commonMistakes": [
+      "Rounding the spine.",
+      "Using lower back momentum instead of contracting the hamstrings."
+    ],
+    "alternatives": [],
+    "tags": [
+      "hamstrings",
+      "cable",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_HAMSTRINGS_029",
+    "name": "45° Back Extension",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Hamstrings"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Erectors"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Extension",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the 45° back extension.",
+      "Engage your hamstrings and keep your spine neutral.",
+      "Hinge at the hips or curl the weight by bending your knees.",
+      "Return to the starting position under control."
+    ],
+    "tips": [
+      "Feel the stretch in the back of your thighs.",
+      "Do not round your lower back."
+    ],
+    "commonMistakes": [
+      "Rounding the spine.",
+      "Using lower back momentum instead of contracting the hamstrings."
+    ],
+    "alternatives": [],
+    "tags": [
+      "hamstrings",
+      "bodyweight",
+      "compound",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_HAMSTRINGS_030",
+    "name": "Weighted Back Extension",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Hamstrings"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Erectors"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Extension",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the weighted back extension.",
+      "Engage your hamstrings and keep your spine neutral.",
+      "Hinge at the hips or curl the weight by bending your knees.",
+      "Return to the starting position under control."
+    ],
+    "tips": [
+      "Feel the stretch in the back of your thighs.",
+      "Do not round your lower back."
+    ],
+    "commonMistakes": [
+      "Rounding the spine.",
+      "Using lower back momentum instead of contracting the hamstrings."
+    ],
+    "alternatives": [],
+    "tags": [
+      "hamstrings",
+      "dumbbell",
+      "compound",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_HAMSTRINGS_031",
+    "name": "Hip Hinge",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Hamstrings"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Calves",
+      "Spinal Extensors"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Hip Hinge",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the hip hinge.",
+      "Engage your hamstrings and keep your spine neutral.",
+      "Hinge at the hips or curl the weight by bending your knees.",
+      "Return to the starting position under control."
+    ],
+    "tips": [
+      "Feel the stretch in the back of your thighs.",
+      "Do not round your lower back."
+    ],
+    "commonMistakes": [
+      "Rounding the spine.",
+      "Using lower back momentum instead of contracting the hamstrings."
+    ],
+    "alternatives": [],
+    "tags": [
+      "hamstrings",
+      "bodyweight",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_HAMSTRINGS_032",
+    "name": "Resistance Band Leg Curl",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Hamstrings"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Calves",
+      "Spinal Extensors"
+    ],
+    "equipments": [
+      "Other"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the resistance band leg curl.",
+      "Engage your hamstrings and keep your spine neutral.",
+      "Hinge at the hips or curl the weight by bending your knees.",
+      "Return to the starting position under control."
+    ],
+    "tips": [
+      "Feel the stretch in the back of your thighs.",
+      "Do not round your lower back."
+    ],
+    "commonMistakes": [
+      "Rounding the spine.",
+      "Using lower back momentum instead of contracting the hamstrings."
+    ],
+    "alternatives": [],
+    "tags": [
+      "hamstrings",
+      "other",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_HAMSTRINGS_033",
+    "name": "Single-Leg Hip Hinge",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Hamstrings"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Calves",
+      "Spinal Extensors"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Hip Hinge",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": true,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the single-leg hip hinge.",
+      "Engage your hamstrings and keep your spine neutral.",
+      "Hinge at the hips or curl the weight by bending your knees.",
+      "Return to the starting position under control."
+    ],
+    "tips": [
+      "Feel the stretch in the back of your thighs.",
+      "Do not round your lower back."
+    ],
+    "commonMistakes": [
+      "Rounding the spine.",
+      "Using lower back momentum instead of contracting the hamstrings."
+    ],
+    "alternatives": [],
+    "tags": [
+      "hamstrings",
+      "bodyweight",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_HAMSTRINGS_034",
+    "name": "Trap Bar Romanian Deadlift",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Hamstrings"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Erectors"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Hip Hinge",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand with feet shoulder-width apart, holding the barbell/dumbbells in front of your thighs.",
+      "Hinge at your hips, pushing your butt back, and lower the weights keeping your back flat.",
+      "Lower until you feel a deep stretch in your hamstrings, keeping the weights close to your legs.",
+      "Drive your hips forward and squeeze your glutes to return to a standing position."
+    ],
+    "tips": [
+      "Feel the stretch in the back of your thighs.",
+      "Do not round your lower back."
+    ],
+    "commonMistakes": [
+      "Rounding the spine.",
+      "Using lower back momentum instead of contracting the hamstrings."
+    ],
+    "alternatives": [],
+    "tags": [
+      "hamstrings",
+      "barbell",
+      "compound",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 7,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "High",
+      "recommendedRest": 90
+    }
+  }
+]

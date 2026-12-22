@@ -1,0 +1,1926 @@
+[
+  {
+    "exerciseId": "EX_CARDIO_001",
+    "name": "Walking",
+    "bodyParts": [
+      "Cardio"
+    ],
+    "targetMuscles": [
+      "Cardiovascular System"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Legs"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Cardio",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the walking session.",
+      "Ensure your posture is upright, core is braced, and breathing is steady.",
+      "Perform the rhythmic cardio movement with a consistent pace.",
+      "Maintain target intensity for the scheduled duration or reps."
+    ],
+    "tips": [
+      "Focus on nasal breathing to control your heart rate.",
+      "Keep impact light on your joints by landing softly."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Collapsing your posture when fatigued."
+    ],
+    "alternatives": [],
+    "tags": [
+      "cardio",
+      "bodyweight",
+      "compound",
+      "endurance"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 12,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 30
+    }
+  },
+  {
+    "exerciseId": "EX_CARDIO_002",
+    "name": "Power Walking",
+    "bodyParts": [
+      "Cardio"
+    ],
+    "targetMuscles": [
+      "Cardiovascular System"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Legs"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Cardio",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the power walking session.",
+      "Ensure your posture is upright, core is braced, and breathing is steady.",
+      "Perform the rhythmic cardio movement with a consistent pace.",
+      "Maintain target intensity for the scheduled duration or reps."
+    ],
+    "tips": [
+      "Focus on nasal breathing to control your heart rate.",
+      "Keep impact light on your joints by landing softly."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Collapsing your posture when fatigued."
+    ],
+    "alternatives": [],
+    "tags": [
+      "cardio",
+      "bodyweight",
+      "compound",
+      "endurance"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 12,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 30
+    }
+  },
+  {
+    "exerciseId": "EX_CARDIO_003",
+    "name": "Jogging",
+    "bodyParts": [
+      "Cardio"
+    ],
+    "targetMuscles": [
+      "Cardiovascular System"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Legs"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Cardio",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand tall, brace your core, and look straight ahead.",
+      "Initiate a forward running stride, striking mid-foot.",
+      "Pump your arms forward and back dynamically.",
+      "Maintain a steady, efficient pace, focusing on breathing rhythmically."
+    ],
+    "tips": [
+      "Focus on nasal breathing to control your heart rate.",
+      "Keep impact light on your joints by landing softly."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Collapsing your posture when fatigued."
+    ],
+    "alternatives": [],
+    "tags": [
+      "cardio",
+      "bodyweight",
+      "compound",
+      "endurance"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 12,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 30
+    }
+  },
+  {
+    "exerciseId": "EX_CARDIO_004",
+    "name": "Running",
+    "bodyParts": [
+      "Cardio"
+    ],
+    "targetMuscles": [
+      "Cardiovascular System"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Legs"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Cardio",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand tall, brace your core, and look straight ahead.",
+      "Initiate a forward running stride, striking mid-foot.",
+      "Pump your arms forward and back dynamically.",
+      "Maintain a steady, efficient pace, focusing on breathing rhythmically."
+    ],
+    "tips": [
+      "Focus on nasal breathing to control your heart rate.",
+      "Keep impact light on your joints by landing softly."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Collapsing your posture when fatigued."
+    ],
+    "alternatives": [],
+    "tags": [
+      "cardio",
+      "bodyweight",
+      "compound",
+      "endurance"
+    ],
+    "ai": {
+      "fatigueScore": 6,
+      "recoveryHours": 18,
+      "skillLevel": 2,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 30
+    }
+  },
+  {
+    "exerciseId": "EX_CARDIO_005",
+    "name": "Sprint",
+    "bodyParts": [
+      "Cardio"
+    ],
+    "targetMuscles": [
+      "Cardiovascular System"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Legs"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Advanced",
+    "exerciseType": "Compound",
+    "movementPattern": "Cardio",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand tall, brace your core, and look straight ahead.",
+      "Initiate a forward running stride, striking mid-foot.",
+      "Pump your arms forward and back dynamically.",
+      "Maintain a steady, efficient pace, focusing on breathing rhythmically."
+    ],
+    "tips": [
+      "Focus on nasal breathing to control your heart rate.",
+      "Keep impact light on your joints by landing softly."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Collapsing your posture when fatigued."
+    ],
+    "alternatives": [],
+    "tags": [
+      "cardio",
+      "bodyweight",
+      "compound",
+      "endurance"
+    ],
+    "ai": {
+      "fatigueScore": 8,
+      "recoveryHours": 24,
+      "skillLevel": 3,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 30
+    }
+  },
+  {
+    "exerciseId": "EX_CARDIO_006",
+    "name": "Treadmill Walk",
+    "bodyParts": [
+      "Cardio"
+    ],
+    "targetMuscles": [
+      "Cardiovascular System"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Legs"
+    ],
+    "equipments": [
+      "Machine"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Cardio",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the treadmill walk session.",
+      "Ensure your posture is upright, core is braced, and breathing is steady.",
+      "Perform the rhythmic cardio movement with a consistent pace.",
+      "Maintain target intensity for the scheduled duration or reps."
+    ],
+    "tips": [
+      "Focus on nasal breathing to control your heart rate.",
+      "Keep impact light on your joints by landing softly."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Collapsing your posture when fatigued."
+    ],
+    "alternatives": [],
+    "tags": [
+      "cardio",
+      "machine",
+      "compound",
+      "endurance"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 12,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 30
+    }
+  },
+  {
+    "exerciseId": "EX_CARDIO_007",
+    "name": "Treadmill Run",
+    "bodyParts": [
+      "Cardio"
+    ],
+    "targetMuscles": [
+      "Cardiovascular System"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Legs"
+    ],
+    "equipments": [
+      "Machine"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Cardio",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand tall, brace your core, and look straight ahead.",
+      "Initiate a forward running stride, striking mid-foot.",
+      "Pump your arms forward and back dynamically.",
+      "Maintain a steady, efficient pace, focusing on breathing rhythmically."
+    ],
+    "tips": [
+      "Focus on nasal breathing to control your heart rate.",
+      "Keep impact light on your joints by landing softly."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Collapsing your posture when fatigued."
+    ],
+    "alternatives": [],
+    "tags": [
+      "cardio",
+      "machine",
+      "compound",
+      "endurance"
+    ],
+    "ai": {
+      "fatigueScore": 6,
+      "recoveryHours": 18,
+      "skillLevel": 2,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 30
+    }
+  },
+  {
+    "exerciseId": "EX_CARDIO_008",
+    "name": "Incline Treadmill Walk",
+    "bodyParts": [
+      "Cardio"
+    ],
+    "targetMuscles": [
+      "Cardiovascular System"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Legs"
+    ],
+    "equipments": [
+      "Machine"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Cardio",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the incline treadmill walk session.",
+      "Ensure your posture is upright, core is braced, and breathing is steady.",
+      "Perform the rhythmic cardio movement with a consistent pace.",
+      "Maintain target intensity for the scheduled duration or reps."
+    ],
+    "tips": [
+      "Focus on nasal breathing to control your heart rate.",
+      "Keep impact light on your joints by landing softly."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Collapsing your posture when fatigued."
+    ],
+    "alternatives": [],
+    "tags": [
+      "cardio",
+      "machine",
+      "compound",
+      "endurance"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 12,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 30
+    }
+  },
+  {
+    "exerciseId": "EX_CARDIO_009",
+    "name": "Outdoor Cycling",
+    "bodyParts": [
+      "Cardio"
+    ],
+    "targetMuscles": [
+      "Cardiovascular System"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Legs"
+    ],
+    "equipments": [
+      "Other"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Cardio",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the outdoor cycling session.",
+      "Ensure your posture is upright, core is braced, and breathing is steady.",
+      "Perform the rhythmic cardio movement with a consistent pace.",
+      "Maintain target intensity for the scheduled duration or reps."
+    ],
+    "tips": [
+      "Focus on nasal breathing to control your heart rate.",
+      "Keep impact light on your joints by landing softly."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Collapsing your posture when fatigued."
+    ],
+    "alternatives": [],
+    "tags": [
+      "cardio",
+      "other",
+      "compound",
+      "endurance"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 12,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 30
+    }
+  },
+  {
+    "exerciseId": "EX_CARDIO_010",
+    "name": "Stationary Bike",
+    "bodyParts": [
+      "Cardio"
+    ],
+    "targetMuscles": [
+      "Cardiovascular System"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Legs"
+    ],
+    "equipments": [
+      "Machine"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Cardio",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Adjust the seat height so your knee has a slight bend at the bottom of the pedal stroke.",
+      "Secure your feet in the pedal straps.",
+      "Pedal smoothly, pushing down and pulling up through each rotation.",
+      "Keep your shoulders relaxed and hands lightly resting on the handlebars."
+    ],
+    "tips": [
+      "Focus on nasal breathing to control your heart rate.",
+      "Keep impact light on your joints by landing softly."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Collapsing your posture when fatigued."
+    ],
+    "alternatives": [],
+    "tags": [
+      "cardio",
+      "machine",
+      "compound",
+      "endurance"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 12,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 30
+    }
+  },
+  {
+    "exerciseId": "EX_CARDIO_011",
+    "name": "Air Bike",
+    "bodyParts": [
+      "Cardio"
+    ],
+    "targetMuscles": [
+      "Cardiovascular System"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Legs"
+    ],
+    "equipments": [
+      "Machine"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Cardio",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Adjust the seat height so your knee has a slight bend at the bottom of the pedal stroke.",
+      "Secure your feet in the pedal straps.",
+      "Pedal smoothly, pushing down and pulling up through each rotation.",
+      "Keep your shoulders relaxed and hands lightly resting on the handlebars."
+    ],
+    "tips": [
+      "Focus on nasal breathing to control your heart rate.",
+      "Keep impact light on your joints by landing softly."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Collapsing your posture when fatigued."
+    ],
+    "alternatives": [],
+    "tags": [
+      "cardio",
+      "machine",
+      "compound",
+      "endurance"
+    ],
+    "ai": {
+      "fatigueScore": 6,
+      "recoveryHours": 18,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 30
+    }
+  },
+  {
+    "exerciseId": "EX_CARDIO_012",
+    "name": "Recumbent Bike",
+    "bodyParts": [
+      "Cardio"
+    ],
+    "targetMuscles": [
+      "Cardiovascular System"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Legs"
+    ],
+    "equipments": [
+      "Machine"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Cardio",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Adjust the seat height so your knee has a slight bend at the bottom of the pedal stroke.",
+      "Secure your feet in the pedal straps.",
+      "Pedal smoothly, pushing down and pulling up through each rotation.",
+      "Keep your shoulders relaxed and hands lightly resting on the handlebars."
+    ],
+    "tips": [
+      "Focus on nasal breathing to control your heart rate.",
+      "Keep impact light on your joints by landing softly."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Collapsing your posture when fatigued."
+    ],
+    "alternatives": [],
+    "tags": [
+      "cardio",
+      "machine",
+      "compound",
+      "endurance"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 12,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 30
+    }
+  },
+  {
+    "exerciseId": "EX_CARDIO_013",
+    "name": "Spin Bike",
+    "bodyParts": [
+      "Cardio"
+    ],
+    "targetMuscles": [
+      "Cardiovascular System"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Legs"
+    ],
+    "equipments": [
+      "Machine"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Cardio",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Adjust the seat height so your knee has a slight bend at the bottom of the pedal stroke.",
+      "Secure your feet in the pedal straps.",
+      "Pedal smoothly, pushing down and pulling up through each rotation.",
+      "Keep your shoulders relaxed and hands lightly resting on the handlebars."
+    ],
+    "tips": [
+      "Focus on nasal breathing to control your heart rate.",
+      "Keep impact light on your joints by landing softly."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Collapsing your posture when fatigued."
+    ],
+    "alternatives": [],
+    "tags": [
+      "cardio",
+      "machine",
+      "compound",
+      "endurance"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 12,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 30
+    }
+  },
+  {
+    "exerciseId": "EX_CARDIO_014",
+    "name": "Rowing Machine",
+    "bodyParts": [
+      "Cardio"
+    ],
+    "targetMuscles": [
+      "Cardiovascular System"
+    ],
+    "secondaryMuscles": [
+      "Back",
+      "Legs"
+    ],
+    "equipments": [
+      "Machine"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Cardio",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the rowing machine session.",
+      "Ensure your posture is upright, core is braced, and breathing is steady.",
+      "Perform the rhythmic cardio movement with a consistent pace.",
+      "Maintain target intensity for the scheduled duration or reps."
+    ],
+    "tips": [
+      "Focus on nasal breathing to control your heart rate.",
+      "Keep impact light on your joints by landing softly."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Collapsing your posture when fatigued."
+    ],
+    "alternatives": [],
+    "tags": [
+      "cardio",
+      "machine",
+      "compound",
+      "endurance"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 12,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 30
+    }
+  },
+  {
+    "exerciseId": "EX_CARDIO_015",
+    "name": "Elliptical Trainer",
+    "bodyParts": [
+      "Cardio"
+    ],
+    "targetMuscles": [
+      "Cardiovascular System"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Legs"
+    ],
+    "equipments": [
+      "Machine"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Cardio",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the elliptical trainer session.",
+      "Ensure your posture is upright, core is braced, and breathing is steady.",
+      "Perform the rhythmic cardio movement with a consistent pace.",
+      "Maintain target intensity for the scheduled duration or reps."
+    ],
+    "tips": [
+      "Focus on nasal breathing to control your heart rate.",
+      "Keep impact light on your joints by landing softly."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Collapsing your posture when fatigued."
+    ],
+    "alternatives": [],
+    "tags": [
+      "cardio",
+      "machine",
+      "compound",
+      "endurance"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 12,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 30
+    }
+  },
+  {
+    "exerciseId": "EX_CARDIO_016",
+    "name": "Stair Climber",
+    "bodyParts": [
+      "Cardio"
+    ],
+    "targetMuscles": [
+      "Cardiovascular System"
+    ],
+    "secondaryMuscles": [
+      "Quadriceps",
+      "Glutes"
+    ],
+    "equipments": [
+      "Machine"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Cardio",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the stair climber session.",
+      "Ensure your posture is upright, core is braced, and breathing is steady.",
+      "Perform the rhythmic cardio movement with a consistent pace.",
+      "Maintain target intensity for the scheduled duration or reps."
+    ],
+    "tips": [
+      "Focus on nasal breathing to control your heart rate.",
+      "Keep impact light on your joints by landing softly."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Collapsing your posture when fatigued."
+    ],
+    "alternatives": [],
+    "tags": [
+      "cardio",
+      "machine",
+      "compound",
+      "endurance"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 12,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 30
+    }
+  },
+  {
+    "exerciseId": "EX_CARDIO_017",
+    "name": "StepMill",
+    "bodyParts": [
+      "Cardio"
+    ],
+    "targetMuscles": [
+      "Cardiovascular System"
+    ],
+    "secondaryMuscles": [
+      "Quadriceps",
+      "Glutes"
+    ],
+    "equipments": [
+      "Machine"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Cardio",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the stepmill session.",
+      "Ensure your posture is upright, core is braced, and breathing is steady.",
+      "Perform the rhythmic cardio movement with a consistent pace.",
+      "Maintain target intensity for the scheduled duration or reps."
+    ],
+    "tips": [
+      "Focus on nasal breathing to control your heart rate.",
+      "Keep impact light on your joints by landing softly."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Collapsing your posture when fatigued."
+    ],
+    "alternatives": [],
+    "tags": [
+      "cardio",
+      "machine",
+      "compound",
+      "endurance"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 12,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 30
+    }
+  },
+  {
+    "exerciseId": "EX_CARDIO_018",
+    "name": "Jump Rope",
+    "bodyParts": [
+      "Cardio"
+    ],
+    "targetMuscles": [
+      "Cardiovascular System"
+    ],
+    "secondaryMuscles": [
+      "Calves"
+    ],
+    "equipments": [
+      "Other"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Cardio",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the jump rope session.",
+      "Ensure your posture is upright, core is braced, and breathing is steady.",
+      "Perform the rhythmic cardio movement with a consistent pace.",
+      "Maintain target intensity for the scheduled duration or reps."
+    ],
+    "tips": [
+      "Focus on nasal breathing to control your heart rate.",
+      "Keep impact light on your joints by landing softly."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Collapsing your posture when fatigued."
+    ],
+    "alternatives": [],
+    "tags": [
+      "cardio",
+      "other",
+      "compound",
+      "endurance"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 12,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 30
+    }
+  },
+  {
+    "exerciseId": "EX_CARDIO_019",
+    "name": "Double Under",
+    "bodyParts": [
+      "Cardio"
+    ],
+    "targetMuscles": [
+      "Cardiovascular System"
+    ],
+    "secondaryMuscles": [
+      "Calves"
+    ],
+    "equipments": [
+      "Other"
+    ],
+    "difficulty": "Advanced",
+    "exerciseType": "Compound",
+    "movementPattern": "Cardio",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the double under session.",
+      "Ensure your posture is upright, core is braced, and breathing is steady.",
+      "Perform the rhythmic cardio movement with a consistent pace.",
+      "Maintain target intensity for the scheduled duration or reps."
+    ],
+    "tips": [
+      "Focus on nasal breathing to control your heart rate.",
+      "Keep impact light on your joints by landing softly."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Collapsing your posture when fatigued."
+    ],
+    "alternatives": [],
+    "tags": [
+      "cardio",
+      "other",
+      "compound",
+      "endurance"
+    ],
+    "ai": {
+      "fatigueScore": 8,
+      "recoveryHours": 24,
+      "skillLevel": 3,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 30
+    }
+  },
+  {
+    "exerciseId": "EX_CARDIO_020",
+    "name": "Jumping Jack",
+    "bodyParts": [
+      "Cardio"
+    ],
+    "targetMuscles": [
+      "Cardiovascular System"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Legs"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Cardio",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the jumping jack session.",
+      "Ensure your posture is upright, core is braced, and breathing is steady.",
+      "Perform the rhythmic cardio movement with a consistent pace.",
+      "Maintain target intensity for the scheduled duration or reps."
+    ],
+    "tips": [
+      "Focus on nasal breathing to control your heart rate.",
+      "Keep impact light on your joints by landing softly."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Collapsing your posture when fatigued."
+    ],
+    "alternatives": [],
+    "tags": [
+      "cardio",
+      "bodyweight",
+      "compound",
+      "endurance"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 12,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 30
+    }
+  },
+  {
+    "exerciseId": "EX_CARDIO_021",
+    "name": "High Knees",
+    "bodyParts": [
+      "Cardio"
+    ],
+    "targetMuscles": [
+      "Cardiovascular System"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Legs"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Cardio",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the high knees session.",
+      "Ensure your posture is upright, core is braced, and breathing is steady.",
+      "Perform the rhythmic cardio movement with a consistent pace.",
+      "Maintain target intensity for the scheduled duration or reps."
+    ],
+    "tips": [
+      "Focus on nasal breathing to control your heart rate.",
+      "Keep impact light on your joints by landing softly."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Collapsing your posture when fatigued."
+    ],
+    "alternatives": [],
+    "tags": [
+      "cardio",
+      "bodyweight",
+      "compound",
+      "endurance"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 12,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 30
+    }
+  },
+  {
+    "exerciseId": "EX_CARDIO_022",
+    "name": "Butt Kicks",
+    "bodyParts": [
+      "Cardio"
+    ],
+    "targetMuscles": [
+      "Cardiovascular System"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Legs"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Cardio",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the butt kicks session.",
+      "Ensure your posture is upright, core is braced, and breathing is steady.",
+      "Perform the rhythmic cardio movement with a consistent pace.",
+      "Maintain target intensity for the scheduled duration or reps."
+    ],
+    "tips": [
+      "Focus on nasal breathing to control your heart rate.",
+      "Keep impact light on your joints by landing softly."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Collapsing your posture when fatigued."
+    ],
+    "alternatives": [],
+    "tags": [
+      "cardio",
+      "bodyweight",
+      "compound",
+      "endurance"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 12,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 30
+    }
+  },
+  {
+    "exerciseId": "EX_CARDIO_023",
+    "name": "Skater Jump",
+    "bodyParts": [
+      "Cardio"
+    ],
+    "targetMuscles": [
+      "Cardiovascular System"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Legs"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Cardio",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the skater jump session.",
+      "Ensure your posture is upright, core is braced, and breathing is steady.",
+      "Perform the rhythmic cardio movement with a consistent pace.",
+      "Maintain target intensity for the scheduled duration or reps."
+    ],
+    "tips": [
+      "Focus on nasal breathing to control your heart rate.",
+      "Keep impact light on your joints by landing softly."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Collapsing your posture when fatigued."
+    ],
+    "alternatives": [],
+    "tags": [
+      "cardio",
+      "bodyweight",
+      "compound",
+      "endurance"
+    ],
+    "ai": {
+      "fatigueScore": 6,
+      "recoveryHours": 18,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 30
+    }
+  },
+  {
+    "exerciseId": "EX_CARDIO_024",
+    "name": "Burpee",
+    "bodyParts": [
+      "Cardio"
+    ],
+    "targetMuscles": [
+      "Cardiovascular System"
+    ],
+    "secondaryMuscles": [
+      "Chest",
+      "Core",
+      "Legs"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Cardio",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the burpee session.",
+      "Ensure your posture is upright, core is braced, and breathing is steady.",
+      "Perform the rhythmic cardio movement with a consistent pace.",
+      "Maintain target intensity for the scheduled duration or reps."
+    ],
+    "tips": [
+      "Focus on nasal breathing to control your heart rate.",
+      "Keep impact light on your joints by landing softly."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Collapsing your posture when fatigued."
+    ],
+    "alternatives": [],
+    "tags": [
+      "cardio",
+      "bodyweight",
+      "compound",
+      "endurance"
+    ],
+    "ai": {
+      "fatigueScore": 6,
+      "recoveryHours": 18,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 30
+    }
+  },
+  {
+    "exerciseId": "EX_CARDIO_025",
+    "name": "Half Burpee",
+    "bodyParts": [
+      "Cardio"
+    ],
+    "targetMuscles": [
+      "Cardiovascular System"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Legs"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Cardio",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the half burpee session.",
+      "Ensure your posture is upright, core is braced, and breathing is steady.",
+      "Perform the rhythmic cardio movement with a consistent pace.",
+      "Maintain target intensity for the scheduled duration or reps."
+    ],
+    "tips": [
+      "Focus on nasal breathing to control your heart rate.",
+      "Keep impact light on your joints by landing softly."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Collapsing your posture when fatigued."
+    ],
+    "alternatives": [],
+    "tags": [
+      "cardio",
+      "bodyweight",
+      "compound",
+      "endurance"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 12,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 30
+    }
+  },
+  {
+    "exerciseId": "EX_CARDIO_026",
+    "name": "Mountain Climber",
+    "bodyParts": [
+      "Cardio"
+    ],
+    "targetMuscles": [
+      "Cardiovascular System"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Legs"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Core",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the mountain climber session.",
+      "Ensure your posture is upright, core is braced, and breathing is steady.",
+      "Perform the rhythmic cardio movement with a consistent pace.",
+      "Maintain target intensity for the scheduled duration or reps."
+    ],
+    "tips": [
+      "Focus on nasal breathing to control your heart rate.",
+      "Keep impact light on your joints by landing softly."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Collapsing your posture when fatigued."
+    ],
+    "alternatives": [],
+    "tags": [
+      "cardio",
+      "bodyweight",
+      "compound",
+      "endurance"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 12,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 30
+    }
+  },
+  {
+    "exerciseId": "EX_CARDIO_027",
+    "name": "Cross-Body Mountain Climber",
+    "bodyParts": [
+      "Cardio"
+    ],
+    "targetMuscles": [
+      "Cardiovascular System"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Legs"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Core",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the cross-body mountain climber session.",
+      "Ensure your posture is upright, core is braced, and breathing is steady.",
+      "Perform the rhythmic cardio movement with a consistent pace.",
+      "Maintain target intensity for the scheduled duration or reps."
+    ],
+    "tips": [
+      "Focus on nasal breathing to control your heart rate.",
+      "Keep impact light on your joints by landing softly."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Collapsing your posture when fatigued."
+    ],
+    "alternatives": [],
+    "tags": [
+      "cardio",
+      "bodyweight",
+      "compound",
+      "endurance"
+    ],
+    "ai": {
+      "fatigueScore": 6,
+      "recoveryHours": 18,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 30
+    }
+  },
+  {
+    "exerciseId": "EX_CARDIO_028",
+    "name": "Bear Crawl",
+    "bodyParts": [
+      "Cardio"
+    ],
+    "targetMuscles": [
+      "Cardiovascular System"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Legs"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Cardio",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the bear crawl session.",
+      "Ensure your posture is upright, core is braced, and breathing is steady.",
+      "Perform the rhythmic cardio movement with a consistent pace.",
+      "Maintain target intensity for the scheduled duration or reps."
+    ],
+    "tips": [
+      "Focus on nasal breathing to control your heart rate.",
+      "Keep impact light on your joints by landing softly."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Collapsing your posture when fatigued."
+    ],
+    "alternatives": [],
+    "tags": [
+      "cardio",
+      "bodyweight",
+      "compound",
+      "endurance"
+    ],
+    "ai": {
+      "fatigueScore": 6,
+      "recoveryHours": 18,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 30
+    }
+  },
+  {
+    "exerciseId": "EX_CARDIO_029",
+    "name": "Crab Walk",
+    "bodyParts": [
+      "Cardio"
+    ],
+    "targetMuscles": [
+      "Cardiovascular System"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Legs"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Cardio",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the crab walk session.",
+      "Ensure your posture is upright, core is braced, and breathing is steady.",
+      "Perform the rhythmic cardio movement with a consistent pace.",
+      "Maintain target intensity for the scheduled duration or reps."
+    ],
+    "tips": [
+      "Focus on nasal breathing to control your heart rate.",
+      "Keep impact light on your joints by landing softly."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Collapsing your posture when fatigued."
+    ],
+    "alternatives": [],
+    "tags": [
+      "cardio",
+      "bodyweight",
+      "compound",
+      "endurance"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 12,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 30
+    }
+  },
+  {
+    "exerciseId": "EX_CARDIO_030",
+    "name": "Battle Rope Waves",
+    "bodyParts": [
+      "Cardio"
+    ],
+    "targetMuscles": [
+      "Cardiovascular System"
+    ],
+    "secondaryMuscles": [
+      "Shoulders",
+      "Arms"
+    ],
+    "equipments": [
+      "Other"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Cardio",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the battle rope waves session.",
+      "Ensure your posture is upright, core is braced, and breathing is steady.",
+      "Perform the rhythmic cardio movement with a consistent pace.",
+      "Maintain target intensity for the scheduled duration or reps."
+    ],
+    "tips": [
+      "Focus on nasal breathing to control your heart rate.",
+      "Keep impact light on your joints by landing softly."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Collapsing your posture when fatigued."
+    ],
+    "alternatives": [],
+    "tags": [
+      "cardio",
+      "other",
+      "compound",
+      "endurance"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 12,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 30
+    }
+  },
+  {
+    "exerciseId": "EX_CARDIO_031",
+    "name": "Alternating Battle Rope Waves",
+    "bodyParts": [
+      "Cardio"
+    ],
+    "targetMuscles": [
+      "Cardiovascular System"
+    ],
+    "secondaryMuscles": [
+      "Shoulders",
+      "Arms"
+    ],
+    "equipments": [
+      "Other"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Cardio",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the alternating battle rope waves session.",
+      "Ensure your posture is upright, core is braced, and breathing is steady.",
+      "Perform the rhythmic cardio movement with a consistent pace.",
+      "Maintain target intensity for the scheduled duration or reps."
+    ],
+    "tips": [
+      "Focus on nasal breathing to control your heart rate.",
+      "Keep impact light on your joints by landing softly."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Collapsing your posture when fatigued."
+    ],
+    "alternatives": [],
+    "tags": [
+      "cardio",
+      "other",
+      "compound",
+      "endurance"
+    ],
+    "ai": {
+      "fatigueScore": 6,
+      "recoveryHours": 18,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 30
+    }
+  },
+  {
+    "exerciseId": "EX_CARDIO_032",
+    "name": "Battle Rope Slams",
+    "bodyParts": [
+      "Cardio"
+    ],
+    "targetMuscles": [
+      "Cardiovascular System"
+    ],
+    "secondaryMuscles": [
+      "Shoulders",
+      "Core"
+    ],
+    "equipments": [
+      "Other"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Cardio",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the battle rope slams session.",
+      "Ensure your posture is upright, core is braced, and breathing is steady.",
+      "Perform the rhythmic cardio movement with a consistent pace.",
+      "Maintain target intensity for the scheduled duration or reps."
+    ],
+    "tips": [
+      "Focus on nasal breathing to control your heart rate.",
+      "Keep impact light on your joints by landing softly."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Collapsing your posture when fatigued."
+    ],
+    "alternatives": [],
+    "tags": [
+      "cardio",
+      "other",
+      "compound",
+      "endurance"
+    ],
+    "ai": {
+      "fatigueScore": 6,
+      "recoveryHours": 18,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 30
+    }
+  },
+  {
+    "exerciseId": "EX_CARDIO_033",
+    "name": "Sled Push",
+    "bodyParts": [
+      "Cardio"
+    ],
+    "targetMuscles": [
+      "Cardiovascular System"
+    ],
+    "secondaryMuscles": [
+      "Quadriceps",
+      "Glutes"
+    ],
+    "equipments": [
+      "Other"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Carry",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the sled push session.",
+      "Ensure your posture is upright, core is braced, and breathing is steady.",
+      "Perform the rhythmic cardio movement with a consistent pace.",
+      "Maintain target intensity for the scheduled duration or reps."
+    ],
+    "tips": [
+      "Focus on nasal breathing to control your heart rate.",
+      "Keep impact light on your joints by landing softly."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Collapsing your posture when fatigued."
+    ],
+    "alternatives": [],
+    "tags": [
+      "cardio",
+      "other",
+      "compound",
+      "endurance"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 12,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 30
+    }
+  },
+  {
+    "exerciseId": "EX_CARDIO_034",
+    "name": "Sled Pull",
+    "bodyParts": [
+      "Cardio"
+    ],
+    "targetMuscles": [
+      "Cardiovascular System"
+    ],
+    "secondaryMuscles": [
+      "Back",
+      "Legs"
+    ],
+    "equipments": [
+      "Other"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Carry",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the sled pull session.",
+      "Ensure your posture is upright, core is braced, and breathing is steady.",
+      "Perform the rhythmic cardio movement with a consistent pace.",
+      "Maintain target intensity for the scheduled duration or reps."
+    ],
+    "tips": [
+      "Focus on nasal breathing to control your heart rate.",
+      "Keep impact light on your joints by landing softly."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Collapsing your posture when fatigued."
+    ],
+    "alternatives": [],
+    "tags": [
+      "cardio",
+      "other",
+      "compound",
+      "endurance"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 12,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 30
+    }
+  },
+  {
+    "exerciseId": "EX_CARDIO_035",
+    "name": "Farmer's Carry",
+    "bodyParts": [
+      "Cardio"
+    ],
+    "targetMuscles": [
+      "Cardiovascular System"
+    ],
+    "secondaryMuscles": [
+      "Grip Muscles",
+      "Trapezius"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Carry",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the farmer's carry session.",
+      "Ensure your posture is upright, core is braced, and breathing is steady.",
+      "Perform the rhythmic cardio movement with a consistent pace.",
+      "Maintain target intensity for the scheduled duration or reps."
+    ],
+    "tips": [
+      "Focus on nasal breathing to control your heart rate.",
+      "Keep impact light on your joints by landing softly."
+    ],
+    "commonMistakes": [
+      "Holding your breath or breathing shallowly.",
+      "Collapsing your posture when fatigued."
+    ],
+    "alternatives": [],
+    "tags": [
+      "cardio",
+      "dumbbell",
+      "compound",
+      "endurance"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 12,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 30
+    }
+  }
+]

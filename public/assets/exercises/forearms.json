@@ -1,0 +1,1100 @@
+[
+  {
+    "exerciseId": "EX_FOREARMS_001",
+    "name": "Barbell Wrist Curl",
+    "bodyParts": [
+      "Forearms"
+    ],
+    "targetMuscles": [
+      "Wrist Flexors"
+    ],
+    "secondaryMuscles": [
+      "Wrist Extensors",
+      "Wrist Flexors"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Sit on a bench with your forearms resting flat on your thighs or the bench pad.",
+      "Hold the weight with an underhand grip (palms facing up), letting your hands hang over the edge.",
+      "Curl your wrists upward, squeezing your forearms at the top.",
+      "Slowly lower the weight back down to the starting position."
+    ],
+    "tips": [
+      "Use a controlled tempo without using body momentum.",
+      "Maintain a strong, firm grip throughout the set."
+    ],
+    "commonMistakes": [
+      "Moving the elbows or shoulders during wrist isolation curls.",
+      "Using weights that are too heavy, leading to poor range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "forearms",
+      "barbell",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 18,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_FOREARMS_002",
+    "name": "Behind-the-Back Barbell Wrist Curl",
+    "bodyParts": [
+      "Forearms"
+    ],
+    "targetMuscles": [
+      "Wrist Flexors"
+    ],
+    "secondaryMuscles": [
+      "Wrist Extensors",
+      "Wrist Flexors"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Sit on a bench with your forearms resting flat on your thighs or the bench pad.",
+      "Hold the weight with an underhand grip (palms facing up), letting your hands hang over the edge.",
+      "Curl your wrists upward, squeezing your forearms at the top.",
+      "Slowly lower the weight back down to the starting position."
+    ],
+    "tips": [
+      "Use a controlled tempo without using body momentum.",
+      "Maintain a strong, firm grip throughout the set."
+    ],
+    "commonMistakes": [
+      "Moving the elbows or shoulders during wrist isolation curls.",
+      "Using weights that are too heavy, leading to poor range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "forearms",
+      "barbell",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 18,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_FOREARMS_003",
+    "name": "Barbell Reverse Wrist Curl",
+    "bodyParts": [
+      "Forearms"
+    ],
+    "targetMuscles": [
+      "Wrist Extensors"
+    ],
+    "secondaryMuscles": [
+      "Wrist Extensors",
+      "Wrist Flexors"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Sit on a bench with your forearms resting flat on your thighs or the bench pad.",
+      "Hold the weight with an overhand grip (palms facing down), letting your hands hang over the edge.",
+      "Curl your wrists upward, raising the weight as high as possible.",
+      "Slowly lower the weight back down to the starting position."
+    ],
+    "tips": [
+      "Use a controlled tempo without using body momentum.",
+      "Maintain a strong, firm grip throughout the set."
+    ],
+    "commonMistakes": [
+      "Moving the elbows or shoulders during wrist isolation curls.",
+      "Using weights that are too heavy, leading to poor range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "forearms",
+      "barbell",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 18,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_FOREARMS_004",
+    "name": "Dumbbell Wrist Curl",
+    "bodyParts": [
+      "Forearms"
+    ],
+    "targetMuscles": [
+      "Wrist Flexors"
+    ],
+    "secondaryMuscles": [
+      "Wrist Extensors",
+      "Wrist Flexors"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Sit on a bench with your forearms resting flat on your thighs or the bench pad.",
+      "Hold the weight with an underhand grip (palms facing up), letting your hands hang over the edge.",
+      "Curl your wrists upward, squeezing your forearms at the top.",
+      "Slowly lower the weight back down to the starting position."
+    ],
+    "tips": [
+      "Use a controlled tempo without using body momentum.",
+      "Maintain a strong, firm grip throughout the set."
+    ],
+    "commonMistakes": [
+      "Moving the elbows or shoulders during wrist isolation curls.",
+      "Using weights that are too heavy, leading to poor range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "forearms",
+      "dumbbell",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 18,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_FOREARMS_005",
+    "name": "Dumbbell Reverse Wrist Curl",
+    "bodyParts": [
+      "Forearms"
+    ],
+    "targetMuscles": [
+      "Wrist Extensors"
+    ],
+    "secondaryMuscles": [
+      "Wrist Extensors",
+      "Wrist Flexors"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Sit on a bench with your forearms resting flat on your thighs or the bench pad.",
+      "Hold the weight with an overhand grip (palms facing down), letting your hands hang over the edge.",
+      "Curl your wrists upward, raising the weight as high as possible.",
+      "Slowly lower the weight back down to the starting position."
+    ],
+    "tips": [
+      "Use a controlled tempo without using body momentum.",
+      "Maintain a strong, firm grip throughout the set."
+    ],
+    "commonMistakes": [
+      "Moving the elbows or shoulders during wrist isolation curls.",
+      "Using weights that are too heavy, leading to poor range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "forearms",
+      "dumbbell",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 18,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_FOREARMS_006",
+    "name": "Single-Arm Dumbbell Wrist Curl",
+    "bodyParts": [
+      "Forearms"
+    ],
+    "targetMuscles": [
+      "Wrist Flexors"
+    ],
+    "secondaryMuscles": [
+      "Wrist Extensors",
+      "Wrist Flexors"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Sit on a bench with your forearms resting flat on your thighs or the bench pad.",
+      "Hold the weight with an underhand grip (palms facing up), letting your hands hang over the edge.",
+      "Curl your wrists upward, squeezing your forearms at the top.",
+      "Slowly lower the weight back down to the starting position."
+    ],
+    "tips": [
+      "Use a controlled tempo without using body momentum.",
+      "Maintain a strong, firm grip throughout the set."
+    ],
+    "commonMistakes": [
+      "Moving the elbows or shoulders during wrist isolation curls.",
+      "Using weights that are too heavy, leading to poor range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "forearms",
+      "dumbbell",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 18,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_FOREARMS_007",
+    "name": "Single-Arm Reverse Wrist Curl",
+    "bodyParts": [
+      "Forearms"
+    ],
+    "targetMuscles": [
+      "Wrist Extensors"
+    ],
+    "secondaryMuscles": [
+      "Wrist Extensors",
+      "Wrist Flexors"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Sit on a bench with your forearms resting flat on your thighs or the bench pad.",
+      "Hold the weight with an overhand grip (palms facing down), letting your hands hang over the edge.",
+      "Curl your wrists upward, raising the weight as high as possible.",
+      "Slowly lower the weight back down to the starting position."
+    ],
+    "tips": [
+      "Use a controlled tempo without using body momentum.",
+      "Maintain a strong, firm grip throughout the set."
+    ],
+    "commonMistakes": [
+      "Moving the elbows or shoulders during wrist isolation curls.",
+      "Using weights that are too heavy, leading to poor range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "forearms",
+      "dumbbell",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 18,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_FOREARMS_008",
+    "name": "EZ Bar Reverse Curl",
+    "bodyParts": [
+      "Forearms"
+    ],
+    "targetMuscles": [
+      "Brachioradialis"
+    ],
+    "secondaryMuscles": [
+      "Biceps Brachii",
+      "Wrist Extensors"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the ez bar reverse curl.",
+      "Ensure your wrists are positioned to curl or your hands are prepared to hold/carry.",
+      "Perform the flexion, extension, or hold strictly using your forearm and grip strength.",
+      "Slowly release or complete the repetition under control."
+    ],
+    "tips": [
+      "Use a controlled tempo without using body momentum.",
+      "Maintain a strong, firm grip throughout the set."
+    ],
+    "commonMistakes": [
+      "Moving the elbows or shoulders during wrist isolation curls.",
+      "Using weights that are too heavy, leading to poor range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "forearms",
+      "barbell",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 18,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_FOREARMS_009",
+    "name": "Barbell Reverse Curl",
+    "bodyParts": [
+      "Forearms"
+    ],
+    "targetMuscles": [
+      "Brachioradialis"
+    ],
+    "secondaryMuscles": [
+      "Biceps Brachii",
+      "Wrist Extensors"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the barbell reverse curl.",
+      "Ensure your wrists are positioned to curl or your hands are prepared to hold/carry.",
+      "Perform the flexion, extension, or hold strictly using your forearm and grip strength.",
+      "Slowly release or complete the repetition under control."
+    ],
+    "tips": [
+      "Use a controlled tempo without using body momentum.",
+      "Maintain a strong, firm grip throughout the set."
+    ],
+    "commonMistakes": [
+      "Moving the elbows or shoulders during wrist isolation curls.",
+      "Using weights that are too heavy, leading to poor range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "forearms",
+      "barbell",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 18,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_FOREARMS_010",
+    "name": "Dumbbell Reverse Curl",
+    "bodyParts": [
+      "Forearms"
+    ],
+    "targetMuscles": [
+      "Brachioradialis"
+    ],
+    "secondaryMuscles": [
+      "Biceps Brachii",
+      "Wrist Extensors"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the dumbbell reverse curl.",
+      "Ensure your wrists are positioned to curl or your hands are prepared to hold/carry.",
+      "Perform the flexion, extension, or hold strictly using your forearm and grip strength.",
+      "Slowly release or complete the repetition under control."
+    ],
+    "tips": [
+      "Use a controlled tempo without using body momentum.",
+      "Maintain a strong, firm grip throughout the set."
+    ],
+    "commonMistakes": [
+      "Moving the elbows or shoulders during wrist isolation curls.",
+      "Using weights that are too heavy, leading to poor range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "forearms",
+      "dumbbell",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 18,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_FOREARMS_011",
+    "name": "Hammer Curl",
+    "bodyParts": [
+      "Forearms"
+    ],
+    "targetMuscles": [
+      "Brachioradialis"
+    ],
+    "secondaryMuscles": [
+      "Biceps Brachii",
+      "Wrist Flexors"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the hammer curl.",
+      "Ensure your wrists are positioned to curl or your hands are prepared to hold/carry.",
+      "Perform the flexion, extension, or hold strictly using your forearm and grip strength.",
+      "Slowly release or complete the repetition under control."
+    ],
+    "tips": [
+      "Use a controlled tempo without using body momentum.",
+      "Maintain a strong, firm grip throughout the set."
+    ],
+    "commonMistakes": [
+      "Moving the elbows or shoulders during wrist isolation curls.",
+      "Using weights that are too heavy, leading to poor range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "forearms",
+      "dumbbell",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 18,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_FOREARMS_012",
+    "name": "Cross-Body Hammer Curl",
+    "bodyParts": [
+      "Forearms"
+    ],
+    "targetMuscles": [
+      "Brachioradialis"
+    ],
+    "secondaryMuscles": [
+      "Biceps Brachii",
+      "Wrist Flexors"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the cross-body hammer curl.",
+      "Ensure your wrists are positioned to curl or your hands are prepared to hold/carry.",
+      "Perform the flexion, extension, or hold strictly using your forearm and grip strength.",
+      "Slowly release or complete the repetition under control."
+    ],
+    "tips": [
+      "Use a controlled tempo without using body momentum.",
+      "Maintain a strong, firm grip throughout the set."
+    ],
+    "commonMistakes": [
+      "Moving the elbows or shoulders during wrist isolation curls.",
+      "Using weights that are too heavy, leading to poor range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "forearms",
+      "dumbbell",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 18,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_FOREARMS_013",
+    "name": "Cable Wrist Curl",
+    "bodyParts": [
+      "Forearms"
+    ],
+    "targetMuscles": [
+      "Wrist Flexors"
+    ],
+    "secondaryMuscles": [
+      "Wrist Extensors",
+      "Wrist Flexors"
+    ],
+    "equipments": [
+      "Cable"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Sit on a bench with your forearms resting flat on your thighs or the bench pad.",
+      "Hold the weight with an underhand grip (palms facing up), letting your hands hang over the edge.",
+      "Curl your wrists upward, squeezing your forearms at the top.",
+      "Slowly lower the weight back down to the starting position."
+    ],
+    "tips": [
+      "Use a controlled tempo without using body momentum.",
+      "Maintain a strong, firm grip throughout the set."
+    ],
+    "commonMistakes": [
+      "Moving the elbows or shoulders during wrist isolation curls.",
+      "Using weights that are too heavy, leading to poor range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "forearms",
+      "cable",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 18,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_FOREARMS_014",
+    "name": "Cable Reverse Wrist Curl",
+    "bodyParts": [
+      "Forearms"
+    ],
+    "targetMuscles": [
+      "Wrist Extensors"
+    ],
+    "secondaryMuscles": [
+      "Wrist Extensors",
+      "Wrist Flexors"
+    ],
+    "equipments": [
+      "Cable"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Sit on a bench with your forearms resting flat on your thighs or the bench pad.",
+      "Hold the weight with an overhand grip (palms facing down), letting your hands hang over the edge.",
+      "Curl your wrists upward, raising the weight as high as possible.",
+      "Slowly lower the weight back down to the starting position."
+    ],
+    "tips": [
+      "Use a controlled tempo without using body momentum.",
+      "Maintain a strong, firm grip throughout the set."
+    ],
+    "commonMistakes": [
+      "Moving the elbows or shoulders during wrist isolation curls.",
+      "Using weights that are too heavy, leading to poor range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "forearms",
+      "cable",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 18,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_FOREARMS_015",
+    "name": "Cable Reverse Curl",
+    "bodyParts": [
+      "Forearms"
+    ],
+    "targetMuscles": [
+      "Brachioradialis"
+    ],
+    "secondaryMuscles": [
+      "Biceps Brachii",
+      "Wrist Extensors"
+    ],
+    "equipments": [
+      "Cable"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the cable reverse curl.",
+      "Ensure your wrists are positioned to curl or your hands are prepared to hold/carry.",
+      "Perform the flexion, extension, or hold strictly using your forearm and grip strength.",
+      "Slowly release or complete the repetition under control."
+    ],
+    "tips": [
+      "Use a controlled tempo without using body momentum.",
+      "Maintain a strong, firm grip throughout the set."
+    ],
+    "commonMistakes": [
+      "Moving the elbows or shoulders during wrist isolation curls.",
+      "Using weights that are too heavy, leading to poor range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "forearms",
+      "cable",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 18,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_FOREARMS_016",
+    "name": "Wrist Roller",
+    "bodyParts": [
+      "Forearms"
+    ],
+    "targetMuscles": [
+      "Wrist Flexors"
+    ],
+    "secondaryMuscles": [
+      "Wrist Extensors"
+    ],
+    "equipments": [
+      "Other"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the wrist roller.",
+      "Ensure your wrists are positioned to curl or your hands are prepared to hold/carry.",
+      "Perform the flexion, extension, or hold strictly using your forearm and grip strength.",
+      "Slowly release or complete the repetition under control."
+    ],
+    "tips": [
+      "Use a controlled tempo without using body momentum.",
+      "Maintain a strong, firm grip throughout the set."
+    ],
+    "commonMistakes": [
+      "Moving the elbows or shoulders during wrist isolation curls.",
+      "Using weights that are too heavy, leading to poor range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "forearms",
+      "other",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 18,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_FOREARMS_017",
+    "name": "Farmer's Carry",
+    "bodyParts": [
+      "Forearms"
+    ],
+    "targetMuscles": [
+      "Grip Muscles"
+    ],
+    "secondaryMuscles": [
+      "Forearms",
+      "Trapezius",
+      "Core"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Carry",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand tall, holding heavy dumbbells or kettlebells in each hand at your sides.",
+      "Engage your core, pull your shoulders back, and look straight ahead.",
+      "Walk forward with slow, controlled steps for the designated distance or time.",
+      "Carefully lower the weights to the floor once completed."
+    ],
+    "tips": [
+      "Keep your posture upright; do not lean forward or let your shoulders sag."
+    ],
+    "commonMistakes": [
+      "Rushing the walk.",
+      "Rounding the upper back."
+    ],
+    "alternatives": [],
+    "tags": [
+      "forearms",
+      "dumbbell",
+      "compound",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 5,
+      "recoveryHours": 36,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Medium",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_FOREARMS_018",
+    "name": "Single-Arm Farmer's Carry",
+    "bodyParts": [
+      "Forearms"
+    ],
+    "targetMuscles": [
+      "Grip Muscles"
+    ],
+    "secondaryMuscles": [
+      "Forearms",
+      "Trapezius",
+      "Core"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Carry",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand tall, holding heavy dumbbells or kettlebells in each hand at your sides.",
+      "Engage your core, pull your shoulders back, and look straight ahead.",
+      "Walk forward with slow, controlled steps for the designated distance or time.",
+      "Carefully lower the weights to the floor once completed."
+    ],
+    "tips": [
+      "Keep your posture upright; do not lean forward or let your shoulders sag."
+    ],
+    "commonMistakes": [
+      "Rushing the walk.",
+      "Rounding the upper back."
+    ],
+    "alternatives": [],
+    "tags": [
+      "forearms",
+      "dumbbell",
+      "compound",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 5,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Medium",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_FOREARMS_019",
+    "name": "Plate Pinch Hold",
+    "bodyParts": [
+      "Forearms"
+    ],
+    "targetMuscles": [
+      "Grip Muscles"
+    ],
+    "secondaryMuscles": [
+      "Forearms"
+    ],
+    "equipments": [
+      "Other"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Hold",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the plate pinch hold.",
+      "Ensure your wrists are positioned to curl or your hands are prepared to hold/carry.",
+      "Perform the flexion, extension, or hold strictly using your forearm and grip strength.",
+      "Slowly release or complete the repetition under control."
+    ],
+    "tips": [
+      "Use a controlled tempo without using body momentum.",
+      "Maintain a strong, firm grip throughout the set."
+    ],
+    "commonMistakes": [
+      "Moving the elbows or shoulders during wrist isolation curls.",
+      "Using weights that are too heavy, leading to poor range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "forearms",
+      "other",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 18,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_FOREARMS_020",
+    "name": "Dead Hang",
+    "bodyParts": [
+      "Forearms"
+    ],
+    "targetMuscles": [
+      "Grip Muscles"
+    ],
+    "secondaryMuscles": [
+      "Forearms",
+      "Latissimus Dorsi"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Hold",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Grab a pull-up bar with an overhand grip (palms facing forward).",
+      "Lift your feet off the ground so you are hanging freely.",
+      "Keep your shoulders active (slightly retracted down) and hang for as long as possible.",
+      "Carefully step down to the ground when finished."
+    ],
+    "tips": [
+      "Use a controlled tempo without using body momentum.",
+      "Maintain a strong, firm grip throughout the set."
+    ],
+    "commonMistakes": [
+      "Moving the elbows or shoulders during wrist isolation curls.",
+      "Using weights that are too heavy, leading to poor range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "forearms",
+      "bodyweight",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 18,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  }
+]

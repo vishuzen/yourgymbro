@@ -1,0 +1,1615 @@
+[
+  {
+    "exerciseId": "EX_GLUTES_001",
+    "name": "Barbell Hip Thrust",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Glutes"
+    ],
+    "secondaryMuscles": [
+      "Hamstrings",
+      "Quadriceps"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Glute Bridge",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Sit on the floor with your upper back resting against a bench and place the bar/weight across your hips.",
+      "Plant your feet firmly on the ground, shoulder-width apart, knees bent at 90 degrees.",
+      "Drive through your heels to raise your hips until your thighs and torso are in a straight line.",
+      "Lower your hips under control back to the starting position."
+    ],
+    "tips": [
+      "Focus on a strong peak contraction and squeeze the glutes at the top.",
+      "Minimize lower back arching to keep the load on the glutes."
+    ],
+    "commonMistakes": [
+      "Hyperextending the lower back at the top of the movement.",
+      "Using hamstring or quad dominance instead of isolating the glutes."
+    ],
+    "alternatives": [],
+    "tags": [
+      "glutes",
+      "barbell",
+      "compound",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Medium",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_GLUTES_002",
+    "name": "Smith Machine Hip Thrust",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Glutes"
+    ],
+    "secondaryMuscles": [
+      "Hamstrings",
+      "Quadriceps"
+    ],
+    "equipments": [
+      "Machine"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Glute Bridge",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Sit on the floor with your upper back resting against a bench and place the bar/weight across your hips.",
+      "Plant your feet firmly on the ground, shoulder-width apart, knees bent at 90 degrees.",
+      "Drive through your heels to raise your hips until your thighs and torso are in a straight line.",
+      "Lower your hips under control back to the starting position."
+    ],
+    "tips": [
+      "Focus on a strong peak contraction and squeeze the glutes at the top.",
+      "Minimize lower back arching to keep the load on the glutes."
+    ],
+    "commonMistakes": [
+      "Hyperextending the lower back at the top of the movement.",
+      "Using hamstring or quad dominance instead of isolating the glutes."
+    ],
+    "alternatives": [],
+    "tags": [
+      "glutes",
+      "machine",
+      "compound",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_GLUTES_003",
+    "name": "Single-Leg Hip Thrust",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Glutes"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hamstrings"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Glute Bridge",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": true,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Sit on the floor with your upper back resting against a bench and place the bar/weight across your hips.",
+      "Plant your feet firmly on the ground, shoulder-width apart, knees bent at 90 degrees.",
+      "Drive through your heels to raise your hips until your thighs and torso are in a straight line.",
+      "Lower your hips under control back to the starting position."
+    ],
+    "tips": [
+      "Focus on a strong peak contraction and squeeze the glutes at the top.",
+      "Minimize lower back arching to keep the load on the glutes."
+    ],
+    "commonMistakes": [
+      "Hyperextending the lower back at the top of the movement.",
+      "Using hamstring or quad dominance instead of isolating the glutes."
+    ],
+    "alternatives": [],
+    "tags": [
+      "glutes",
+      "bodyweight",
+      "compound",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_GLUTES_004",
+    "name": "Dumbbell Hip Thrust",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Glutes"
+    ],
+    "secondaryMuscles": [
+      "Hamstrings",
+      "Quadriceps"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Glute Bridge",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Sit on the floor with your upper back resting against a bench and place the bar/weight across your hips.",
+      "Plant your feet firmly on the ground, shoulder-width apart, knees bent at 90 degrees.",
+      "Drive through your heels to raise your hips until your thighs and torso are in a straight line.",
+      "Lower your hips under control back to the starting position."
+    ],
+    "tips": [
+      "Focus on a strong peak contraction and squeeze the glutes at the top.",
+      "Minimize lower back arching to keep the load on the glutes."
+    ],
+    "commonMistakes": [
+      "Hyperextending the lower back at the top of the movement.",
+      "Using hamstring or quad dominance instead of isolating the glutes."
+    ],
+    "alternatives": [],
+    "tags": [
+      "glutes",
+      "dumbbell",
+      "compound",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_GLUTES_005",
+    "name": "Glute Bridge",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Glutes"
+    ],
+    "secondaryMuscles": [
+      "Hamstrings",
+      "Quadriceps",
+      "Abductors"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Glute Bridge",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Sit on the floor with your upper back resting against a bench and place the bar/weight across your hips.",
+      "Plant your feet firmly on the ground, shoulder-width apart, knees bent at 90 degrees.",
+      "Drive through your heels to raise your hips until your thighs and torso are in a straight line.",
+      "Lower your hips under control back to the starting position."
+    ],
+    "tips": [
+      "Focus on a strong peak contraction and squeeze the glutes at the top.",
+      "Minimize lower back arching to keep the load on the glutes."
+    ],
+    "commonMistakes": [
+      "Hyperextending the lower back at the top of the movement.",
+      "Using hamstring or quad dominance instead of isolating the glutes."
+    ],
+    "alternatives": [],
+    "tags": [
+      "glutes",
+      "bodyweight",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_GLUTES_006",
+    "name": "Single-Leg Glute Bridge",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Glutes"
+    ],
+    "secondaryMuscles": [
+      "Hamstrings",
+      "Quadriceps",
+      "Abductors"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Glute Bridge",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": true,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Sit on the floor with your upper back resting against a bench and place the bar/weight across your hips.",
+      "Plant your feet firmly on the ground, shoulder-width apart, knees bent at 90 degrees.",
+      "Drive through your heels to raise your hips until your thighs and torso are in a straight line.",
+      "Lower your hips under control back to the starting position."
+    ],
+    "tips": [
+      "Focus on a strong peak contraction and squeeze the glutes at the top.",
+      "Minimize lower back arching to keep the load on the glutes."
+    ],
+    "commonMistakes": [
+      "Hyperextending the lower back at the top of the movement.",
+      "Using hamstring or quad dominance instead of isolating the glutes."
+    ],
+    "alternatives": [],
+    "tags": [
+      "glutes",
+      "bodyweight",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_GLUTES_007",
+    "name": "Weighted Glute Bridge",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Glutes"
+    ],
+    "secondaryMuscles": [
+      "Hamstrings",
+      "Quadriceps",
+      "Abductors"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Glute Bridge",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Sit on the floor with your upper back resting against a bench and place the bar/weight across your hips.",
+      "Plant your feet firmly on the ground, shoulder-width apart, knees bent at 90 degrees.",
+      "Drive through your heels to raise your hips until your thighs and torso are in a straight line.",
+      "Lower your hips under control back to the starting position."
+    ],
+    "tips": [
+      "Focus on a strong peak contraction and squeeze the glutes at the top.",
+      "Minimize lower back arching to keep the load on the glutes."
+    ],
+    "commonMistakes": [
+      "Hyperextending the lower back at the top of the movement.",
+      "Using hamstring or quad dominance instead of isolating the glutes."
+    ],
+    "alternatives": [],
+    "tags": [
+      "glutes",
+      "dumbbell",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_GLUTES_008",
+    "name": "Feet-Elevated Glute Bridge",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Glutes"
+    ],
+    "secondaryMuscles": [
+      "Hamstrings"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Glute Bridge",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Sit on the floor with your upper back resting against a bench and place the bar/weight across your hips.",
+      "Plant your feet firmly on the ground, shoulder-width apart, knees bent at 90 degrees.",
+      "Drive through your heels to raise your hips until your thighs and torso are in a straight line.",
+      "Lower your hips under control back to the starting position."
+    ],
+    "tips": [
+      "Focus on a strong peak contraction and squeeze the glutes at the top.",
+      "Minimize lower back arching to keep the load on the glutes."
+    ],
+    "commonMistakes": [
+      "Hyperextending the lower back at the top of the movement.",
+      "Using hamstring or quad dominance instead of isolating the glutes."
+    ],
+    "alternatives": [],
+    "tags": [
+      "glutes",
+      "bodyweight",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_GLUTES_009",
+    "name": "Cable Glute Kickback",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Glutes"
+    ],
+    "secondaryMuscles": [
+      "Hamstrings",
+      "Quadriceps",
+      "Abductors"
+    ],
+    "equipments": [
+      "Cable"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Glute Kickback",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand facing the cable machine or machine, securing the ankle strap around your ankle.",
+      "Lean forward slightly and brace your core.",
+      "Kick your leg backward in a controlled arc, squeezing your glute at the peak of the movement.",
+      "Slowly bring your leg back to the starting position."
+    ],
+    "tips": [
+      "Focus on a strong peak contraction and squeeze the glutes at the top.",
+      "Minimize lower back arching to keep the load on the glutes."
+    ],
+    "commonMistakes": [
+      "Hyperextending the lower back at the top of the movement.",
+      "Using hamstring or quad dominance instead of isolating the glutes."
+    ],
+    "alternatives": [],
+    "tags": [
+      "glutes",
+      "cable",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_GLUTES_010",
+    "name": "Single-Leg Cable Kickback",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Glutes"
+    ],
+    "secondaryMuscles": [
+      "Hamstrings",
+      "Quadriceps",
+      "Abductors"
+    ],
+    "equipments": [
+      "Cable"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Glute Kickback",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand facing the cable machine or machine, securing the ankle strap around your ankle.",
+      "Lean forward slightly and brace your core.",
+      "Kick your leg backward in a controlled arc, squeezing your glute at the peak of the movement.",
+      "Slowly bring your leg back to the starting position."
+    ],
+    "tips": [
+      "Focus on a strong peak contraction and squeeze the glutes at the top.",
+      "Minimize lower back arching to keep the load on the glutes."
+    ],
+    "commonMistakes": [
+      "Hyperextending the lower back at the top of the movement.",
+      "Using hamstring or quad dominance instead of isolating the glutes."
+    ],
+    "alternatives": [],
+    "tags": [
+      "glutes",
+      "cable",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_GLUTES_011",
+    "name": "Machine Glute Kickback",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Glutes"
+    ],
+    "secondaryMuscles": [
+      "Hamstrings",
+      "Quadriceps",
+      "Abductors"
+    ],
+    "equipments": [
+      "Machine"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Glute Kickback",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand facing the cable machine or machine, securing the ankle strap around your ankle.",
+      "Lean forward slightly and brace your core.",
+      "Kick your leg backward in a controlled arc, squeezing your glute at the peak of the movement.",
+      "Slowly bring your leg back to the starting position."
+    ],
+    "tips": [
+      "Focus on a strong peak contraction and squeeze the glutes at the top.",
+      "Minimize lower back arching to keep the load on the glutes."
+    ],
+    "commonMistakes": [
+      "Hyperextending the lower back at the top of the movement.",
+      "Using hamstring or quad dominance instead of isolating the glutes."
+    ],
+    "alternatives": [],
+    "tags": [
+      "glutes",
+      "machine",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_GLUTES_012",
+    "name": "Donkey Kick",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Glutes"
+    ],
+    "secondaryMuscles": [
+      "Hamstrings",
+      "Quadriceps",
+      "Abductors"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Glute Kickback",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": true,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the donkey kick.",
+      "Engage your core and focus on squeezing your glutes.",
+      "Perform the extension, abduction, or bridge, driving through your glutes.",
+      "Return to the starting position under control."
+    ],
+    "tips": [
+      "Focus on a strong peak contraction and squeeze the glutes at the top.",
+      "Minimize lower back arching to keep the load on the glutes."
+    ],
+    "commonMistakes": [
+      "Hyperextending the lower back at the top of the movement.",
+      "Using hamstring or quad dominance instead of isolating the glutes."
+    ],
+    "alternatives": [],
+    "tags": [
+      "glutes",
+      "bodyweight",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_GLUTES_013",
+    "name": "Quadruped Hip Extension",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Glutes"
+    ],
+    "secondaryMuscles": [
+      "Hamstrings",
+      "Quadriceps",
+      "Abductors"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Glute Kickback",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": true,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the quadruped hip extension.",
+      "Engage your core and focus on squeezing your glutes.",
+      "Perform the extension, abduction, or bridge, driving through your glutes.",
+      "Return to the starting position under control."
+    ],
+    "tips": [
+      "Focus on a strong peak contraction and squeeze the glutes at the top.",
+      "Minimize lower back arching to keep the load on the glutes."
+    ],
+    "commonMistakes": [
+      "Hyperextending the lower back at the top of the movement.",
+      "Using hamstring or quad dominance instead of isolating the glutes."
+    ],
+    "alternatives": [],
+    "tags": [
+      "glutes",
+      "bodyweight",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_GLUTES_014",
+    "name": "Fire Hydrant",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Glutes"
+    ],
+    "secondaryMuscles": [
+      "Hamstrings",
+      "Quadriceps",
+      "Abductors"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Lateral Raise",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": true,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the fire hydrant.",
+      "Engage your core and focus on squeezing your glutes.",
+      "Perform the extension, abduction, or bridge, driving through your glutes.",
+      "Return to the starting position under control."
+    ],
+    "tips": [
+      "Focus on a strong peak contraction and squeeze the glutes at the top.",
+      "Minimize lower back arching to keep the load on the glutes."
+    ],
+    "commonMistakes": [
+      "Hyperextending the lower back at the top of the movement.",
+      "Using hamstring or quad dominance instead of isolating the glutes."
+    ],
+    "alternatives": [],
+    "tags": [
+      "glutes",
+      "bodyweight",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_GLUTES_015",
+    "name": "Cable Hip Abduction",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Glutes"
+    ],
+    "secondaryMuscles": [
+      "Hamstrings",
+      "Quadriceps",
+      "Abductors"
+    ],
+    "equipments": [
+      "Cable"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Lateral Raise",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the cable hip abduction.",
+      "Engage your core and focus on squeezing your glutes.",
+      "Perform the extension, abduction, or bridge, driving through your glutes.",
+      "Return to the starting position under control."
+    ],
+    "tips": [
+      "Focus on a strong peak contraction and squeeze the glutes at the top.",
+      "Minimize lower back arching to keep the load on the glutes."
+    ],
+    "commonMistakes": [
+      "Hyperextending the lower back at the top of the movement.",
+      "Using hamstring or quad dominance instead of isolating the glutes."
+    ],
+    "alternatives": [],
+    "tags": [
+      "glutes",
+      "cable",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_GLUTES_016",
+    "name": "Standing Hip Abduction",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Glutes"
+    ],
+    "secondaryMuscles": [
+      "Hamstrings",
+      "Quadriceps",
+      "Abductors"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Lateral Raise",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": true,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the standing hip abduction.",
+      "Engage your core and focus on squeezing your glutes.",
+      "Perform the extension, abduction, or bridge, driving through your glutes.",
+      "Return to the starting position under control."
+    ],
+    "tips": [
+      "Focus on a strong peak contraction and squeeze the glutes at the top.",
+      "Minimize lower back arching to keep the load on the glutes."
+    ],
+    "commonMistakes": [
+      "Hyperextending the lower back at the top of the movement.",
+      "Using hamstring or quad dominance instead of isolating the glutes."
+    ],
+    "alternatives": [],
+    "tags": [
+      "glutes",
+      "bodyweight",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_GLUTES_017",
+    "name": "Machine Hip Abduction",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Glutes"
+    ],
+    "secondaryMuscles": [
+      "Hamstrings",
+      "Quadriceps",
+      "Abductors"
+    ],
+    "equipments": [
+      "Machine"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Lateral Raise",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the machine hip abduction.",
+      "Engage your core and focus on squeezing your glutes.",
+      "Perform the extension, abduction, or bridge, driving through your glutes.",
+      "Return to the starting position under control."
+    ],
+    "tips": [
+      "Focus on a strong peak contraction and squeeze the glutes at the top.",
+      "Minimize lower back arching to keep the load on the glutes."
+    ],
+    "commonMistakes": [
+      "Hyperextending the lower back at the top of the movement.",
+      "Using hamstring or quad dominance instead of isolating the glutes."
+    ],
+    "alternatives": [],
+    "tags": [
+      "glutes",
+      "machine",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_GLUTES_018",
+    "name": "Resistance Band Lateral Walk",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Glutes"
+    ],
+    "secondaryMuscles": [
+      "Hamstrings",
+      "Quadriceps",
+      "Abductors"
+    ],
+    "equipments": [
+      "Other"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Lateral Raise",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the resistance band lateral walk.",
+      "Engage your core and focus on squeezing your glutes.",
+      "Perform the extension, abduction, or bridge, driving through your glutes.",
+      "Return to the starting position under control."
+    ],
+    "tips": [
+      "Focus on a strong peak contraction and squeeze the glutes at the top.",
+      "Minimize lower back arching to keep the load on the glutes."
+    ],
+    "commonMistakes": [
+      "Hyperextending the lower back at the top of the movement.",
+      "Using hamstring or quad dominance instead of isolating the glutes."
+    ],
+    "alternatives": [],
+    "tags": [
+      "glutes",
+      "other",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_GLUTES_019",
+    "name": "Monster Walk",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Glutes"
+    ],
+    "secondaryMuscles": [
+      "Hamstrings",
+      "Quadriceps",
+      "Abductors"
+    ],
+    "equipments": [
+      "Other"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Lateral Raise",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the monster walk.",
+      "Engage your core and focus on squeezing your glutes.",
+      "Perform the extension, abduction, or bridge, driving through your glutes.",
+      "Return to the starting position under control."
+    ],
+    "tips": [
+      "Focus on a strong peak contraction and squeeze the glutes at the top.",
+      "Minimize lower back arching to keep the load on the glutes."
+    ],
+    "commonMistakes": [
+      "Hyperextending the lower back at the top of the movement.",
+      "Using hamstring or quad dominance instead of isolating the glutes."
+    ],
+    "alternatives": [],
+    "tags": [
+      "glutes",
+      "other",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_GLUTES_020",
+    "name": "Step-Up",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Glutes"
+    ],
+    "secondaryMuscles": [
+      "Hamstrings",
+      "Quadriceps",
+      "Abductors"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Lunge",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": true,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the step-up.",
+      "Engage your core and focus on squeezing your glutes.",
+      "Perform the extension, abduction, or bridge, driving through your glutes.",
+      "Return to the starting position under control."
+    ],
+    "tips": [
+      "Focus on a strong peak contraction and squeeze the glutes at the top.",
+      "Minimize lower back arching to keep the load on the glutes."
+    ],
+    "commonMistakes": [
+      "Hyperextending the lower back at the top of the movement.",
+      "Using hamstring or quad dominance instead of isolating the glutes."
+    ],
+    "alternatives": [],
+    "tags": [
+      "glutes",
+      "bodyweight",
+      "compound",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_GLUTES_021",
+    "name": "Lateral Step-Up",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Glutes"
+    ],
+    "secondaryMuscles": [
+      "Hamstrings",
+      "Quadriceps",
+      "Abductors"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Lunge",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": true,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the lateral step-up.",
+      "Engage your core and focus on squeezing your glutes.",
+      "Perform the extension, abduction, or bridge, driving through your glutes.",
+      "Return to the starting position under control."
+    ],
+    "tips": [
+      "Focus on a strong peak contraction and squeeze the glutes at the top.",
+      "Minimize lower back arching to keep the load on the glutes."
+    ],
+    "commonMistakes": [
+      "Hyperextending the lower back at the top of the movement.",
+      "Using hamstring or quad dominance instead of isolating the glutes."
+    ],
+    "alternatives": [],
+    "tags": [
+      "glutes",
+      "bodyweight",
+      "compound",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_GLUTES_022",
+    "name": "Curtsy Lunge",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Glutes"
+    ],
+    "secondaryMuscles": [
+      "Quadriceps",
+      "Adductors"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Lunge",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the curtsy lunge.",
+      "Engage your core and focus on squeezing your glutes.",
+      "Perform the extension, abduction, or bridge, driving through your glutes.",
+      "Return to the starting position under control."
+    ],
+    "tips": [
+      "Focus on a strong peak contraction and squeeze the glutes at the top.",
+      "Minimize lower back arching to keep the load on the glutes."
+    ],
+    "commonMistakes": [
+      "Hyperextending the lower back at the top of the movement.",
+      "Using hamstring or quad dominance instead of isolating the glutes."
+    ],
+    "alternatives": [],
+    "tags": [
+      "glutes",
+      "dumbbell",
+      "compound",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_GLUTES_023",
+    "name": "Bulgarian Split Squat",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Glutes"
+    ],
+    "secondaryMuscles": [
+      "Quadriceps",
+      "Hamstrings"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Lunge",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the bulgarian split squat.",
+      "Engage your core and focus on squeezing your glutes.",
+      "Perform the extension, abduction, or bridge, driving through your glutes.",
+      "Return to the starting position under control."
+    ],
+    "tips": [
+      "Focus on a strong peak contraction and squeeze the glutes at the top.",
+      "Minimize lower back arching to keep the load on the glutes."
+    ],
+    "commonMistakes": [
+      "Hyperextending the lower back at the top of the movement.",
+      "Using hamstring or quad dominance instead of isolating the glutes."
+    ],
+    "alternatives": [],
+    "tags": [
+      "glutes",
+      "dumbbell",
+      "compound",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_GLUTES_024",
+    "name": "Sumo Squat",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Glutes"
+    ],
+    "secondaryMuscles": [
+      "Adductors",
+      "Quadriceps"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Squat",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the sumo squat.",
+      "Engage your core and focus on squeezing your glutes.",
+      "Perform the extension, abduction, or bridge, driving through your glutes.",
+      "Return to the starting position under control."
+    ],
+    "tips": [
+      "Focus on a strong peak contraction and squeeze the glutes at the top.",
+      "Minimize lower back arching to keep the load on the glutes."
+    ],
+    "commonMistakes": [
+      "Hyperextending the lower back at the top of the movement.",
+      "Using hamstring or quad dominance instead of isolating the glutes."
+    ],
+    "alternatives": [],
+    "tags": [
+      "glutes",
+      "dumbbell",
+      "compound",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_GLUTES_025",
+    "name": "Sumo Deadlift",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Glutes"
+    ],
+    "secondaryMuscles": [
+      "Hamstrings",
+      "Quadriceps",
+      "Erectors"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Hip Hinge",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the sumo deadlift.",
+      "Engage your core and focus on squeezing your glutes.",
+      "Perform the extension, abduction, or bridge, driving through your glutes.",
+      "Return to the starting position under control."
+    ],
+    "tips": [
+      "Focus on a strong peak contraction and squeeze the glutes at the top.",
+      "Minimize lower back arching to keep the load on the glutes."
+    ],
+    "commonMistakes": [
+      "Hyperextending the lower back at the top of the movement.",
+      "Using hamstring or quad dominance instead of isolating the glutes."
+    ],
+    "alternatives": [],
+    "tags": [
+      "glutes",
+      "barbell",
+      "compound",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 7,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Medium",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_GLUTES_026",
+    "name": "Frog Pump",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Glutes"
+    ],
+    "secondaryMuscles": [
+      "Hamstrings",
+      "Quadriceps",
+      "Abductors"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Glute Bridge",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the frog pump.",
+      "Engage your core and focus on squeezing your glutes.",
+      "Perform the extension, abduction, or bridge, driving through your glutes.",
+      "Return to the starting position under control."
+    ],
+    "tips": [
+      "Focus on a strong peak contraction and squeeze the glutes at the top.",
+      "Minimize lower back arching to keep the load on the glutes."
+    ],
+    "commonMistakes": [
+      "Hyperextending the lower back at the top of the movement.",
+      "Using hamstring or quad dominance instead of isolating the glutes."
+    ],
+    "alternatives": [],
+    "tags": [
+      "glutes",
+      "bodyweight",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_GLUTES_027",
+    "name": "Banded Frog Pump",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Glutes"
+    ],
+    "secondaryMuscles": [
+      "Hamstrings",
+      "Quadriceps",
+      "Abductors"
+    ],
+    "equipments": [
+      "Other"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Glute Bridge",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the banded frog pump.",
+      "Engage your core and focus on squeezing your glutes.",
+      "Perform the extension, abduction, or bridge, driving through your glutes.",
+      "Return to the starting position under control."
+    ],
+    "tips": [
+      "Focus on a strong peak contraction and squeeze the glutes at the top.",
+      "Minimize lower back arching to keep the load on the glutes."
+    ],
+    "commonMistakes": [
+      "Hyperextending the lower back at the top of the movement.",
+      "Using hamstring or quad dominance instead of isolating the glutes."
+    ],
+    "alternatives": [],
+    "tags": [
+      "glutes",
+      "other",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_GLUTES_028",
+    "name": "Single-Leg Romanian Deadlift",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Glutes"
+    ],
+    "secondaryMuscles": [
+      "Hamstrings",
+      "Core"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Hip Hinge",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the single-leg romanian deadlift.",
+      "Engage your core and focus on squeezing your glutes.",
+      "Perform the extension, abduction, or bridge, driving through your glutes.",
+      "Return to the starting position under control."
+    ],
+    "tips": [
+      "Focus on a strong peak contraction and squeeze the glutes at the top.",
+      "Minimize lower back arching to keep the load on the glutes."
+    ],
+    "commonMistakes": [
+      "Hyperextending the lower back at the top of the movement.",
+      "Using hamstring or quad dominance instead of isolating the glutes."
+    ],
+    "alternatives": [],
+    "tags": [
+      "glutes",
+      "dumbbell",
+      "compound",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_GLUTES_029",
+    "name": "Reverse Hyperextension",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Glutes"
+    ],
+    "secondaryMuscles": [
+      "Hamstrings",
+      "Erectors"
+    ],
+    "equipments": [
+      "Machine"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Extension",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the reverse hyperextension.",
+      "Engage your core and focus on squeezing your glutes.",
+      "Perform the extension, abduction, or bridge, driving through your glutes.",
+      "Return to the starting position under control."
+    ],
+    "tips": [
+      "Focus on a strong peak contraction and squeeze the glutes at the top.",
+      "Minimize lower back arching to keep the load on the glutes."
+    ],
+    "commonMistakes": [
+      "Hyperextending the lower back at the top of the movement.",
+      "Using hamstring or quad dominance instead of isolating the glutes."
+    ],
+    "alternatives": [],
+    "tags": [
+      "glutes",
+      "machine",
+      "compound",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  }
+]

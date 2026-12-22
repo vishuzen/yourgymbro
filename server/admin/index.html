@@ -1,0 +1,1921 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full bg-slate-950 text-slate-100">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YourGymBro — Admin Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#eef2ff',
+              500: '#6366f1',
+              600: '#4f46e5',
+              700: '#4338ca',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: #0f172a; }
+    ::-webkit-scrollbar-thumb { background: #334155; border-radius: 3px; }
+    ::-webkit-scrollbar-thumb:hover { background: #475569; }
+  </style>
+</head>
+<body class="h-full antialiased selection:bg-indigo-500 selection:text-white">
+  <div id="app" class="min-h-full flex flex-col">
+
+    <!-- Loading State -->
+    <div id="initial-loading" class="fixed inset-0 bg-slate-950 flex flex-col items-center justify-center z-50">
+      <div class="h-12 w-12 rounded-2xl bg-indigo-600 flex items-center justify-center shadow-lg shadow-indigo-500/30 animate-pulse mb-4">
+        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
+        </svg>
+      </div>
+      <p class="text-sm font-semibold text-slate-400 tracking-wide">Connecting to YourGymBro Admin Server...</p>
+    </div>
+
+    <!-- Login Screen (Hidden when authenticated) -->
+    <div id="login-screen" class="hidden min-h-screen flex items-center justify-center p-4 bg-gradient-to-br from-slate-950 via-slate-900 to-indigo-950 relative overflow-hidden">
+      <!-- Glow effect -->
+      <div class="absolute -top-32 -left-32 w-96 h-96 bg-indigo-600/15 rounded-full blur-3xl pointer-events-none"></div>
+      <div class="absolute -bottom-32 -right-32 w-96 h-96 bg-blue-600/15 rounded-full blur-3xl pointer-events-none"></div>
+
+      <div class="w-full max-w-md bg-slate-900/90 border border-slate-800 rounded-3xl p-8 shadow-2xl backdrop-blur-xl relative z-10">
+        <div class="text-center mb-8">
+          <div class="inline-flex h-14 w-14 rounded-2xl bg-gradient-to-tr from-indigo-600 to-blue-600 items-center justify-center shadow-lg shadow-indigo-500/30 mb-3">
+            <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 10V3L4 14h7v7l9-11h-7z" />
+            </svg>
+          </div>
+          <h1 class="text-2xl font-extrabold text-white tracking-tight">YourGymBro</h1>
+          <p class="text-xs font-semibold text-indigo-400 uppercase tracking-widest mt-1">Dedicated Admin Portal</p>
+          <p class="text-xs text-slate-400 mt-2">Sign in with an Administrator account to manage users, workouts, and system configurations.</p>
+        </div>
+
+        <div id="login-error" class="hidden mb-5 p-3.5 bg-rose-500/15 border border-rose-500/30 text-rose-300 rounded-2xl text-xs font-semibold flex items-center gap-2">
+          <svg class="w-4 h-4 shrink-0 text-rose-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+          <span id="login-error-text">Authentication failed</span>
+        </div>
+
+        <form id="login-form" class="space-y-4">
+          <div>
+            <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-1.5">Admin Email</label>
+            <input type="email" id="login-email" required value="admin@yourgymbro.com"
+              class="w-full px-4 py-3 bg-slate-950/70 border border-slate-700/80 rounded-2xl text-sm text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500 transition-all">
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-1.5">Password</label>
+            <input type="password" id="login-password" required value="Admin123!"
+              class="w-full px-4 py-3 bg-slate-950/70 border border-slate-700/80 rounded-2xl text-sm text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500 transition-all">
+          </div>
+          <button type="submit" id="login-submit-btn"
+            class="w-full py-3.5 bg-indigo-600 hover:bg-indigo-500 active:scale-[0.98] text-white font-bold text-sm rounded-2xl transition-all shadow-lg shadow-indigo-600/30 flex items-center justify-center space-x-2">
+            <span>Sign In to Dashboard</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" /></svg>
+          </button>
+        </form>
+
+        <div class="mt-6 pt-5 border-t border-slate-800 text-center">
+          <p class="text-[11px] text-slate-500">
+            Default credentials: <span class="text-indigo-400 font-mono">admin@yourgymbro.com</span> / <span class="text-indigo-400 font-mono">Admin123!</span>
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Authenticated Admin Portal -->
+    <div id="admin-portal" class="hidden flex-1 flex flex-col md:flex-row min-h-screen">
+      <!-- Sidebar Navigation -->
+      <aside class="w-full md:w-64 bg-slate-900 border-r border-slate-800 flex flex-col shrink-0">
+        <!-- Logo Header -->
+        <div class="p-5 border-b border-slate-800 flex items-center justify-between">
+          <div class="flex items-center space-x-3">
+            <div class="h-9 w-9 rounded-xl bg-indigo-600 flex items-center justify-center shadow-md shadow-indigo-500/20">
+              <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 10V3L4 14h7v7l9-11h-7z" />
+              </svg>
+            </div>
+            <div>
+              <span class="font-extrabold text-sm text-white tracking-tight block">YourGymBro</span>
+              <span class="text-[10px] font-bold text-indigo-400 uppercase tracking-widest block leading-none">Admin Console</span>
+            </div>
+          </div>
+          <span class="inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-bold bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
+            LIVE
+          </span>
+        </div>
+
+        <!-- Navigation Links -->
+        <nav class="p-3 space-y-1.5 flex-1">
+          <button onclick="switchTab('overview')" id="nav-overview"
+            class="nav-btn w-full px-3.5 py-2.5 rounded-xl text-xs font-bold flex items-center space-x-3 transition-all text-white bg-indigo-600/20 border border-indigo-500/30">
+            <svg class="w-4 h-4 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" /></svg>
+            <span>Overview & KPIs</span>
+          </button>
+
+          <button onclick="switchTab('users')" id="nav-users"
+            class="nav-btn w-full px-3.5 py-2.5 rounded-xl text-xs font-bold flex items-center space-x-3 transition-all text-slate-400 hover:text-white hover:bg-slate-800/60">
+            <svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z" /></svg>
+            <span>User Accounts</span>
+            <span id="badge-users-count" class="ml-auto text-[10px] px-1.5 py-0.5 rounded-full bg-slate-800 text-slate-300 font-bold">0</span>
+          </button>
+
+          <button onclick="switchTab('workouts')" id="nav-workouts"
+            class="nav-btn w-full px-3.5 py-2.5 rounded-xl text-xs font-bold flex items-center space-x-3 transition-all text-slate-400 hover:text-white hover:bg-slate-800/60">
+            <svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" /></svg>
+            <span>Workout Monitor</span>
+          </button>
+
+          <button onclick="switchTab('exercises')" id="nav-exercises"
+            class="nav-btn w-full px-3.5 py-2.5 rounded-xl text-xs font-bold flex items-center space-x-3 transition-all text-slate-400 hover:text-white hover:bg-slate-800/60">
+            <svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z" /></svg>
+            <span>Exercise Catalog</span>
+            <span id="badge-exercises-count" class="ml-auto text-[10px] px-1.5 py-0.5 rounded-full bg-slate-800 text-slate-300 font-bold">0</span>
+          </button>
+
+          <button onclick="switchTab('templates')" id="nav-templates"
+            class="nav-btn w-full px-3.5 py-2.5 rounded-xl text-xs font-bold flex items-center space-x-3 transition-all text-slate-400 hover:text-white hover:bg-slate-800/60">
+            <svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" /></svg>
+            <span>Preset Routines</span>
+            <span id="badge-templates-count" class="ml-auto text-[10px] px-1.5 py-0.5 rounded-full bg-slate-800 text-slate-300 font-bold">0</span>
+          </button>
+
+          <button onclick="switchTab('apikeys')" id="nav-apikeys"
+            class="nav-btn w-full px-3.5 py-2.5 rounded-xl text-xs font-bold flex items-center space-x-3 transition-all text-slate-400 hover:text-white hover:bg-slate-800/60">
+            <svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 7a2 2 0 012 2m4 0a6 6 0 01-7.743 5.743L11 17H9v2H7v2H4a1 1 0 01-1-1v-2.586a1 1 0 01.293-.707l5.964-5.964A6 6 0 1121 9z" /></svg>
+            <span>API Keys & AI</span>
+          </button>
+
+          <button onclick="switchTab('system')" id="nav-system"
+            class="nav-btn w-full px-3.5 py-2.5 rounded-xl text-xs font-bold flex items-center space-x-3 transition-all text-slate-400 hover:text-white hover:bg-slate-800/60">
+            <svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z" /></svg>
+            <span>System & Database</span>
+          </button>
+        </nav>
+
+        <!-- Current Admin Footer Profile -->
+        <div class="p-3 border-t border-slate-800 bg-slate-900/60">
+          <div class="flex items-center justify-between p-2 rounded-xl bg-slate-950 border border-slate-800/80">
+            <div class="flex items-center space-x-2.5 min-w-0">
+              <div class="h-8 w-8 rounded-lg bg-indigo-600/30 text-indigo-400 flex items-center justify-center font-bold text-xs shrink-0">
+                A
+              </div>
+              <div class="min-w-0">
+                <span id="current-admin-name" class="block text-xs font-bold text-white truncate">Administrator</span>
+                <span id="current-admin-email" class="block text-[10px] text-slate-400 truncate">admin@yourgymbro.com</span>
+              </div>
+            </div>
+            <button onclick="logoutAdmin()" title="Log out"
+              class="p-1.5 text-slate-400 hover:text-rose-400 hover:bg-rose-500/10 rounded-lg transition-all">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1" /></svg>
+            </button>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Main Content Area -->
+      <main class="flex-1 flex flex-col min-w-0 overflow-y-auto">
+        <!-- Top Toolbar -->
+        <header class="h-16 px-6 bg-slate-900/50 border-b border-slate-800 flex items-center justify-between shrink-0">
+          <div>
+            <h2 id="view-title" class="text-base font-extrabold text-white tracking-tight">Overview & Performance KPIs</h2>
+            <p id="view-subtitle" class="text-xs text-slate-400">Live platform metrics from the hosted backend database</p>
+          </div>
+
+          <div class="flex items-center space-x-3">
+            <button onclick="refreshActiveTab()"
+              class="px-3 py-1.5 bg-slate-800 hover:bg-slate-700 active:scale-95 text-xs font-bold text-slate-200 rounded-xl transition-all border border-slate-700/80 flex items-center space-x-1.5">
+              <svg id="refresh-icon" class="w-3.5 h-3.5 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" /></svg>
+              <span>Refresh</span>
+            </button>
+            <span class="text-xs font-mono text-slate-500" id="last-updated-text">Just now</span>
+          </div>
+        </header>
+
+        <!-- View 1: Overview Tab -->
+        <div id="tab-overview" class="tab-pane p-6 space-y-6">
+          <!-- Metric Cards Grid -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <!-- Card 1: Total Users -->
+            <div class="p-5 bg-slate-900 border border-slate-800 rounded-2xl relative overflow-hidden shadow-sm">
+              <div class="flex items-center justify-between text-slate-400 text-xs font-bold uppercase tracking-wider">
+                <span>Total Users</span>
+                <span class="p-2 rounded-xl bg-blue-500/10 text-blue-400">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z" /></svg>
+                </span>
+              </div>
+              <div class="mt-3 flex items-baseline space-x-2">
+                <span id="metric-total-users" class="text-3xl font-black text-white">0</span>
+                <span id="metric-new-users" class="text-xs font-bold text-emerald-400">+0 this week</span>
+              </div>
+              <p class="text-[11px] text-slate-500 mt-2"><span id="metric-admin-count" class="text-slate-300 font-semibold">1</span> Admin · <span id="metric-member-count" class="text-slate-300 font-semibold">0</span> Members</p>
+            </div>
+
+            <!-- Card 2: Workouts Completed -->
+            <div class="p-5 bg-slate-900 border border-slate-800 rounded-2xl relative overflow-hidden shadow-sm">
+              <div class="flex items-center justify-between text-slate-400 text-xs font-bold uppercase tracking-wider">
+                <span>Total Workouts</span>
+                <span class="p-2 rounded-xl bg-indigo-500/10 text-indigo-400">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" /></svg>
+                </span>
+              </div>
+              <div class="mt-3 flex items-baseline space-x-2">
+                <span id="metric-total-workouts" class="text-3xl font-black text-white">0</span>
+                <span id="metric-workouts-week" class="text-xs font-bold text-indigo-400">+0 this week</span>
+              </div>
+              <p class="text-[11px] text-slate-500 mt-2">Saved sessions in cloud database</p>
+            </div>
+
+            <!-- Card 3: Templates & PRs -->
+            <div class="p-5 bg-slate-900 border border-slate-800 rounded-2xl relative overflow-hidden shadow-sm">
+              <div class="flex items-center justify-between text-slate-400 text-xs font-bold uppercase tracking-wider">
+                <span>Templates & PRs</span>
+                <span class="p-2 rounded-xl bg-purple-500/10 text-purple-400">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" /></svg>
+                </span>
+              </div>
+              <div class="mt-3 flex items-baseline space-x-2">
+                <span id="metric-total-templates" class="text-3xl font-black text-white">0</span>
+                <span class="text-xs text-slate-400">templates</span>
+              </div>
+              <p class="text-[11px] text-slate-500 mt-2"><span id="metric-total-prs" class="text-slate-300 font-semibold">0</span> Personal Records synced</p>
+            </div>
+
+            <!-- Card 4: Step & Nutrition Logs -->
+            <div class="p-5 bg-slate-900 border border-slate-800 rounded-2xl relative overflow-hidden shadow-sm">
+              <div class="flex items-center justify-between text-slate-400 text-xs font-bold uppercase tracking-wider">
+                <span>Activity & Nutrition</span>
+                <span class="p-2 rounded-xl bg-emerald-500/10 text-emerald-400">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" /></svg>
+                </span>
+              </div>
+              <div class="mt-3 flex items-baseline space-x-2">
+                <span id="metric-total-steps" class="text-3xl font-black text-white">0</span>
+                <span class="text-xs text-slate-400">step days</span>
+              </div>
+              <p class="text-[11px] text-slate-500 mt-2"><span id="metric-total-food" class="text-slate-300 font-semibold">0</span> logged food items</p>
+            </div>
+          </div>
+
+          <!-- Two Column Section -->
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            <!-- Recent User Sign-ups -->
+            <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5 shadow-sm space-y-4">
+              <div class="flex items-center justify-between">
+                <h3 class="font-extrabold text-sm text-white">Recent User Registrations</h3>
+                <button onclick="switchTab('users')" class="text-xs text-indigo-400 hover:text-indigo-300 font-bold">View all &rarr;</button>
+              </div>
+              <div id="recent-users-list" class="space-y-2.5">
+                <p class="text-xs text-slate-500 py-3 text-center">Loading recent users...</p>
+              </div>
+            </div>
+
+            <!-- Recent Workouts Logged -->
+            <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5 shadow-sm space-y-4">
+              <div class="flex items-center justify-between">
+                <h3 class="font-extrabold text-sm text-white">Recent Workouts Completed</h3>
+                <button onclick="switchTab('workouts')" class="text-xs text-indigo-400 hover:text-indigo-300 font-bold">View all &rarr;</button>
+              </div>
+              <div id="recent-workouts-list" class="space-y-2.5">
+                <p class="text-xs text-slate-500 py-3 text-center">Loading recent workouts...</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- View 2: Users Management Tab -->
+        <div id="tab-users" class="tab-pane hidden p-6 space-y-6">
+          <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5 shadow-sm space-y-4">
+            <!-- Search & Filter Controls -->
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 pb-3 border-b border-slate-800">
+              <div class="relative flex-1 max-w-md">
+                <svg class="w-4 h-4 text-slate-500 absolute left-3.5 top-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" /></svg>
+                <input type="text" id="user-search-input" placeholder="Search by name or email..."
+                  oninput="handleUserSearch()"
+                  class="w-full pl-10 pr-4 py-2 bg-slate-950 border border-slate-800 rounded-xl text-xs text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500">
+              </div>
+
+              <div class="flex items-center space-x-2">
+                <select id="user-role-filter" onchange="loadUsersList()"
+                  class="px-3 py-2 bg-slate-950 border border-slate-800 rounded-xl text-xs text-slate-300 focus:outline-none focus:border-indigo-500">
+                  <option value="">All Roles</option>
+                  <option value="USER">Members Only</option>
+                  <option value="ADMIN">Administrators Only</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Users Table -->
+            <div class="overflow-x-auto">
+              <table class="w-full text-left text-xs text-slate-300">
+                <thead class="text-[10px] font-bold uppercase tracking-wider text-slate-500 border-b border-slate-800/80 bg-slate-950/40">
+                  <tr>
+                    <th class="py-3 px-4">User</th>
+                    <th class="py-3 px-4">Role</th>
+                    <th class="py-3 px-4">Workouts</th>
+                    <th class="py-3 px-4">Steps / PRs</th>
+                    <th class="py-3 px-4">Goal</th>
+                    <th class="py-3 px-4">Registered</th>
+                    <th class="py-3 px-4 text-right">Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="users-table-body" class="divide-y divide-slate-800/60">
+                  <tr>
+                    <td colspan="7" class="py-6 text-center text-slate-500">Loading registered users...</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- View 3: Workouts Monitor Tab -->
+        <div id="tab-workouts" class="tab-pane hidden p-6 space-y-6">
+          <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5 shadow-sm space-y-4">
+            <div class="flex items-center justify-between pb-3 border-b border-slate-800">
+              <h3 class="font-extrabold text-sm text-white">Live Global Workouts Feed</h3>
+              <span class="text-xs text-slate-400">All user sessions synced to database</span>
+            </div>
+
+            <div class="overflow-x-auto">
+              <table class="w-full text-left text-xs text-slate-300">
+                <thead class="text-[10px] font-bold uppercase tracking-wider text-slate-500 border-b border-slate-800/80 bg-slate-950/40">
+                  <tr>
+                    <th class="py-3 px-4">Routine Name</th>
+                    <th class="py-3 px-4">User</th>
+                    <th class="py-3 px-4">Duration</th>
+                    <th class="py-3 px-4">Exercises / Sets</th>
+                    <th class="py-3 px-4">Date & Time</th>
+                    <th class="py-3 px-4">Status</th>
+                  </tr>
+                </thead>
+                <tbody id="workouts-table-body" class="divide-y divide-slate-800/60">
+                  <tr>
+                    <td colspan="6" class="py-6 text-center text-slate-500">Loading workout sessions...</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- View 4: Exercise Catalog Tab -->
+        <div id="tab-exercises" class="tab-pane hidden p-6 space-y-6">
+          <div class="p-4 bg-indigo-500/10 border border-indigo-500/25 rounded-2xl text-xs text-indigo-200 flex items-center justify-between gap-3">
+            <div>
+              <span class="font-extrabold text-white">Global Exercise Distribution:</span>
+              Exercises you add or edit here are stored in the server database and automatically appear in every user's Exercise Library & Workout Planner.
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            <!-- Add / Edit Exercise Form -->
+            <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5 shadow-sm space-y-4">
+              <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+                <h3 id="ex-form-title" class="font-extrabold text-sm text-white">Add New Global Exercise</h3>
+                <button type="button" id="ex-cancel-edit-btn" onclick="resetExerciseForm()"
+                  class="hidden text-[11px] font-bold text-slate-400 hover:text-white">Cancel Edit</button>
+              </div>
+
+              <div id="ex-form-alert" class="hidden p-3 rounded-xl text-xs font-semibold"></div>
+
+              <form id="exercise-form" onsubmit="handleSaveExercise(event)" class="space-y-3">
+                <input type="hidden" id="ex-edit-id" value="">
+
+                <div>
+                  <label class="block text-[10px] font-bold text-slate-400 uppercase mb-1">Exercise Name *</label>
+                  <input type="text" id="ex-name" required placeholder="e.g. Cable Chest Fly"
+                    class="w-full px-3.5 py-2 bg-slate-950 border border-slate-800 rounded-xl text-xs text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500">
+                </div>
+
+                <div class="grid grid-cols-2 gap-3">
+                  <div>
+                    <label class="block text-[10px] font-bold text-slate-400 uppercase mb-1">Body Part / Category *</label>
+                    <select id="ex-category"
+                      class="w-full px-3 py-2 bg-slate-950 border border-slate-800 rounded-xl text-xs text-white focus:outline-none focus:border-indigo-500">
+                      <option value="Chest">Chest</option>
+                      <option value="Back">Back</option>
+                      <option value="Shoulders">Shoulders</option>
+                      <option value="Arms">Arms</option>
+                      <option value="Legs">Legs</option>
+                      <option value="Core">Core</option>
+                      <option value="Cardio">Cardio</option>
+                      <option value="Other">Other</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label class="block text-[10px] font-bold text-slate-400 uppercase mb-1">Equipment *</label>
+                    <select id="ex-equipment"
+                      class="w-full px-3 py-2 bg-slate-950 border border-slate-800 rounded-xl text-xs text-white focus:outline-none focus:border-indigo-500">
+                      <option value="Barbell">Barbell</option>
+                      <option value="Dumbbell">Dumbbell</option>
+                      <option value="Cable">Cable</option>
+                      <option value="Machine">Machine</option>
+                      <option value="Bodyweight">Bodyweight</option>
+                      <option value="Kettlebell">Kettlebell</option>
+                      <option value="EZ Bar">EZ Bar</option>
+                      <option value="Resistance Band">Resistance Band</option>
+                      <option value="Other">Other</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-3">
+                  <div>
+                    <label class="block text-[10px] font-bold text-slate-400 uppercase mb-1">Difficulty</label>
+                    <select id="ex-difficulty"
+                      class="w-full px-3 py-2 bg-slate-950 border border-slate-800 rounded-xl text-xs text-white focus:outline-none focus:border-indigo-500">
+                      <option value="Beginner">Beginner</option>
+                      <option value="Intermediate" selected>Intermediate</option>
+                      <option value="Advanced">Advanced</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label class="block text-[10px] font-bold text-slate-400 uppercase mb-1">Type</label>
+                    <select id="ex-type"
+                      class="w-full px-3 py-2 bg-slate-950 border border-slate-800 rounded-xl text-xs text-white focus:outline-none focus:border-indigo-500">
+                      <option value="Compound">Compound</option>
+                      <option value="Isolation">Isolation</option>
+                      <option value="Cardio">Cardio</option>
+                      <option value="Mobility">Mobility</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div>
+                  <label class="block text-[10px] font-bold text-slate-400 uppercase mb-1">Target Muscles (comma-separated)</label>
+                  <input type="text" id="ex-target-muscles" placeholder="e.g. Pectoralis Major, Anterior Deltoid"
+                    class="w-full px-3.5 py-2 bg-slate-950 border border-slate-800 rounded-xl text-xs text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500">
+                </div>
+
+                <div>
+                  <label class="block text-[10px] font-bold text-slate-400 uppercase mb-1">GIF / Image URL (optional)</label>
+                  <input type="url" id="ex-gif-url" placeholder="https://..."
+                    class="w-full px-3.5 py-2 bg-slate-950 border border-slate-800 rounded-xl text-xs text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500">
+                </div>
+
+                <div>
+                  <label class="block text-[10px] font-bold text-slate-400 uppercase mb-1">Form Instructions (one step per line)</label>
+                  <textarea id="ex-instructions" rows="3" placeholder="Step 1: Set bench to 30 degrees...&#10;Step 2: Lower weight under control..."
+                    class="w-full px-3.5 py-2 bg-slate-950 border border-slate-800 rounded-xl text-xs text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500"></textarea>
+                </div>
+
+                <div class="flex items-center space-x-5 pt-1">
+                  <label class="flex items-center space-x-2 text-xs text-slate-300 cursor-pointer">
+                    <input type="checkbox" id="ex-bodyweight" class="rounded bg-slate-950 border-slate-700 text-indigo-600">
+                    <span>Bodyweight</span>
+                  </label>
+                  <label class="flex items-center space-x-2 text-xs text-slate-300 cursor-pointer">
+                    <input type="checkbox" id="ex-unilateral" class="rounded bg-slate-950 border-slate-700 text-indigo-600">
+                    <span>Unilateral</span>
+                  </label>
+                </div>
+
+                <button type="submit" id="ex-submit-btn"
+                  class="w-full py-2.5 bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-xs rounded-xl shadow transition-all">
+                  Publish Exercise to All Users
+                </button>
+              </form>
+            </div>
+
+            <!-- Global Exercises List -->
+            <div class="lg:col-span-2 bg-slate-900 border border-slate-800 rounded-2xl p-5 shadow-sm space-y-4">
+              <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 border-b border-slate-800 pb-3">
+                <div>
+                  <h3 class="font-extrabold text-sm text-white">Admin-Published Exercises</h3>
+                  <p class="text-xs text-slate-400">Merged automatically into all users' built-in catalog</p>
+                </div>
+                <input type="text" id="ex-search-input" oninput="filterAdminExercises()" placeholder="Filter exercises..."
+                  class="px-3.5 py-2 bg-slate-950 border border-slate-800 rounded-xl text-xs text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500">
+              </div>
+
+              <div class="overflow-x-auto">
+                <table class="w-full text-left text-xs text-slate-300">
+                  <thead class="text-[10px] font-bold uppercase tracking-wider text-slate-500 border-b border-slate-800/80 bg-slate-950/40">
+                    <tr>
+                      <th class="py-3 px-4">Exercise</th>
+                      <th class="py-3 px-4">Category</th>
+                      <th class="py-3 px-4">Equipment</th>
+                      <th class="py-3 px-4">Difficulty</th>
+                      <th class="py-3 px-4 text-right">Actions</th>
+                    </tr>
+                  </thead>
+                  <tbody id="exercises-table-body" class="divide-y divide-slate-800/60">
+                    <tr>
+                      <td colspan="5" class="py-6 text-center text-slate-500">Loading global exercises...</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- View 4b: Official Preset Routines Tab -->
+        <div id="tab-templates" class="tab-pane hidden p-6 space-y-6">
+          <div class="p-4 bg-purple-500/10 border border-purple-500/25 rounded-2xl text-xs text-purple-200">
+            <span class="font-extrabold text-white">Official Preset Routines:</span>
+            Create curated workout programs (e.g., Push Day, Beginner Full Body) that automatically appear in all users' Workout Planner.
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-5 gap-6">
+            <!-- Preset Builder -->
+            <div class="lg:col-span-2 bg-slate-900 border border-slate-800 rounded-2xl p-5 shadow-sm space-y-4">
+              <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+                <h3 id="tmpl-form-title" class="font-extrabold text-sm text-white">Create Official Preset</h3>
+                <button type="button" id="tmpl-cancel-edit-btn" onclick="resetPresetTemplateForm()"
+                  class="hidden text-[11px] font-bold text-slate-400 hover:text-white">Cancel Edit</button>
+              </div>
+
+              <div id="tmpl-form-alert" class="hidden p-3 rounded-xl text-xs font-semibold"></div>
+
+              <form id="template-form" onsubmit="handleSavePresetTemplate(event)" class="space-y-3">
+                <input type="hidden" id="tmpl-edit-id" value="">
+
+                <div>
+                  <label class="block text-[10px] font-bold text-slate-400 uppercase mb-1">Routine Name *</label>
+                  <input type="text" id="tmpl-name" required placeholder="e.g. Official Push Day (Hypertrophy)"
+                    class="w-full px-3.5 py-2 bg-slate-950 border border-slate-800 rounded-xl text-xs text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500">
+                </div>
+
+                <div>
+                  <label class="block text-[10px] font-bold text-slate-400 uppercase mb-1">Description</label>
+                  <textarea id="tmpl-desc" rows="2" placeholder="Target focus, experience level, or schedule tips..."
+                    class="w-full px-3.5 py-2 bg-slate-950 border border-slate-800 rounded-xl text-xs text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500"></textarea>
+                </div>
+
+                <!-- Exercise Picker Search -->
+                <div class="p-3 bg-slate-950/70 border border-slate-800 rounded-xl space-y-2">
+                  <label class="block text-[10px] font-bold text-indigo-300 uppercase">Search & Add Exercises</label>
+                  <input type="text" id="tmpl-ex-search" oninput="searchPickerExercises()" placeholder="Type exercise name (e.g. Bench Press, Squat)..."
+                    class="w-full px-3 py-2 bg-slate-900 border border-slate-700 rounded-lg text-xs text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500">
+                  <div id="tmpl-ex-picker-results" class="max-h-36 overflow-y-auto divide-y divide-slate-800/70 rounded-lg border border-slate-800/70 bg-slate-900/60">
+                    <p class="p-2 text-[11px] text-slate-500">Type to search exercises...</p>
+                  </div>
+                </div>
+
+                <!-- Selected Exercises List -->
+                <div class="space-y-2">
+                  <div class="flex items-center justify-between">
+                    <label class="text-[10px] font-bold text-slate-400 uppercase">Exercises in Routine</label>
+                    <span id="tmpl-selected-count" class="text-[10px] font-bold text-indigo-400">0 selected</span>
+                  </div>
+                  <div id="tmpl-selected-exercises" class="space-y-2 max-h-64 overflow-y-auto">
+                    <p class="text-[11px] text-slate-500 py-2 text-center border border-dashed border-slate-800 rounded-xl">No exercises added yet.</p>
+                  </div>
+                </div>
+
+                <button type="submit" id="tmpl-submit-btn"
+                  class="w-full py-2.5 bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-xs rounded-xl shadow transition-all">
+                  Publish Official Preset
+                </button>
+              </form>
+            </div>
+
+            <!-- Presets Table -->
+            <div class="lg:col-span-3 bg-slate-900 border border-slate-800 rounded-2xl p-5 shadow-sm space-y-4">
+              <div class="border-b border-slate-800 pb-3">
+                <h3 class="font-extrabold text-sm text-white">Published Official Presets</h3>
+                <p class="text-xs text-slate-400">Synced automatically into every user's Workout Planner</p>
+              </div>
+
+              <div class="overflow-x-auto">
+                <table class="w-full text-left text-xs text-slate-300">
+                  <thead class="text-[10px] font-bold uppercase tracking-wider text-slate-500 border-b border-slate-800/80 bg-slate-950/40">
+                    <tr>
+                      <th class="py-3 px-4">Routine</th>
+                      <th class="py-3 px-4">Exercises</th>
+                      <th class="py-3 px-4 text-right">Actions</th>
+                    </tr>
+                  </thead>
+                  <tbody id="templates-table-body" class="divide-y divide-slate-800/60">
+                    <tr>
+                      <td colspan="3" class="py-6 text-center text-slate-500">Loading official preset routines...</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- View 5: API Keys & AI Integrations Tab -->
+        <div id="tab-apikeys" class="tab-pane hidden p-6 space-y-6">
+          <div class="p-4 bg-emerald-500/10 border border-emerald-500/25 rounded-2xl text-xs text-emerald-200">
+            <span class="font-extrabold text-white">Centralized Server API Management:</span>
+            Enter your API keys once here. All signed-in users immediately get AI Coach, Meal Scanner, Voice Set Logging, and AI Voice features without needing to enter any keys in the mobile app.
+          </div>
+
+          <div id="apikeys-alert" class="hidden p-3.5 rounded-2xl text-xs font-semibold"></div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            <!-- Google Gemini Card -->
+            <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 shadow-sm space-y-4">
+              <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+                <div>
+                  <h3 class="font-extrabold text-sm text-white">Google Gemini AI</h3>
+                  <p class="text-xs text-slate-400">Powers AI Coach, Weekly/Monthly Reviews, Food Scanner & Voice Set Logger</p>
+                </div>
+                <span id="gemini-status-badge" class="px-2.5 py-1 rounded-full text-[10px] font-bold bg-slate-800 text-slate-400">
+                  Checking...
+                </span>
+              </div>
+
+              <div class="p-3 bg-slate-950/70 border border-slate-800 rounded-xl flex items-center justify-between text-xs">
+                <span class="text-slate-400 font-medium">Current Saved Key:</span>
+                <span id="gemini-masked-preview" class="font-mono text-indigo-300 font-bold">Not set</span>
+              </div>
+
+              <form onsubmit="handleSaveGeminiKeys(event)" class="space-y-3">
+                <div>
+                  <label class="block text-[10px] font-bold text-slate-400 uppercase mb-1">Gemini API Key</label>
+                  <input type="password" id="admin-gemini-key" placeholder="Paste new Gemini API key (AIzaSy...) to set or update"
+                    class="w-full px-3.5 py-2.5 bg-slate-950 border border-slate-800 rounded-xl text-xs font-mono text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500">
+                  <p class="text-[10px] text-slate-500 mt-1">Leave blank if you only want to change the active model below.</p>
+                </div>
+
+                <div>
+                  <label class="block text-[10px] font-bold text-slate-400 uppercase mb-1">Preferred Gemini Model</label>
+                  <select id="admin-gemini-model"
+                    class="w-full px-3.5 py-2.5 bg-slate-950 border border-slate-800 rounded-xl text-xs text-white focus:outline-none focus:border-indigo-500">
+                    <option value="gemini-2.5-flash">gemini-2.5-flash (Recommended - Fast & Multimodal)</option>
+                    <option value="gemini-2.0-flash">gemini-2.0-flash</option>
+                    <option value="gemini-1.5-flash">gemini-1.5-flash</option>
+                    <option value="gemini-1.5-pro">gemini-1.5-pro</option>
+                  </select>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-2 pt-2">
+                  <button type="submit"
+                    class="px-4 py-2.5 bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-xs rounded-xl shadow transition-all">
+                    Save Gemini Config
+                  </button>
+                  <button type="button" onclick="testApiKey('gemini')"
+                    class="px-4 py-2.5 bg-emerald-600/20 hover:bg-emerald-600/30 text-emerald-300 border border-emerald-500/30 font-bold text-xs rounded-xl transition-all">
+                    Test Gemini Key
+                  </button>
+                  <button type="button" onclick="clearApiKey('gemini')"
+                    class="ml-auto px-3 py-2.5 bg-rose-500/10 hover:bg-rose-500/20 text-rose-300 border border-rose-500/20 font-bold text-xs rounded-xl transition-all">
+                    Clear Key
+                  </button>
+                </div>
+              </form>
+            </div>
+
+            <!-- ElevenLabs Card -->
+            <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 shadow-sm space-y-4">
+              <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+                <div>
+                  <h3 class="font-extrabold text-sm text-white">ElevenLabs Human AI Voice</h3>
+                  <p class="text-xs text-slate-400">Optional ultra-realistic coach voice (falls back to free HD TTS if unset)</p>
+                </div>
+                <span id="eleven-status-badge" class="px-2.5 py-1 rounded-full text-[10px] font-bold bg-slate-800 text-slate-400">
+                  Checking...
+                </span>
+              </div>
+
+              <div class="p-3 bg-slate-950/70 border border-slate-800 rounded-xl flex items-center justify-between text-xs">
+                <span class="text-slate-400 font-medium">Current Saved Key:</span>
+                <span id="eleven-masked-preview" class="font-mono text-indigo-300 font-bold">Not set</span>
+              </div>
+
+              <form onsubmit="handleSaveElevenKeys(event)" class="space-y-3">
+                <div>
+                  <label class="block text-[10px] font-bold text-slate-400 uppercase mb-1">ElevenLabs API Key</label>
+                  <input type="password" id="admin-eleven-key" placeholder="Paste ElevenLabs API key (sk_...) to set or update"
+                    class="w-full px-3.5 py-2.5 bg-slate-950 border border-slate-800 rounded-xl text-xs font-mono text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500">
+                  <p class="text-[10px] text-slate-500 mt-1">Users can still choose their favorite voice character in app Settings.</p>
+                </div>
+
+                <div>
+                  <label class="block text-[10px] font-bold text-slate-400 uppercase mb-1">Default Coach Voice</label>
+                  <select id="admin-eleven-voice"
+                    class="w-full px-3.5 py-2.5 bg-slate-950 border border-slate-800 rounded-xl text-xs text-white focus:outline-none focus:border-indigo-500">
+                    <option value="pNInz6obpgDQGcFmaJgB">Adam (Motivational Coach - Deep Male)</option>
+                    <option value="21m00Tcm4TlvDq8ikWAM">Rachel (Energetic Trainer - Female)</option>
+                    <option value="ErXwobaYiN019PkySvjV">Antoni (Professional Trainer - Male)</option>
+                    <option value="EXAVITQu4vr4xnSDxMaL">Bella (Friendly Gym Buddy - Female)</option>
+                    <option value="TxGEqnHWrfWFTfGW9XjX">Josh (Deep Energetic Bro - Male)</option>
+                  </select>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-2 pt-2">
+                  <button type="submit"
+                    class="px-4 py-2.5 bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-xs rounded-xl shadow transition-all">
+                    Save Voice Config
+                  </button>
+                  <button type="button" onclick="testApiKey('elevenlabs')"
+                    class="px-4 py-2.5 bg-emerald-600/20 hover:bg-emerald-600/30 text-emerald-300 border border-emerald-500/30 font-bold text-xs rounded-xl transition-all">
+                    Test ElevenLabs Key
+                  </button>
+                  <button type="button" onclick="clearApiKey('elevenlabs')"
+                    class="ml-auto px-3 py-2.5 bg-rose-500/10 hover:bg-rose-500/20 text-rose-300 border border-rose-500/20 font-bold text-xs rounded-xl transition-all">
+                    Clear Key
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <!-- View 6: System & Database Tab -->
+        <div id="tab-system" class="tab-pane hidden p-6 space-y-6">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            <!-- Database Records Card -->
+            <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5 shadow-sm space-y-4">
+              <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+                <h3 class="font-extrabold text-sm text-white flex items-center space-x-2">
+                  <span class="h-2 w-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                  <span id="db-telemetry-title">Database Telemetry (MySQL / Prisma)</span>
+                </h3>
+                <span id="db-telemetry-target" class="text-xs text-indigo-400 font-mono">localhost:3306/yourgymbro</span>
+              </div>
+
+              <div id="db-counts-grid" class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+                <p class="text-xs text-slate-500 py-3 col-span-full text-center">Loading database table stats...</p>
+              </div>
+            </div>
+
+            <!-- Server Node Environment Card -->
+            <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5 shadow-sm space-y-4">
+              <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+                <h3 class="font-extrabold text-sm text-white">Server & Runtime Stats</h3>
+                <span class="text-xs text-emerald-400 font-semibold">Active & Healthy</span>
+              </div>
+
+              <div id="server-stats-grid" class="space-y-2.5 text-xs">
+                <p class="text-xs text-slate-500 py-3 text-center">Loading server environment...</p>
+              </div>
+            </div>
+
+            <!-- System Configurations Key-Value Editor -->
+            <div class="lg:col-span-2 bg-slate-900 border border-slate-800 rounded-2xl p-5 shadow-sm space-y-4">
+              <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+                <div>
+                  <h3 class="font-extrabold text-sm text-white">System Configurations & Feature Flags</h3>
+                  <p class="text-xs text-slate-400">Dynamic key-value parameters loaded by backend services</p>
+                </div>
+              </div>
+
+              <form id="config-form" onsubmit="handleSaveConfig(event)" class="flex flex-col sm:flex-row gap-3">
+                <input type="text" id="config-key" required placeholder="Configuration Key (e.g. MAINTENANCE_MODE)"
+                  class="flex-1 px-4 py-2.5 bg-slate-950 border border-slate-800 rounded-xl text-xs text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500">
+                <input type="text" id="config-val" required placeholder="Value (e.g. false or 2.0)"
+                  class="flex-1 px-4 py-2.5 bg-slate-950 border border-slate-800 rounded-xl text-xs text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500">
+                <button type="submit"
+                  class="px-5 py-2.5 bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-xs rounded-xl shadow transition-all">
+                  Save Config
+                </button>
+              </form>
+
+              <div class="overflow-x-auto">
+                <table class="w-full text-left text-xs text-slate-300">
+                  <thead class="text-[10px] font-bold uppercase tracking-wider text-slate-500 border-b border-slate-800 bg-slate-950/40">
+                    <tr>
+                      <th class="py-2.5 px-4">Key</th>
+                      <th class="py-2.5 px-4">Value</th>
+                      <th class="py-2.5 px-4">Last Updated</th>
+                    </tr>
+                  </thead>
+                  <tbody id="configs-table-body" class="divide-y divide-slate-800/60">
+                    <tr>
+                      <td colspan="3" class="py-4 text-center text-slate-500">No system configs saved yet.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+      <!-- User Detail Inspection & Password Reset Modal -->
+      <div id="user-detail-modal" class="hidden fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="w-full max-w-3xl max-h-[90vh] bg-slate-900 border border-slate-800 rounded-3xl shadow-2xl flex flex-col overflow-hidden">
+          <div class="p-5 border-b border-slate-800 flex items-center justify-between bg-slate-900/90">
+            <div>
+              <h3 id="ud-name" class="text-base font-extrabold text-white">User Details</h3>
+              <p id="ud-email" class="text-xs text-slate-400">-</p>
+            </div>
+            <button onclick="closeUserDetailModal()" class="p-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-bold">
+              Close
+            </button>
+          </div>
+
+          <div class="p-5 overflow-y-auto space-y-5 flex-1">
+            <!-- Profile Metrics Summary -->
+            <div id="ud-profile-grid" class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs"></div>
+
+            <!-- Admin Password Reset -->
+            <div class="p-4 bg-slate-950/70 border border-slate-800 rounded-2xl space-y-2.5">
+              <h4 class="text-xs font-extrabold text-white uppercase tracking-wider">Reset User Password</h4>
+              <div id="ud-reset-alert" class="hidden p-2.5 rounded-xl text-xs font-semibold"></div>
+              <form onsubmit="handleResetUserPassword(event)" class="flex flex-col sm:flex-row gap-2.5">
+                <input type="password" id="ud-new-password" required minlength="6" placeholder="Enter new password (min 6 characters)"
+                  class="flex-1 px-3.5 py-2 bg-slate-900 border border-slate-700 rounded-xl text-xs text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500">
+                <button type="submit"
+                  class="px-4 py-2 bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs rounded-xl transition-all shrink-0">
+                  Reset Password
+                </button>
+              </form>
+            </div>
+
+            <!-- Deep Dive Tabs -->
+            <div class="flex space-x-2 border-b border-slate-800 pb-2">
+              <button onclick="switchUserDetailTab('workouts')" id="ud-tab-btn-workouts" class="ud-tab-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-indigo-600 text-white">Workouts</button>
+              <button onclick="switchUserDetailTab('steps')" id="ud-tab-btn-steps" class="ud-tab-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-800 text-slate-300">Steps</button>
+              <button onclick="switchUserDetailTab('nutrition')" id="ud-tab-btn-nutrition" class="ud-tab-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-800 text-slate-300">Nutrition</button>
+              <button onclick="switchUserDetailTab('prs')" id="ud-tab-btn-prs" class="ud-tab-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-800 text-slate-300">PRs & Measurements</button>
+            </div>
+
+            <div id="ud-tab-content" class="space-y-2 text-xs text-slate-300"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript Admin Logic -->
+  <script>
+    const STORAGE_KEY = "gymbro_admin_token";
+    let activeTab = "overview";
+    let cachedStats = null;
+    let currentAdmin = null;
+
+    function getAuthToken() {
+      return localStorage.getItem(STORAGE_KEY);
+    }
+
+    function setAuthToken(token) {
+      localStorage.setItem(STORAGE_KEY, token);
+    }
+
+    function clearAuthToken() {
+      localStorage.removeItem(STORAGE_KEY);
+    }
+
+    async function apiFetch(endpoint, options = {}) {
+      const token = getAuthToken();
+      const headers = {
+        "Content-Type": "application/json",
+        ...(token ? { "Authorization": `Bearer ${token}` } : {}),
+        ...(options.headers || {})
+      };
+
+      const res = await fetch(endpoint, { ...options, headers });
+      if (res.status === 401 || res.status === 403) {
+        clearAuthToken();
+        showLoginScreen("Session expired or administrator privileges required. Please sign in again.");
+        throw new Error("Unauthorized");
+      }
+      const data = await res.json();
+      if (!res.ok) {
+        throw new Error(data.error || "Request failed");
+      }
+      return data;
+    }
+
+    // App Initialization
+    window.addEventListener("DOMContentLoaded", async () => {
+      const token = getAuthToken();
+      if (!token) {
+        showLoginScreen();
+        return;
+      }
+
+      try {
+        // Verify current token and role
+        const me = await apiFetch("/api/auth/me");
+        const user = me && me.user ? me.user : me;
+        if (!user || user.role !== "ADMIN") {
+          clearAuthToken();
+          showLoginScreen("Access denied: Your account does not have administrator privileges.");
+          return;
+        }
+        currentAdmin = user;
+        showAdminPortal();
+      } catch (e) {
+        showLoginScreen();
+      }
+    });
+
+    function showLoginScreen(errorMsg = null) {
+      document.getElementById("initial-loading").classList.add("hidden");
+      document.getElementById("admin-portal").classList.add("hidden");
+      document.getElementById("login-screen").classList.remove("hidden");
+      const errBox = document.getElementById("login-error");
+      if (errorMsg) {
+        document.getElementById("login-error-text").textContent = errorMsg;
+        errBox.classList.remove("hidden");
+      } else {
+        errBox.classList.add("hidden");
+      }
+    }
+
+    function showAdminPortal() {
+      document.getElementById("initial-loading").classList.add("hidden");
+      document.getElementById("login-screen").classList.add("hidden");
+      document.getElementById("admin-portal").classList.remove("hidden");
+
+      if (currentAdmin) {
+        document.getElementById("current-admin-name").textContent = currentAdmin.name || "Administrator";
+        document.getElementById("current-admin-email").textContent = currentAdmin.email || "admin@yourgymbro.com";
+      }
+
+      switchTab("overview");
+    }
+
+    // Login Form Handler
+    document.getElementById("login-form").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const email = document.getElementById("login-email").value.trim();
+      const password = document.getElementById("login-password").value;
+      const submitBtn = document.getElementById("login-submit-btn");
+
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = `<span>Signing In...</span>`;
+
+      try {
+        const res = await fetch("/api/auth/login", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ email, password })
+        });
+        const data = await res.json();
+
+        if (!res.ok) {
+          throw new Error(data.error || "Login failed");
+        }
+
+        if (data.user.role !== "ADMIN") {
+          throw new Error("Access denied: Account role is " + data.user.role + ". Administrator privileges required.");
+        }
+
+        setAuthToken(data.token);
+        currentAdmin = data.user;
+        showAdminPortal();
+      } catch (err) {
+        const errBox = document.getElementById("login-error");
+        document.getElementById("login-error-text").textContent = err.message;
+        errBox.classList.remove("hidden");
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = `<span>Sign In to Dashboard</span><svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" /></svg>`;
+      }
+    });
+
+    function logoutAdmin() {
+      if (confirm("Are you sure you want to log out of the admin console?")) {
+        clearAuthToken();
+        showLoginScreen();
+      }
+    }
+
+    // Tab Switching
+    function switchTab(tabId) {
+      activeTab = tabId;
+      document.querySelectorAll(".tab-pane").forEach(el => el.classList.add("hidden"));
+      const target = document.getElementById(`tab-${tabId}`);
+      if (target) target.classList.remove("hidden");
+
+      // Update Nav Buttons
+      document.querySelectorAll(".nav-btn").forEach(btn => {
+        btn.classList.remove("text-white", "bg-indigo-600/20", "border-indigo-500/30");
+        btn.classList.add("text-slate-400");
+      });
+      const activeNavBtn = document.getElementById(`nav-${tabId}`);
+      if (activeNavBtn) {
+        activeNavBtn.classList.remove("text-slate-400");
+        activeNavBtn.classList.add("text-white", "bg-indigo-600/20", "border-indigo-500/30");
+      }
+
+      // Title & Subtitle
+      const titles = {
+        overview: { title: "Overview & Performance KPIs", subtitle: "Live platform metrics from the hosted backend database" },
+        users: { title: "User Accounts Management", subtitle: "Search registered users, view statistics, and toggle administrator roles" },
+        workouts: { title: "Workouts & Activity Monitor", subtitle: "Feed of real-time workouts completed across all registered athletes" },
+        exercises: { title: "Global Exercise Catalog", subtitle: "Add, edit, or remove exercises reflected across all user accounts" },
+        templates: { title: "Official Preset Routines", subtitle: "Build and publish curated workout templates synced to every user" },
+        apikeys: { title: "API Keys & AI Integrations", subtitle: "Configure Gemini & ElevenLabs API keys once for all users" },
+        system: { title: "System Telemetry & Database", subtitle: "Prisma schema status, MySQL table counts, and server health" }
+      };
+
+      if (titles[tabId]) {
+        document.getElementById("view-title").textContent = titles[tabId].title;
+        document.getElementById("view-subtitle").textContent = titles[tabId].subtitle;
+      }
+
+      refreshActiveTab();
+    }
+
+    async function refreshActiveTab() {
+      const icon = document.getElementById("refresh-icon");
+      if (icon) icon.classList.add("animate-spin");
+      document.getElementById("last-updated-text").textContent = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+
+      try {
+        if (activeTab === "overview") {
+          await loadOverviewStats();
+        } else if (activeTab === "users") {
+          await loadUsersList();
+        } else if (activeTab === "workouts") {
+          await loadWorkoutsFeed();
+        } else if (activeTab === "exercises") {
+          await loadAdminExercises();
+        } else if (activeTab === "templates") {
+          await loadAdminTemplates();
+        } else if (activeTab === "apikeys") {
+          await loadApiKeys();
+        } else if (activeTab === "system") {
+          await loadSystemInfo();
+        }
+      } catch (e) {
+        console.error("Refresh error:", e);
+      } finally {
+        if (icon) icon.classList.remove("animate-spin");
+      }
+    }
+
+    // Load Overview Stats
+    async function loadOverviewStats() {
+      const data = await apiFetch("/api/admin/stats");
+      cachedStats = data;
+
+      document.getElementById("metric-total-users").textContent = data.stats.totalUsers;
+      document.getElementById("metric-new-users").textContent = `+${data.stats.newUsersThisWeek} this week`;
+      document.getElementById("metric-admin-count").textContent = data.stats.adminCount;
+      document.getElementById("metric-member-count").textContent = data.stats.memberCount;
+      document.getElementById("badge-users-count").textContent = data.stats.totalUsers;
+
+      document.getElementById("metric-total-workouts").textContent = data.stats.totalWorkouts;
+      document.getElementById("metric-workouts-week").textContent = `+${data.stats.workoutsThisWeek} this week`;
+
+      document.getElementById("metric-total-templates").textContent = data.stats.totalTemplates;
+      document.getElementById("metric-total-prs").textContent = data.stats.totalPRs;
+
+      document.getElementById("metric-total-steps").textContent = data.stats.totalStepLogs;
+      document.getElementById("metric-total-food").textContent = data.stats.totalFoodLogs;
+
+      // Render recent users
+      const usersListEl = document.getElementById("recent-users-list");
+      if (data.recentUsers && data.recentUsers.length > 0) {
+        usersListEl.innerHTML = data.recentUsers.map(u => `
+          <div class="flex items-center justify-between p-3 rounded-xl bg-slate-950/60 border border-slate-800/80">
+            <div class="flex items-center space-x-3">
+              <div class="h-8 w-8 rounded-lg bg-indigo-600/20 text-indigo-300 flex items-center justify-center font-bold text-xs uppercase">
+                ${(u.name || "U").slice(0, 2)}
+              </div>
+              <div>
+                <span class="block text-xs font-bold text-white">${u.name}</span>
+                <span class="block text-[10px] text-slate-400">${u.email}</span>
+              </div>
+            </div>
+            <div class="flex items-center space-x-2">
+              <span class="px-2 py-0.5 rounded-full text-[10px] font-bold ${u.role === 'ADMIN' ? 'bg-purple-500/10 text-purple-300 border border-purple-500/20' : 'bg-slate-800 text-slate-400'}">
+                ${u.role}
+              </span>
+              <span class="text-[11px] text-slate-400 font-semibold">${u.workoutCount} workouts</span>
+            </div>
+          </div>
+        `).join("");
+      } else {
+        usersListEl.innerHTML = `<p class="text-xs text-slate-500 py-3 text-center">No registered users yet.</p>`;
+      }
+
+      // Render recent workouts
+      const workoutsListEl = document.getElementById("recent-workouts-list");
+      if (data.recentSessions && data.recentSessions.length > 0) {
+        workoutsListEl.innerHTML = data.recentSessions.map(s => `
+          <div class="flex items-center justify-between p-3 rounded-xl bg-slate-950/60 border border-slate-800/80">
+            <div>
+              <span class="block text-xs font-bold text-white">${s.name}</span>
+              <span class="block text-[10px] text-slate-400">${s.userName} (${s.userEmail})</span>
+            </div>
+            <div class="text-right">
+              <span class="text-xs font-bold text-indigo-400">${Math.round(s.durationSeconds / 60)} min</span>
+              <span class="block text-[10px] text-slate-500">${new Date(s.startedAt).toLocaleDateString()}</span>
+            </div>
+          </div>
+        `).join("");
+      } else {
+        workoutsListEl.innerHTML = `<p class="text-xs text-slate-500 py-3 text-center">No workout sessions logged yet.</p>`;
+      }
+    }
+
+    // Load Users List
+    let searchDebounce = null;
+    function handleUserSearch() {
+      clearTimeout(searchDebounce);
+      searchDebounce = setTimeout(() => {
+        loadUsersList();
+      }, 300);
+    }
+
+    async function loadUsersList() {
+      const search = document.getElementById("user-search-input").value.trim();
+      const role = document.getElementById("user-role-filter").value;
+      const query = new URLSearchParams();
+      if (search) query.set("search", search);
+      if (role) query.set("role", role);
+
+      const tbody = document.getElementById("users-table-body");
+      try {
+        const data = await apiFetch(`/api/admin/users?${query.toString()}`);
+        document.getElementById("badge-users-count").textContent = data.total;
+
+        if (data.users.length === 0) {
+          tbody.innerHTML = `<tr><td colspan="7" class="py-6 text-center text-slate-500">No users match your criteria.</td></tr>`;
+          return;
+        }
+
+        tbody.innerHTML = data.users.map(u => `
+          <tr class="hover:bg-slate-800/30 transition-colors">
+            <td class="py-3 px-4">
+              <div class="flex items-center space-x-2.5">
+                <div class="h-8 w-8 rounded-lg bg-indigo-600/20 text-indigo-300 flex items-center justify-center font-bold text-xs uppercase shrink-0">
+                  ${(u.name || "U").slice(0, 2)}
+                </div>
+                <div>
+                  <span class="block font-bold text-white">${u.name}</span>
+                  <span class="block text-[10px] text-slate-400">${u.email}</span>
+                </div>
+              </div>
+            </td>
+            <td class="py-3 px-4">
+              <span class="px-2 py-0.5 rounded-full text-[10px] font-bold ${u.role === 'ADMIN' ? 'bg-purple-500/10 text-purple-300 border border-purple-500/30' : 'bg-slate-800 text-slate-400'}">
+                ${u.role}
+              </span>
+            </td>
+            <td class="py-3 px-4 font-semibold text-slate-300">
+              ${u.counts.workouts} <span class="text-[10px] text-slate-500">logged</span>
+            </td>
+            <td class="py-3 px-4 text-slate-400">
+              ${u.counts.stepLogs} days · ${u.counts.prs} PRs
+            </td>
+            <td class="py-3 px-4 text-slate-300 font-medium">
+              ${u.profile?.fitnessGoal || 'General'}
+            </td>
+            <td class="py-3 px-4 text-slate-500 text-[11px]">
+              ${new Date(u.createdAt).toLocaleDateString()}
+            </td>
+            <td class="py-3 px-4 text-right">
+              <div class="inline-flex items-center space-x-2">
+                <button onclick="openUserDetailModal('${u.id}')"
+                  class="px-2.5 py-1 rounded-lg text-[10px] font-bold bg-indigo-500/20 hover:bg-indigo-500/30 text-indigo-300 border border-indigo-500/30 transition-all">
+                  Inspect
+                </button>
+                <button onclick="toggleUserRole('${u.id}', '${u.role === 'ADMIN' ? 'USER' : 'ADMIN'}')"
+                  class="px-2.5 py-1 rounded-lg text-[10px] font-bold transition-all ${u.role === 'ADMIN' ? 'bg-slate-800 hover:bg-slate-700 text-slate-300' : 'bg-purple-500/20 hover:bg-purple-500/30 text-purple-300 border border-purple-500/30'}">
+                  ${u.role === 'ADMIN' ? 'Demote' : 'Make Admin'}
+                </button>
+                <button onclick="deleteUserAccount('${u.id}', '${escapeHtml(u.name)}')"
+                  class="p-1 rounded-lg text-slate-500 hover:text-rose-400 hover:bg-rose-500/10 transition-all" title="Delete account">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16" /></svg>
+                </button>
+              </div>
+            </td>
+          </tr>
+        `).join("");
+      } catch (err) {
+        tbody.innerHTML = `<tr><td colspan="7" class="py-6 text-center text-rose-400">Failed to load users: ${err.message}</td></tr>`;
+      }
+    }
+
+    async function toggleUserRole(userId, newRole) {
+      if (!confirm(`Are you sure you want to change this user's role to ${newRole}?`)) return;
+      try {
+        await apiFetch(`/api/admin/users/${userId}/role`, {
+          method: "POST",
+          body: JSON.stringify({ role: newRole })
+        });
+        await loadUsersList();
+      } catch (e) {
+        alert("Failed to update role: " + e.message);
+      }
+    }
+
+    async function deleteUserAccount(userId, userName) {
+      if (!confirm(`WARNING: Are you sure you want to permanently delete '${userName}' and all their workout history? This action is irreversible.`)) return;
+      try {
+        await apiFetch(`/api/admin/users/${userId}`, { method: "DELETE" });
+        await loadUsersList();
+      } catch (e) {
+        alert("Failed to delete user: " + e.message);
+      }
+    }
+
+    // Load Workouts Feed
+    async function loadWorkoutsFeed() {
+      const tbody = document.getElementById("workouts-table-body");
+      try {
+        const data = await apiFetch("/api/admin/workouts?limit=40");
+        if (data.sessions.length === 0) {
+          tbody.innerHTML = `<tr><td colspan="6" class="py-6 text-center text-slate-500">No workout sessions recorded yet.</td></tr>`;
+          return;
+        }
+
+        tbody.innerHTML = data.sessions.map(s => `
+          <tr class="hover:bg-slate-800/30 transition-colors">
+            <td class="py-3 px-4 font-bold text-white">${s.name}</td>
+            <td class="py-3 px-4">
+              <span class="block font-medium text-slate-200">${s.user.name}</span>
+              <span class="block text-[10px] text-slate-500">${s.user.email}</span>
+            </td>
+            <td class="py-3 px-4 font-semibold text-indigo-400">
+              ${Math.round(s.durationSeconds / 60)} minutes
+            </td>
+            <td class="py-3 px-4 text-slate-300">
+              ${s.exerciseCount} exercises · ${s.totalSets} total sets
+            </td>
+            <td class="py-3 px-4 text-slate-400 text-[11px]">
+              ${new Date(s.startedAt).toLocaleString([], { dateStyle: 'short', timeStyle: 'short' })}
+            </td>
+            <td class="py-3 px-4">
+              <span class="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-bold ${s.isCompleted ? 'bg-emerald-500/10 text-emerald-400 border border-emerald-500/20' : 'bg-amber-500/10 text-amber-300'}">
+                ${s.isCompleted ? 'Completed' : 'In Progress'}
+              </span>
+            </td>
+          </tr>
+        `).join("");
+      } catch (err) {
+        tbody.innerHTML = `<tr><td colspan="6" class="py-6 text-center text-rose-400">Failed to load workouts: ${err.message}</td></tr>`;
+      }
+    }
+
+    // Load System Info & Configs
+    async function loadSystemInfo() {
+      try {
+        const data = await apiFetch("/api/admin/system");
+
+        // Database Table Counts
+        const dbGrid = document.getElementById("db-counts-grid");
+        const tables = [
+          { name: "Users", count: data.database.tableCounts.users, icon: "👤" },
+          { name: "Workouts", count: data.database.tableCounts.workoutSessions, icon: "🏋️" },
+          { name: "Templates", count: data.database.tableCounts.workoutTemplates, icon: "📋" },
+          { name: "Step Logs", count: data.database.tableCounts.dailyStepLogs, icon: "👟" },
+          { name: "Food Logs", count: data.database.tableCounts.foodLogs, icon: "🥗" },
+          { name: "PR Records", count: data.database.tableCounts.personalRecords, icon: "🏆" },
+          { name: "Global Exercises", count: data.database.tableCounts.globalExercises ?? 0, icon: "💪" }
+        ];
+
+        dbGrid.innerHTML = tables.map(t => `
+          <div class="p-3 bg-slate-950/70 border border-slate-800 rounded-xl">
+            <span class="text-xs text-slate-500 font-bold block">${t.icon} ${t.name}</span>
+            <span class="text-xl font-black text-white mt-1 block">${t.count}</span>
+          </div>
+        `).join("");
+
+        // Server telemetry
+        const sGrid = document.getElementById("server-stats-grid");
+        const uptimeHours = Math.floor(data.server.uptimeSeconds / 3600);
+        const uptimeMins = Math.floor((data.server.uptimeSeconds % 3600) / 60);
+
+        const dbProvider = (data.database.provider || "mysql").toUpperCase();
+        const dbTarget = data.database.file || "localhost:3306/yourgymbro";
+        const dbTitleEl = document.getElementById("db-telemetry-title");
+        const dbTargetEl = document.getElementById("db-telemetry-target");
+        if (dbTitleEl) dbTitleEl.textContent = `Database Telemetry (${dbProvider} / Prisma)`;
+        if (dbTargetEl) dbTargetEl.textContent = dbTarget;
+
+        sGrid.innerHTML = `
+          <div class="flex justify-between py-1.5 border-b border-slate-800/60"><span class="text-slate-500 font-medium">Node.js Version:</span><span class="font-mono text-slate-200">${data.server.nodeVersion}</span></div>
+          <div class="flex justify-between py-1.5 border-b border-slate-800/60"><span class="text-slate-500 font-medium">Platform / OS:</span><span class="text-slate-200">${data.server.platform} (${data.server.cpuCores} cores)</span></div>
+          <div class="flex justify-between py-1.5 border-b border-slate-800/60"><span class="text-slate-500 font-medium">Server Uptime:</span><span class="text-emerald-400 font-bold">${uptimeHours}h ${uptimeMins}m</span></div>
+          <div class="flex justify-between py-1.5 border-b border-slate-800/60"><span class="text-slate-500 font-medium">Memory Usage (RSS):</span><span class="font-mono text-indigo-400">${data.server.memoryRssMb} MB</span></div>
+          <div class="flex justify-between py-1.5"><span class="text-slate-500 font-medium">Database Connection:</span><span class="font-mono text-slate-300">${escapeHtml(dbTarget)} (${escapeHtml(dbProvider)})</span></div>
+        `;
+
+        // Render Configs
+        const configTbody = document.getElementById("configs-table-body");
+        if (data.configs && data.configs.length > 0) {
+          configTbody.innerHTML = data.configs.map(c => `
+            <tr>
+              <td class="py-2.5 px-4 font-mono font-bold text-indigo-300">${c.key}</td>
+              <td class="py-2.5 px-4 font-mono text-slate-200">${c.value}</td>
+              <td class="py-2.5 px-4 text-slate-500 text-[11px]">${new Date(c.updatedAt).toLocaleString()}</td>
+            </tr>
+          `).join("");
+        } else {
+          configTbody.innerHTML = `<tr><td colspan="3" class="py-4 text-center text-slate-500">No custom system configs set. Add one above.</td></tr>`;
+        }
+      } catch (err) {
+        console.error("System info error:", err);
+      }
+    }
+
+    async function handleSaveConfig(e) {
+      e.preventDefault();
+      const key = document.getElementById("config-key").value.trim();
+      const value = document.getElementById("config-val").value.trim();
+
+      try {
+        await apiFetch("/api/admin/system/config", {
+          method: "POST",
+          body: JSON.stringify({ key, value })
+        });
+        document.getElementById("config-key").value = "";
+        document.getElementById("config-val").value = "";
+        await loadSystemInfo();
+      } catch (err) {
+        alert("Failed to save config: " + err.message);
+      }
+    }
+
+    function escapeHtml(str) {
+      return String(str ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    // ─── Exercise Catalog Management ──────────────────────────────────────
+    let adminExercisesCache = [];
+
+    async function loadAdminExercises() {
+      const tbody = document.getElementById("exercises-table-body");
+      try {
+        const data = await apiFetch("/api/admin/exercises");
+        adminExercisesCache = data.exercises || [];
+        document.getElementById("badge-exercises-count").textContent = adminExercisesCache.length;
+        renderAdminExercises(adminExercisesCache);
+      } catch (err) {
+        tbody.innerHTML = `<tr><td colspan="5" class="py-6 text-center text-rose-400">Failed to load exercises: ${escapeHtml(err.message)}</td></tr>`;
+      }
+    }
+
+    function filterAdminExercises() {
+      const q = document.getElementById("ex-search-input").value.trim().toLowerCase();
+      if (!q) {
+        renderAdminExercises(adminExercisesCache);
+        return;
+      }
+      const filtered = adminExercisesCache.filter(ex =>
+        ex.name.toLowerCase().includes(q) ||
+        String(ex.category).toLowerCase().includes(q) ||
+        String(ex.equipment).toLowerCase().includes(q)
+      );
+      renderAdminExercises(filtered);
+    }
+
+    function renderAdminExercises(list) {
+      const tbody = document.getElementById("exercises-table-body");
+      if (!list || list.length === 0) {
+        tbody.innerHTML = `<tr><td colspan="5" class="py-6 text-center text-slate-500">No admin-added exercises yet. Add one on the left to publish to all users!</td></tr>`;
+        return;
+      }
+
+      tbody.innerHTML = list.map(ex => `
+        <tr class="hover:bg-slate-800/30 transition-colors">
+          <td class="py-3 px-4">
+            <div class="flex items-center space-x-3">
+              ${ex.gifUrl
+                ? `<img src="${escapeHtml(ex.gifUrl)}" alt="" class="h-9 w-9 rounded-lg object-cover bg-slate-800 shrink-0">`
+                : `<div class="h-9 w-9 rounded-lg bg-indigo-600/20 text-indigo-300 flex items-center justify-center font-bold text-xs shrink-0">EX</div>`}
+              <div>
+                <span class="block font-bold text-white">${escapeHtml(ex.name)}</span>
+                <span class="block text-[10px] text-slate-400">${escapeHtml((ex.targetMuscles || []).join(", ") || ex.exerciseType)}</span>
+              </div>
+            </div>
+          </td>
+          <td class="py-3 px-4 text-slate-300 font-medium">${escapeHtml(ex.category)}</td>
+          <td class="py-3 px-4 text-slate-300">${escapeHtml(ex.equipment)}</td>
+          <td class="py-3 px-4">
+            <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-slate-800 text-slate-300">${escapeHtml(ex.difficulty)}</span>
+          </td>
+          <td class="py-3 px-4 text-right">
+            <div class="inline-flex items-center space-x-2">
+              <button onclick="editGlobalExercise('${escapeHtml(ex.dbId)}')"
+                class="px-2.5 py-1 rounded-lg text-[10px] font-bold bg-slate-800 hover:bg-slate-700 text-slate-200 transition-all">Edit</button>
+              <button onclick="deleteGlobalExercise('${escapeHtml(ex.dbId)}', '${escapeHtml(ex.name)}')"
+                class="px-2.5 py-1 rounded-lg text-[10px] font-bold bg-rose-500/15 hover:bg-rose-500/25 text-rose-300 transition-all">Delete</button>
+            </div>
+          </td>
+        </tr>
+      `).join("");
+    }
+
+    function showExerciseFormAlert(message, isError = false) {
+      const el = document.getElementById("ex-form-alert");
+      el.textContent = message;
+      el.className = `p-3 rounded-xl text-xs font-semibold ${
+        isError
+          ? "bg-rose-500/15 border border-rose-500/30 text-rose-300"
+          : "bg-emerald-500/15 border border-emerald-500/30 text-emerald-300"
+      }`;
+      el.classList.remove("hidden");
+    }
+
+    function resetExerciseForm() {
+      document.getElementById("ex-edit-id").value = "";
+      document.getElementById("ex-name").value = "";
+      document.getElementById("ex-category").value = "Chest";
+      document.getElementById("ex-equipment").value = "Barbell";
+      document.getElementById("ex-difficulty").value = "Intermediate";
+      document.getElementById("ex-type").value = "Compound";
+      document.getElementById("ex-target-muscles").value = "";
+      document.getElementById("ex-gif-url").value = "";
+      document.getElementById("ex-instructions").value = "";
+      document.getElementById("ex-bodyweight").checked = false;
+      document.getElementById("ex-unilateral").checked = false;
+      document.getElementById("ex-form-title").textContent = "Add New Global Exercise";
+      document.getElementById("ex-submit-btn").textContent = "Publish Exercise to All Users";
+      document.getElementById("ex-cancel-edit-btn").classList.add("hidden");
+    }
+
+    function editGlobalExercise(dbId) {
+      const ex = adminExercisesCache.find(item => item.dbId === dbId);
+      if (!ex) return;
+      document.getElementById("ex-edit-id").value = ex.dbId;
+      document.getElementById("ex-name").value = ex.name || "";
+      document.getElementById("ex-category").value = ex.category || "Chest";
+      document.getElementById("ex-equipment").value = ex.equipment || "Barbell";
+      document.getElementById("ex-difficulty").value = ex.difficulty || "Intermediate";
+      document.getElementById("ex-type").value = ex.exerciseType || "Compound";
+      document.getElementById("ex-target-muscles").value = (ex.targetMuscles || []).join(", ");
+      document.getElementById("ex-gif-url").value = ex.gifUrl || "";
+      document.getElementById("ex-instructions").value = (ex.instructions || []).join("\n");
+      document.getElementById("ex-bodyweight").checked = Boolean(ex.isBodyweight);
+      document.getElementById("ex-unilateral").checked = Boolean(ex.isUnilateral);
+      document.getElementById("ex-form-title").textContent = "Edit Global Exercise";
+      document.getElementById("ex-submit-btn").textContent = "Save Exercise Changes";
+      document.getElementById("ex-cancel-edit-btn").classList.remove("hidden");
+    }
+
+    async function handleSaveExercise(e) {
+      e.preventDefault();
+      const editId = document.getElementById("ex-edit-id").value.trim();
+      const payload = {
+        name: document.getElementById("ex-name").value.trim(),
+        category: document.getElementById("ex-category").value,
+        equipment: document.getElementById("ex-equipment").value,
+        difficulty: document.getElementById("ex-difficulty").value,
+        exerciseType: document.getElementById("ex-type").value,
+        targetMuscles: document.getElementById("ex-target-muscles").value,
+        gifUrl: document.getElementById("ex-gif-url").value.trim(),
+        instructions: document.getElementById("ex-instructions").value,
+        isBodyweight: document.getElementById("ex-bodyweight").checked,
+        isUnilateral: document.getElementById("ex-unilateral").checked
+      };
+
+      try {
+        const res = await apiFetch(editId ? `/api/admin/exercises/${editId}` : "/api/admin/exercises", {
+          method: editId ? "PUT" : "POST",
+          body: JSON.stringify(payload)
+        });
+        showExerciseFormAlert(res.message || "Exercise saved!", false);
+        resetExerciseForm();
+        await loadAdminExercises();
+      } catch (err) {
+        showExerciseFormAlert(err.message || "Failed to save exercise.", true);
+      }
+    }
+
+    async function deleteGlobalExercise(dbId, name) {
+      if (!confirm(`Delete global exercise '${name}'? It will no longer be pushed to users.`)) return;
+      try {
+        await apiFetch(`/api/admin/exercises/${dbId}`, { method: "DELETE" });
+        await loadAdminExercises();
+      } catch (err) {
+        alert("Failed to delete exercise: " + err.message);
+      }
+    }
+
+    // ─── API Keys & Integrations Management ───────────────────────────────
+    function showApiKeyAlert(message, isError = false) {
+      const el = document.getElementById("apikeys-alert");
+      el.textContent = message;
+      el.className = `p-3.5 rounded-2xl text-xs font-semibold ${
+        isError
+          ? "bg-rose-500/15 border border-rose-500/30 text-rose-300"
+          : "bg-emerald-500/15 border border-emerald-500/30 text-emerald-300"
+      }`;
+      el.classList.remove("hidden");
+    }
+
+    function applyApiKeyState(apiKeys) {
+      const g = apiKeys.gemini;
+      const gBadge = document.getElementById("gemini-status-badge");
+      gBadge.textContent = g.configured ? "Configured & Active" : "Not Configured";
+      gBadge.className = `px-2.5 py-1 rounded-full text-[10px] font-bold ${
+        g.configured
+          ? "bg-emerald-500/15 text-emerald-300 border border-emerald-500/30"
+          : "bg-amber-500/15 text-amber-300 border border-amber-500/30"
+      }`;
+      document.getElementById("gemini-masked-preview").textContent = g.configured ? g.masked : "Not set";
+      document.getElementById("admin-gemini-model").value = g.model || "gemini-2.5-flash";
+
+      const e = apiKeys.elevenLabs;
+      const eBadge = document.getElementById("eleven-status-badge");
+      eBadge.textContent = e.configured ? "Configured & Active" : "Optional (Not Set)";
+      eBadge.className = `px-2.5 py-1 rounded-full text-[10px] font-bold ${
+        e.configured
+          ? "bg-emerald-500/15 text-emerald-300 border border-emerald-500/30"
+          : "bg-slate-800 text-slate-400"
+      }`;
+      document.getElementById("eleven-masked-preview").textContent = e.configured ? e.masked : "Not set";
+      document.getElementById("admin-eleven-voice").value = e.voiceId || "pNInz6obpgDQGcFmaJgB";
+    }
+
+    async function loadApiKeys() {
+      try {
+        const data = await apiFetch("/api/admin/api-keys");
+        if (data.apiKeys) applyApiKeyState(data.apiKeys);
+      } catch (err) {
+        showApiKeyAlert("Failed to load API key settings: " + err.message, true);
+      }
+    }
+
+    async function handleSaveGeminiKeys(e) {
+      e.preventDefault();
+      const geminiApiKey = document.getElementById("admin-gemini-key").value.trim();
+      const geminiModel = document.getElementById("admin-gemini-model").value;
+      try {
+        const res = await apiFetch("/api/admin/api-keys", {
+          method: "POST",
+          body: JSON.stringify({ geminiApiKey, geminiModel })
+        });
+        document.getElementById("admin-gemini-key").value = "";
+        applyApiKeyState(res.apiKeys);
+        showApiKeyAlert(res.message || "Gemini settings saved!", false);
+      } catch (err) {
+        showApiKeyAlert(err.message || "Failed to save Gemini settings.", true);
+      }
+    }
+
+    async function handleSaveElevenKeys(e) {
+      e.preventDefault();
+      const elevenLabsApiKey = document.getElementById("admin-eleven-key").value.trim();
+      const elevenLabsVoiceId = document.getElementById("admin-eleven-voice").value;
+      try {
+        const res = await apiFetch("/api/admin/api-keys", {
+          method: "POST",
+          body: JSON.stringify({ elevenLabsApiKey, elevenLabsVoiceId })
+        });
+        document.getElementById("admin-eleven-key").value = "";
+        applyApiKeyState(res.apiKeys);
+        showApiKeyAlert(res.message || "ElevenLabs settings saved!", false);
+      } catch (err) {
+        showApiKeyAlert(err.message || "Failed to save ElevenLabs settings.", true);
+      }
+    }
+
+    async function testApiKey(provider) {
+      showApiKeyAlert(`Testing ${provider} connection...`, false);
+      try {
+        const res = await apiFetch("/api/admin/api-keys/test", {
+          method: "POST",
+          body: JSON.stringify({ provider })
+        });
+        showApiKeyAlert(res.message || "Connection successful!", false);
+      } catch (err) {
+        showApiKeyAlert(err.message || "Verification failed.", true);
+      }
+    }
+
+    async function clearApiKey(provider) {
+      if (!confirm(`Clear the saved ${provider} API key from the server?`)) return;
+      try {
+        const body = provider === "elevenlabs" ? { clearElevenLabsKey: true } : { clearGeminiKey: true };
+        const res = await apiFetch("/api/admin/api-keys", {
+          method: "POST",
+          body: JSON.stringify(body)
+        });
+        applyApiKeyState(res.apiKeys);
+        showApiKeyAlert(`Cleared ${provider} API key.`, false);
+      } catch (err) {
+        showApiKeyAlert(err.message || "Failed to clear key.", true);
+      }
+    }
+
+    // ─── User Detail Modal & Password Reset ───────────────────────────────
+    let inspectedUserDetail = null;
+    let inspectedUserTab = "workouts";
+
+    async function openUserDetailModal(userId) {
+      document.getElementById("user-detail-modal").classList.remove("hidden");
+      document.getElementById("ud-name").textContent = "Loading user...";
+      document.getElementById("ud-email").textContent = "";
+      document.getElementById("ud-profile-grid").innerHTML = "";
+      document.getElementById("ud-tab-content").innerHTML = `<p class="text-slate-400 py-4 text-center">Loading synced user records...</p>`;
+      document.getElementById("ud-reset-alert").classList.add("hidden");
+      document.getElementById("ud-new-password").value = "";
+
+      try {
+        const data = await apiFetch(`/api/admin/users/${userId}`);
+        inspectedUserDetail = data;
+
+        document.getElementById("ud-name").textContent = `${data.user.name} (${data.user.role})`;
+        document.getElementById("ud-email").textContent = `${data.user.email} · Joined ${new Date(data.user.createdAt).toLocaleDateString()}`;
+
+        const p = data.profile;
+        document.getElementById("ud-profile-grid").innerHTML = p
+          ? `
+            <div class="p-3 bg-slate-950/70 border border-slate-800 rounded-xl"><span class="text-slate-500 block">Goal</span><span class="font-bold text-white">${escapeHtml(p.fitnessGoal)}</span></div>
+            <div class="p-3 bg-slate-950/70 border border-slate-800 rounded-xl"><span class="text-slate-500 block">Body Stats</span><span class="font-bold text-white">${p.height} ${escapeHtml(p.heightUnit)} · ${p.weight} ${escapeHtml(p.weightUnit)}</span></div>
+            <div class="p-3 bg-slate-950/70 border border-slate-800 rounded-xl"><span class="text-slate-500 block">Daily Goals</span><span class="font-bold text-white">${p.dailyStepGoal} steps · ${p.dailyCalorieGoal} kcal</span></div>
+            <div class="p-3 bg-slate-950/70 border border-slate-800 rounded-xl"><span class="text-slate-500 block">Progress</span><span class="font-bold text-white">${p.achievementsCount} badges · ${p.customExercisesCount} custom ex</span></div>
+          `
+          : `<div class="col-span-full text-slate-500">No profile record synced yet.</div>`;
+
+        switchUserDetailTab("workouts");
+      } catch (err) {
+        document.getElementById("ud-tab-content").innerHTML = `<p class="text-rose-400 py-4 text-center">Failed to load user details: ${escapeHtml(err.message)}</p>`;
+      }
+    }
+
+    function closeUserDetailModal() {
+      document.getElementById("user-detail-modal").classList.add("hidden");
+      inspectedUserDetail = null;
+    }
+
+    function switchUserDetailTab(tab) {
+      inspectedUserTab = tab;
+      document.querySelectorAll(".ud-tab-btn").forEach(b => {
+        b.classList.remove("bg-indigo-600", "text-white");
+        b.classList.add("bg-slate-800", "text-slate-300");
+      });
+      const activeBtn = document.getElementById(`ud-tab-btn-${tab}`);
+      if (activeBtn) {
+        activeBtn.classList.remove("bg-slate-800", "text-slate-300");
+        activeBtn.classList.add("bg-indigo-600", "text-white");
+      }
+
+      if (!inspectedUserDetail) return;
+      const el = document.getElementById("ud-tab-content");
+
+      if (tab === "workouts") {
+        const list = inspectedUserDetail.workouts || [];
+        el.innerHTML = list.length
+          ? list.map(w => `
+              <div class="p-3 bg-slate-950/60 border border-slate-800 rounded-xl flex items-center justify-between">
+                <div><span class="font-bold text-white block">${escapeHtml(w.name)}</span><span class="text-[11px] text-slate-400">${w.exerciseCount} exercises · ${w.totalSets} sets</span></div>
+                <div class="text-right"><span class="text-indigo-400 font-bold block">${Math.round(w.durationSeconds / 60)} min</span><span class="text-[10px] text-slate-500">${new Date(w.startedAt).toLocaleDateString()}</span></div>
+              </div>
+            `).join("")
+          : `<p class="text-slate-500 py-4 text-center">No workouts synced yet.</p>`;
+      } else if (tab === "steps") {
+        const list = inspectedUserDetail.stepLogs || [];
+        el.innerHTML = list.length
+          ? list.map(s => `
+              <div class="p-3 bg-slate-950/60 border border-slate-800 rounded-xl flex items-center justify-between">
+                <span class="font-bold text-white">${escapeHtml(s.date)}</span>
+                <span class="text-emerald-400 font-bold">${s.steps.toLocaleString()} / ${s.goal.toLocaleString()} steps (${s.distanceKm} km)</span>
+              </div>
+            `).join("")
+          : `<p class="text-slate-500 py-4 text-center">No step logs synced yet.</p>`;
+      } else if (tab === "nutrition") {
+        const list = inspectedUserDetail.foodLogs || [];
+        el.innerHTML = list.length
+          ? list.map(f => `
+              <div class="p-3 bg-slate-950/60 border border-slate-800 rounded-xl flex items-center justify-between">
+                <div><span class="font-bold text-white block">${escapeHtml(f.foodName)}</span><span class="text-[10px] text-slate-400">${escapeHtml(f.date)} · ${escapeHtml(f.mealType)}</span></div>
+                <span class="text-amber-300 font-bold">${f.calories} kcal (P:${f.protein}g C:${f.carbs}g F:${f.fat}g)</span>
+              </div>
+            `).join("")
+          : `<p class="text-slate-500 py-4 text-center">No nutrition logs synced yet.</p>`;
+      } else {
+        const prs = inspectedUserDetail.prs || [];
+        const meas = inspectedUserDetail.measurements || [];
+        el.innerHTML = `
+          <div class="space-y-3">
+            <h5 class="font-bold text-slate-300 uppercase text-[10px]">Personal Records (${prs.length})</h5>
+            ${prs.length ? prs.map(pr => `<div class="p-2.5 bg-slate-950/60 border border-slate-800 rounded-xl flex justify-between"><span class="font-bold text-white">${escapeHtml(pr.exerciseName)}</span><span class="text-indigo-300 font-bold">${pr.weight} × ${pr.reps} (1RM: ${Math.round(pr.estimatedOneRepMax)})</span></div>`).join("") : `<p class="text-slate-500">No PRs synced yet.</p>`}
+            <h5 class="font-bold text-slate-300 uppercase text-[10px] pt-2">Body Measurements (${meas.length})</h5>
+            ${meas.length ? meas.map(m => `<div class="p-2.5 bg-slate-950/60 border border-slate-800 rounded-xl flex justify-between"><span class="font-bold text-white">${escapeHtml(m.date)}</span><span class="text-slate-300">Waist: ${m.waist ?? '-'} · Chest: ${m.chest ?? '-'} · Bicep: ${m.bicep ?? '-'}</span></div>`).join("") : `<p class="text-slate-500">No measurements synced yet.</p>`}
+          </div>
+        `;
+      }
+    }
+
+    async function handleResetUserPassword(e) {
+      e.preventDefault();
+      if (!inspectedUserDetail?.user?.id) return;
+      const newPassword = document.getElementById("ud-new-password").value;
+      const alertEl = document.getElementById("ud-reset-alert");
+
+      try {
+        const res = await apiFetch(`/api/admin/users/${inspectedUserDetail.user.id}/reset-password`, {
+          method: "POST",
+          body: JSON.stringify({ newPassword })
+        });
+        document.getElementById("ud-new-password").value = "";
+        alertEl.textContent = res.message || "Password reset successfully!";
+        alertEl.className = "p-2.5 rounded-xl text-xs font-semibold bg-emerald-500/15 border border-emerald-500/30 text-emerald-300";
+        alertEl.classList.remove("hidden");
+      } catch (err) {
+        alertEl.textContent = err.message || "Failed to reset password.";
+        alertEl.className = "p-2.5 rounded-xl text-xs font-semibold bg-rose-500/15 border border-rose-500/30 text-rose-300";
+        alertEl.classList.remove("hidden");
+      }
+    }
+
+    // ─── Official Preset Workout Templates ────────────────────────────────
+    let adminTemplatesCache = [];
+    let builderSelectedExercises = [];
+    let pickerSearchDebounce = null;
+
+    async function loadAdminTemplates() {
+      const tbody = document.getElementById("templates-table-body");
+      try {
+        const data = await apiFetch("/api/admin/templates");
+        adminTemplatesCache = data.templates || [];
+        document.getElementById("badge-templates-count").textContent = adminTemplatesCache.length;
+        renderAdminTemplates();
+        searchPickerExercises();
+      } catch (err) {
+        tbody.innerHTML = `<tr><td colspan="3" class="py-6 text-center text-rose-400">Failed to load presets: ${escapeHtml(err.message)}</td></tr>`;
+      }
+    }
+
+    function searchPickerExercises() {
+      clearTimeout(pickerSearchDebounce);
+      pickerSearchDebounce = setTimeout(async () => {
+        const q = document.getElementById("tmpl-ex-search").value.trim();
+        const box = document.getElementById("tmpl-ex-picker-results");
+        try {
+          const data = await apiFetch(`/api/admin/exercise-picker?q=${encodeURIComponent(q)}`);
+          const list = data.exercises || [];
+          if (list.length === 0) {
+            box.innerHTML = `<p class="p-2 text-[11px] text-slate-500">No matching exercises found.</p>`;
+            return;
+          }
+          box.innerHTML = list.map(ex => `
+            <button type="button" onclick='addPickerExerciseToRoutine(${JSON.stringify(ex.id)}, ${JSON.stringify(ex.name)})'
+              class="w-full px-3 py-2 text-left hover:bg-slate-800/80 flex items-center justify-between text-xs transition-colors">
+              <span class="font-bold text-slate-200 truncate pr-2">${escapeHtml(ex.name)}</span>
+              <span class="text-[10px] text-indigo-300 shrink-0">${escapeHtml(ex.category)} · ${escapeHtml(ex.equipment)} +</span>
+            </button>
+          `).join("");
+        } catch (err) {
+          box.innerHTML = `<p class="p-2 text-[11px] text-rose-400">Search error</p>`;
+        }
+      }, 200);
+    }
+
+    function addPickerExerciseToRoutine(exerciseId, exerciseName) {
+      builderSelectedExercises.push({
+        exerciseId,
+        exerciseName,
+        setsCount: 3,
+        reps: 10,
+        weight: 0,
+        restSeconds: 90
+      });
+      renderPresetBuilderExercises();
+    }
+
+    function removeBuilderExercise(idx) {
+      builderSelectedExercises.splice(idx, 1);
+      renderPresetBuilderExercises();
+    }
+
+    function updateBuilderExerciseField(idx, field, val) {
+      if (!builderSelectedExercises[idx]) return;
+      builderSelectedExercises[idx][field] = Number(val) || 0;
+    }
+
+    function renderPresetBuilderExercises() {
+      const container = document.getElementById("tmpl-selected-exercises");
+      document.getElementById("tmpl-selected-count").textContent = `${builderSelectedExercises.length} selected`;
+
+      if (builderSelectedExercises.length === 0) {
+        container.innerHTML = `<p class="text-[11px] text-slate-500 py-2 text-center border border-dashed border-slate-800 rounded-xl">No exercises added yet.</p>`;
+        return;
+      }
+
+      container.innerHTML = builderSelectedExercises.map((ex, idx) => `
+        <div class="p-3 bg-slate-950/70 border border-slate-800 rounded-xl space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-bold text-white">${idx + 1}. ${escapeHtml(ex.exerciseName || ex.exerciseId)}</span>
+            <button type="button" onclick="removeBuilderExercise(${idx})" class="text-[10px] text-rose-400 hover:text-rose-300 font-bold">Remove</button>
+          </div>
+          <div class="grid grid-cols-4 gap-2 text-[10px]">
+            <div><span class="text-slate-500 block">Sets</span><input type="number" min="1" max="12" value="${ex.setsCount}" onchange="updateBuilderExerciseField(${idx}, 'setsCount', this.value)" class="w-full px-2 py-1 bg-slate-900 border border-slate-700 rounded text-white"></div>
+            <div><span class="text-slate-500 block">Reps</span><input type="number" min="1" value="${ex.reps}" onchange="updateBuilderExerciseField(${idx}, 'reps', this.value)" class="w-full px-2 py-1 bg-slate-900 border border-slate-700 rounded text-white"></div>
+            <div><span class="text-slate-500 block">Weight</span><input type="number" min="0" step="0.5" value="${ex.weight}" onchange="updateBuilderExerciseField(${idx}, 'weight', this.value)" class="w-full px-2 py-1 bg-slate-900 border border-slate-700 rounded text-white"></div>
+            <div><span class="text-slate-500 block">Rest (s)</span><input type="number" min="0" step="15" value="${ex.restSeconds}" onchange="updateBuilderExerciseField(${idx}, 'restSeconds', this.value)" class="w-full px-2 py-1 bg-slate-900 border border-slate-700 rounded text-white"></div>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function showPresetTemplateAlert(message, isError = false) {
+      const el = document.getElementById("tmpl-form-alert");
+      el.textContent = message;
+      el.className = `p-3 rounded-xl text-xs font-semibold ${
+        isError
+          ? "bg-rose-500/15 border border-rose-500/30 text-rose-300"
+          : "bg-emerald-500/15 border border-emerald-500/30 text-emerald-300"
+      }`;
+      el.classList.remove("hidden");
+    }
+
+    function resetPresetTemplateForm() {
+      document.getElementById("tmpl-edit-id").value = "";
+      document.getElementById("tmpl-name").value = "";
+      document.getElementById("tmpl-desc").value = "";
+      builderSelectedExercises = [];
+      renderPresetBuilderExercises();
+      document.getElementById("tmpl-form-title").textContent = "Create Official Preset";
+      document.getElementById("tmpl-submit-btn").textContent = "Publish Official Preset";
+      document.getElementById("tmpl-cancel-edit-btn").classList.add("hidden");
+    }
+
+    function editPresetTemplate(id) {
+      const t = adminTemplatesCache.find(item => item.id === id);
+      if (!t) return;
+      document.getElementById("tmpl-edit-id").value = t.id;
+      document.getElementById("tmpl-name").value = t.name;
+      document.getElementById("tmpl-desc").value = t.description || "";
+      builderSelectedExercises = (t.exercises || []).map(ex => ({
+        exerciseId: ex.exerciseId,
+        exerciseName: ex.exerciseName || String(ex.exerciseId),
+        setsCount: Array.isArray(ex.sets) ? ex.sets.length : 3,
+        reps: Array.isArray(ex.sets) && ex.sets[0] ? ex.sets[0].reps : 10,
+        weight: Array.isArray(ex.sets) && ex.sets[0] ? ex.sets[0].weight : 0,
+        restSeconds: Array.isArray(ex.sets) && ex.sets[0] ? ex.sets[0].restSeconds : 90
+      }));
+      renderPresetBuilderExercises();
+      document.getElementById("tmpl-form-title").textContent = "Edit Official Preset";
+      document.getElementById("tmpl-submit-btn").textContent = "Save Preset Changes";
+      document.getElementById("tmpl-cancel-edit-btn").classList.remove("hidden");
+    }
+
+    async function handleSavePresetTemplate(e) {
+      e.preventDefault();
+      const editId = document.getElementById("tmpl-edit-id").value.trim();
+      const name = document.getElementById("tmpl-name").value.trim();
+      const description = document.getElementById("tmpl-desc").value.trim();
+
+      try {
+        const res = await apiFetch(editId ? `/api/admin/templates/${editId}` : "/api/admin/templates", {
+          method: editId ? "PUT" : "POST",
+          body: JSON.stringify({ name, description, exercises: builderSelectedExercises })
+        });
+        showPresetTemplateAlert(res.message || "Official preset saved!", false);
+        resetPresetTemplateForm();
+        await loadAdminTemplates();
+      } catch (err) {
+        showPresetTemplateAlert(err.message || "Failed to save preset.", true);
+      }
+    }
+
+    async function deletePresetTemplate(id, name) {
+      if (!confirm(`Delete official preset routine '${name}'?`)) return;
+      try {
+        await apiFetch(`/api/admin/templates/${id}`, { method: "DELETE" });
+        await loadAdminTemplates();
+      } catch (err) {
+        alert("Failed to delete preset: " + err.message);
+      }
+    }
+
+    function renderAdminTemplates() {
+      const tbody = document.getElementById("templates-table-body");
+      if (!adminTemplatesCache || adminTemplatesCache.length === 0) {
+        tbody.innerHTML = `<tr><td colspan="3" class="py-6 text-center text-slate-500">No official preset routines published yet.</td></tr>`;
+        return;
+      }
+
+      tbody.innerHTML = adminTemplatesCache.map(t => `
+        <tr class="hover:bg-slate-800/30 transition-colors">
+          <td class="py-3 px-4">
+            <span class="block font-bold text-white">${escapeHtml(t.name)}</span>
+            <span class="block text-[10px] text-slate-400">${escapeHtml(t.description || "Official workout preset")}</span>
+          </td>
+          <td class="py-3 px-4 text-slate-300">
+            ${(t.exercises || []).length} exercises
+            <span class="block text-[10px] text-slate-500 truncate max-w-xs">${escapeHtml((t.exercises || []).map(e => e.exerciseName || e.exerciseId).join(", "))}</span>
+          </td>
+          <td class="py-3 px-4 text-right">
+            <div class="inline-flex items-center space-x-2">
+              <button onclick="editPresetTemplate('${escapeHtml(t.id)}')"
+                class="px-2.5 py-1 rounded-lg text-[10px] font-bold bg-slate-800 hover:bg-slate-700 text-slate-200 transition-all">Edit</button>
+              <button onclick="deletePresetTemplate('${escapeHtml(t.id)}', '${escapeHtml(t.name)}')"
+                class="px-2.5 py-1 rounded-lg text-[10px] font-bold bg-rose-500/15 hover:bg-rose-500/25 text-rose-300 transition-all">Delete</button>
+            </div>
+          </td>
+        </tr>
+      `).join("");
+    }
+  </script>
+</body>
+</html>
+

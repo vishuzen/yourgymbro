@@ -1,0 +1,2128 @@
+[
+  {
+    "exerciseId": "EX_STRETCHING_001",
+    "name": "Standing Chest Stretch",
+    "bodyParts": [
+      "Stretching"
+    ],
+    "targetMuscles": [
+      "Pectoralis Major"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Stretching",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Assume the starting position for the standing chest stretch.",
+      "Slowly move into the stretch until you feel a gentle release or stretch in the target muscle.",
+      "Hold the position, breathing deeply, and relax your body.",
+      "Slowly release the stretch and return to the starting position."
+    ],
+    "tips": [
+      "Breathing deeply and exhaling slowly helps relax the muscles.",
+      "Never bounce or force a stretch to the point of pain."
+    ],
+    "commonMistakes": [
+      "Bouncing (ballistic stretching) which can lead to micro-tears.",
+      "Forcing the stretch too far, causing pain or muscle guarding."
+    ],
+    "alternatives": [],
+    "tags": [
+      "stretching",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_STRETCHING_002",
+    "name": "Doorway Chest Stretch",
+    "bodyParts": [
+      "Stretching"
+    ],
+    "targetMuscles": [
+      "Pectoralis Major"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Stretching",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Assume the starting position for the doorway chest stretch.",
+      "Slowly move into the stretch until you feel a gentle release or stretch in the target muscle.",
+      "Hold the position, breathing deeply, and relax your body.",
+      "Slowly release the stretch and return to the starting position."
+    ],
+    "tips": [
+      "Breathing deeply and exhaling slowly helps relax the muscles.",
+      "Never bounce or force a stretch to the point of pain."
+    ],
+    "commonMistakes": [
+      "Bouncing (ballistic stretching) which can lead to micro-tears.",
+      "Forcing the stretch too far, causing pain or muscle guarding."
+    ],
+    "alternatives": [],
+    "tags": [
+      "stretching",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_STRETCHING_003",
+    "name": "Pec Stretch on Wall",
+    "bodyParts": [
+      "Stretching"
+    ],
+    "targetMuscles": [
+      "Pectoralis Major"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Stretching",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Assume the starting position for the pec stretch on wall.",
+      "Slowly move into the stretch until you feel a gentle release or stretch in the target muscle.",
+      "Hold the position, breathing deeply, and relax your body.",
+      "Slowly release the stretch and return to the starting position."
+    ],
+    "tips": [
+      "Breathing deeply and exhaling slowly helps relax the muscles.",
+      "Never bounce or force a stretch to the point of pain."
+    ],
+    "commonMistakes": [
+      "Bouncing (ballistic stretching) which can lead to micro-tears.",
+      "Forcing the stretch too far, causing pain or muscle guarding."
+    ],
+    "alternatives": [],
+    "tags": [
+      "stretching",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_STRETCHING_004",
+    "name": "Cross-Body Shoulder Stretch",
+    "bodyParts": [
+      "Stretching"
+    ],
+    "targetMuscles": [
+      "Shoulders"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Stretching",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Assume the starting position for the cross-body shoulder stretch.",
+      "Slowly move into the stretch until you feel a gentle release or stretch in the target muscle.",
+      "Hold the position, breathing deeply, and relax your body.",
+      "Slowly release the stretch and return to the starting position."
+    ],
+    "tips": [
+      "Breathing deeply and exhaling slowly helps relax the muscles.",
+      "Never bounce or force a stretch to the point of pain."
+    ],
+    "commonMistakes": [
+      "Bouncing (ballistic stretching) which can lead to micro-tears.",
+      "Forcing the stretch too far, causing pain or muscle guarding."
+    ],
+    "alternatives": [],
+    "tags": [
+      "stretching",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_STRETCHING_005",
+    "name": "Overhead Triceps Stretch",
+    "bodyParts": [
+      "Stretching"
+    ],
+    "targetMuscles": [
+      "Triceps Brachii"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Stretching",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Assume the starting position for the overhead triceps stretch.",
+      "Slowly move into the stretch until you feel a gentle release or stretch in the target muscle.",
+      "Hold the position, breathing deeply, and relax your body.",
+      "Slowly release the stretch and return to the starting position."
+    ],
+    "tips": [
+      "Breathing deeply and exhaling slowly helps relax the muscles.",
+      "Never bounce or force a stretch to the point of pain."
+    ],
+    "commonMistakes": [
+      "Bouncing (ballistic stretching) which can lead to micro-tears.",
+      "Forcing the stretch too far, causing pain or muscle guarding."
+    ],
+    "alternatives": [],
+    "tags": [
+      "stretching",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_STRETCHING_006",
+    "name": "Lat Stretch",
+    "bodyParts": [
+      "Stretching"
+    ],
+    "targetMuscles": [
+      "Latissimus Dorsi"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Stretching",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Assume the starting position for the lat stretch.",
+      "Slowly move into the stretch until you feel a gentle release or stretch in the target muscle.",
+      "Hold the position, breathing deeply, and relax your body.",
+      "Slowly release the stretch and return to the starting position."
+    ],
+    "tips": [
+      "Breathing deeply and exhaling slowly helps relax the muscles.",
+      "Never bounce or force a stretch to the point of pain."
+    ],
+    "commonMistakes": [
+      "Bouncing (ballistic stretching) which can lead to micro-tears.",
+      "Forcing the stretch too far, causing pain or muscle guarding."
+    ],
+    "alternatives": [],
+    "tags": [
+      "stretching",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_STRETCHING_007",
+    "name": "Child's Pose",
+    "bodyParts": [
+      "Stretching"
+    ],
+    "targetMuscles": [
+      "Latissimus Dorsi"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Stretching",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Kneel on the floor, touch your big toes together, and sit on your heels.",
+      "Separate your knees about hip-width apart and lay your torso down between your thighs.",
+      "Stretch your arms forward on the floor, palms flat.",
+      "Hold the stretch and breathe deeply, relaxing your chest toward the floor."
+    ],
+    "tips": [
+      "Breathing deeply and exhaling slowly helps relax the muscles.",
+      "Never bounce or force a stretch to the point of pain."
+    ],
+    "commonMistakes": [
+      "Bouncing (ballistic stretching) which can lead to micro-tears.",
+      "Forcing the stretch too far, causing pain or muscle guarding."
+    ],
+    "alternatives": [],
+    "tags": [
+      "stretching",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_STRETCHING_008",
+    "name": "Thread the Needle Stretch",
+    "bodyParts": [
+      "Stretching"
+    ],
+    "targetMuscles": [
+      "Spine"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Stretching",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Assume the starting position for the thread the needle stretch.",
+      "Slowly move into the stretch until you feel a gentle release or stretch in the target muscle.",
+      "Hold the position, breathing deeply, and relax your body.",
+      "Slowly release the stretch and return to the starting position."
+    ],
+    "tips": [
+      "Breathing deeply and exhaling slowly helps relax the muscles.",
+      "Never bounce or force a stretch to the point of pain."
+    ],
+    "commonMistakes": [
+      "Bouncing (ballistic stretching) which can lead to micro-tears.",
+      "Forcing the stretch too far, causing pain or muscle guarding."
+    ],
+    "alternatives": [],
+    "tags": [
+      "stretching",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_STRETCHING_009",
+    "name": "Upper Trapezius Stretch",
+    "bodyParts": [
+      "Stretching"
+    ],
+    "targetMuscles": [
+      "Spine"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Stretching",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Assume the starting position for the upper trapezius stretch.",
+      "Slowly move into the stretch until you feel a gentle release or stretch in the target muscle.",
+      "Hold the position, breathing deeply, and relax your body.",
+      "Slowly release the stretch and return to the starting position."
+    ],
+    "tips": [
+      "Breathing deeply and exhaling slowly helps relax the muscles.",
+      "Never bounce or force a stretch to the point of pain."
+    ],
+    "commonMistakes": [
+      "Bouncing (ballistic stretching) which can lead to micro-tears.",
+      "Forcing the stretch too far, causing pain or muscle guarding."
+    ],
+    "alternatives": [],
+    "tags": [
+      "stretching",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_STRETCHING_010",
+    "name": "Levator Scapulae Stretch",
+    "bodyParts": [
+      "Stretching"
+    ],
+    "targetMuscles": [
+      "Spine"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Stretching",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Assume the starting position for the levator scapulae stretch.",
+      "Slowly move into the stretch until you feel a gentle release or stretch in the target muscle.",
+      "Hold the position, breathing deeply, and relax your body.",
+      "Slowly release the stretch and return to the starting position."
+    ],
+    "tips": [
+      "Breathing deeply and exhaling slowly helps relax the muscles.",
+      "Never bounce or force a stretch to the point of pain."
+    ],
+    "commonMistakes": [
+      "Bouncing (ballistic stretching) which can lead to micro-tears.",
+      "Forcing the stretch too far, causing pain or muscle guarding."
+    ],
+    "alternatives": [],
+    "tags": [
+      "stretching",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_STRETCHING_011",
+    "name": "Neck Side Stretch",
+    "bodyParts": [
+      "Stretching"
+    ],
+    "targetMuscles": [
+      "Spine"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Stretching",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Assume the starting position for the neck side stretch.",
+      "Slowly move into the stretch until you feel a gentle release or stretch in the target muscle.",
+      "Hold the position, breathing deeply, and relax your body.",
+      "Slowly release the stretch and return to the starting position."
+    ],
+    "tips": [
+      "Breathing deeply and exhaling slowly helps relax the muscles.",
+      "Never bounce or force a stretch to the point of pain."
+    ],
+    "commonMistakes": [
+      "Bouncing (ballistic stretching) which can lead to micro-tears.",
+      "Forcing the stretch too far, causing pain or muscle guarding."
+    ],
+    "alternatives": [],
+    "tags": [
+      "stretching",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_STRETCHING_012",
+    "name": "Standing Biceps Stretch",
+    "bodyParts": [
+      "Stretching"
+    ],
+    "targetMuscles": [
+      "Biceps Brachii"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Stretching",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Assume the starting position for the standing biceps stretch.",
+      "Slowly move into the stretch until you feel a gentle release or stretch in the target muscle.",
+      "Hold the position, breathing deeply, and relax your body.",
+      "Slowly release the stretch and return to the starting position."
+    ],
+    "tips": [
+      "Breathing deeply and exhaling slowly helps relax the muscles.",
+      "Never bounce or force a stretch to the point of pain."
+    ],
+    "commonMistakes": [
+      "Bouncing (ballistic stretching) which can lead to micro-tears.",
+      "Forcing the stretch too far, causing pain or muscle guarding."
+    ],
+    "alternatives": [],
+    "tags": [
+      "stretching",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_STRETCHING_013",
+    "name": "Wrist Flexor Stretch",
+    "bodyParts": [
+      "Stretching"
+    ],
+    "targetMuscles": [
+      "Wrist Flexors"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Stretching",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Assume the starting position for the wrist flexor stretch.",
+      "Slowly move into the stretch until you feel a gentle release or stretch in the target muscle.",
+      "Hold the position, breathing deeply, and relax your body.",
+      "Slowly release the stretch and return to the starting position."
+    ],
+    "tips": [
+      "Breathing deeply and exhaling slowly helps relax the muscles.",
+      "Never bounce or force a stretch to the point of pain."
+    ],
+    "commonMistakes": [
+      "Bouncing (ballistic stretching) which can lead to micro-tears.",
+      "Forcing the stretch too far, causing pain or muscle guarding."
+    ],
+    "alternatives": [],
+    "tags": [
+      "stretching",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_STRETCHING_014",
+    "name": "Wrist Extensor Stretch",
+    "bodyParts": [
+      "Stretching"
+    ],
+    "targetMuscles": [
+      "Wrist Flexors"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Stretching",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Assume the starting position for the wrist extensor stretch.",
+      "Slowly move into the stretch until you feel a gentle release or stretch in the target muscle.",
+      "Hold the position, breathing deeply, and relax your body.",
+      "Slowly release the stretch and return to the starting position."
+    ],
+    "tips": [
+      "Breathing deeply and exhaling slowly helps relax the muscles.",
+      "Never bounce or force a stretch to the point of pain."
+    ],
+    "commonMistakes": [
+      "Bouncing (ballistic stretching) which can lead to micro-tears.",
+      "Forcing the stretch too far, causing pain or muscle guarding."
+    ],
+    "alternatives": [],
+    "tags": [
+      "stretching",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_STRETCHING_015",
+    "name": "Forearm Prayer Stretch",
+    "bodyParts": [
+      "Stretching"
+    ],
+    "targetMuscles": [
+      "Wrist Flexors"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Stretching",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Assume the starting position for the forearm prayer stretch.",
+      "Slowly move into the stretch until you feel a gentle release or stretch in the target muscle.",
+      "Hold the position, breathing deeply, and relax your body.",
+      "Slowly release the stretch and return to the starting position."
+    ],
+    "tips": [
+      "Breathing deeply and exhaling slowly helps relax the muscles.",
+      "Never bounce or force a stretch to the point of pain."
+    ],
+    "commonMistakes": [
+      "Bouncing (ballistic stretching) which can lead to micro-tears.",
+      "Forcing the stretch too far, causing pain or muscle guarding."
+    ],
+    "alternatives": [],
+    "tags": [
+      "stretching",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_STRETCHING_016",
+    "name": "Seated Hamstring Stretch",
+    "bodyParts": [
+      "Stretching"
+    ],
+    "targetMuscles": [
+      "Hamstrings"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Stretching",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Sit tall on the floor with your legs straight out in front of you.",
+      "Hinge forward at the hips, keeping your spine flat and chest open.",
+      "Reach your hands toward your shins, ankles, or toes until you feel a stretch in the back of your thighs.",
+      "Hold the stretch and relax into it as you breathe."
+    ],
+    "tips": [
+      "Breathing deeply and exhaling slowly helps relax the muscles.",
+      "Never bounce or force a stretch to the point of pain."
+    ],
+    "commonMistakes": [
+      "Bouncing (ballistic stretching) which can lead to micro-tears.",
+      "Forcing the stretch too far, causing pain or muscle guarding."
+    ],
+    "alternatives": [],
+    "tags": [
+      "stretching",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_STRETCHING_017",
+    "name": "Standing Hamstring Stretch",
+    "bodyParts": [
+      "Stretching"
+    ],
+    "targetMuscles": [
+      "Hamstrings"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Stretching",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Assume the starting position for the standing hamstring stretch.",
+      "Slowly move into the stretch until you feel a gentle release or stretch in the target muscle.",
+      "Hold the position, breathing deeply, and relax your body.",
+      "Slowly release the stretch and return to the starting position."
+    ],
+    "tips": [
+      "Breathing deeply and exhaling slowly helps relax the muscles.",
+      "Never bounce or force a stretch to the point of pain."
+    ],
+    "commonMistakes": [
+      "Bouncing (ballistic stretching) which can lead to micro-tears.",
+      "Forcing the stretch too far, causing pain or muscle guarding."
+    ],
+    "alternatives": [],
+    "tags": [
+      "stretching",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_STRETCHING_018",
+    "name": "Single-Leg Hamstring Stretch",
+    "bodyParts": [
+      "Stretching"
+    ],
+    "targetMuscles": [
+      "Hamstrings"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Stretching",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": true,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Assume the starting position for the single-leg hamstring stretch.",
+      "Slowly move into the stretch until you feel a gentle release or stretch in the target muscle.",
+      "Hold the position, breathing deeply, and relax your body.",
+      "Slowly release the stretch and return to the starting position."
+    ],
+    "tips": [
+      "Breathing deeply and exhaling slowly helps relax the muscles.",
+      "Never bounce or force a stretch to the point of pain."
+    ],
+    "commonMistakes": [
+      "Bouncing (ballistic stretching) which can lead to micro-tears.",
+      "Forcing the stretch too far, causing pain or muscle guarding."
+    ],
+    "alternatives": [],
+    "tags": [
+      "stretching",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_STRETCHING_019",
+    "name": "Standing Quadriceps Stretch",
+    "bodyParts": [
+      "Stretching"
+    ],
+    "targetMuscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Stretching",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Assume the starting position for the standing quadriceps stretch.",
+      "Slowly move into the stretch until you feel a gentle release or stretch in the target muscle.",
+      "Hold the position, breathing deeply, and relax your body.",
+      "Slowly release the stretch and return to the starting position."
+    ],
+    "tips": [
+      "Breathing deeply and exhaling slowly helps relax the muscles.",
+      "Never bounce or force a stretch to the point of pain."
+    ],
+    "commonMistakes": [
+      "Bouncing (ballistic stretching) which can lead to micro-tears.",
+      "Forcing the stretch too far, causing pain or muscle guarding."
+    ],
+    "alternatives": [],
+    "tags": [
+      "stretching",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_STRETCHING_020",
+    "name": "Side-Lying Quadriceps Stretch",
+    "bodyParts": [
+      "Stretching"
+    ],
+    "targetMuscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Stretching",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Assume the starting position for the side-lying quadriceps stretch.",
+      "Slowly move into the stretch until you feel a gentle release or stretch in the target muscle.",
+      "Hold the position, breathing deeply, and relax your body.",
+      "Slowly release the stretch and return to the starting position."
+    ],
+    "tips": [
+      "Breathing deeply and exhaling slowly helps relax the muscles.",
+      "Never bounce or force a stretch to the point of pain."
+    ],
+    "commonMistakes": [
+      "Bouncing (ballistic stretching) which can lead to micro-tears.",
+      "Forcing the stretch too far, causing pain or muscle guarding."
+    ],
+    "alternatives": [],
+    "tags": [
+      "stretching",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_STRETCHING_021",
+    "name": "Figure Four Stretch",
+    "bodyParts": [
+      "Stretching"
+    ],
+    "targetMuscles": [
+      "Hips and Thoracic Spine"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Stretching",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Assume the starting position for the figure four stretch.",
+      "Slowly move into the stretch until you feel a gentle release or stretch in the target muscle.",
+      "Hold the position, breathing deeply, and relax your body.",
+      "Slowly release the stretch and return to the starting position."
+    ],
+    "tips": [
+      "Breathing deeply and exhaling slowly helps relax the muscles.",
+      "Never bounce or force a stretch to the point of pain."
+    ],
+    "commonMistakes": [
+      "Bouncing (ballistic stretching) which can lead to micro-tears.",
+      "Forcing the stretch too far, causing pain or muscle guarding."
+    ],
+    "alternatives": [],
+    "tags": [
+      "stretching",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_STRETCHING_022",
+    "name": "Pigeon Pose",
+    "bodyParts": [
+      "Stretching"
+    ],
+    "targetMuscles": [
+      "Hips and Thoracic Spine"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Stretching",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Assume the starting position for the pigeon pose.",
+      "Slowly move into the stretch until you feel a gentle release or stretch in the target muscle.",
+      "Hold the position, breathing deeply, and relax your body.",
+      "Slowly release the stretch and return to the starting position."
+    ],
+    "tips": [
+      "Breathing deeply and exhaling slowly helps relax the muscles.",
+      "Never bounce or force a stretch to the point of pain."
+    ],
+    "commonMistakes": [
+      "Bouncing (ballistic stretching) which can lead to micro-tears.",
+      "Forcing the stretch too far, causing pain or muscle guarding."
+    ],
+    "alternatives": [],
+    "tags": [
+      "stretching",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_STRETCHING_023",
+    "name": "Kneeling Hip Flexor Stretch",
+    "bodyParts": [
+      "Stretching"
+    ],
+    "targetMuscles": [
+      "Hips and Thoracic Spine"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Stretching",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Assume the starting position for the kneeling hip flexor stretch.",
+      "Slowly move into the stretch until you feel a gentle release or stretch in the target muscle.",
+      "Hold the position, breathing deeply, and relax your body.",
+      "Slowly release the stretch and return to the starting position."
+    ],
+    "tips": [
+      "Breathing deeply and exhaling slowly helps relax the muscles.",
+      "Never bounce or force a stretch to the point of pain."
+    ],
+    "commonMistakes": [
+      "Bouncing (ballistic stretching) which can lead to micro-tears.",
+      "Forcing the stretch too far, causing pain or muscle guarding."
+    ],
+    "alternatives": [],
+    "tags": [
+      "stretching",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_STRETCHING_024",
+    "name": "Butterfly Stretch",
+    "bodyParts": [
+      "Stretching"
+    ],
+    "targetMuscles": [
+      "Hips and Thoracic Spine"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Stretching",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Assume the starting position for the butterfly stretch.",
+      "Slowly move into the stretch until you feel a gentle release or stretch in the target muscle.",
+      "Hold the position, breathing deeply, and relax your body.",
+      "Slowly release the stretch and return to the starting position."
+    ],
+    "tips": [
+      "Breathing deeply and exhaling slowly helps relax the muscles.",
+      "Never bounce or force a stretch to the point of pain."
+    ],
+    "commonMistakes": [
+      "Bouncing (ballistic stretching) which can lead to micro-tears.",
+      "Forcing the stretch too far, causing pain or muscle guarding."
+    ],
+    "alternatives": [],
+    "tags": [
+      "stretching",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_STRETCHING_025",
+    "name": "Frog Stretch",
+    "bodyParts": [
+      "Stretching"
+    ],
+    "targetMuscles": [
+      "Hips and Thoracic Spine"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Stretching",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Assume the starting position for the frog stretch.",
+      "Slowly move into the stretch until you feel a gentle release or stretch in the target muscle.",
+      "Hold the position, breathing deeply, and relax your body.",
+      "Slowly release the stretch and return to the starting position."
+    ],
+    "tips": [
+      "Breathing deeply and exhaling slowly helps relax the muscles.",
+      "Never bounce or force a stretch to the point of pain."
+    ],
+    "commonMistakes": [
+      "Bouncing (ballistic stretching) which can lead to micro-tears.",
+      "Forcing the stretch too far, causing pain or muscle guarding."
+    ],
+    "alternatives": [],
+    "tags": [
+      "stretching",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_STRETCHING_026",
+    "name": "Seated Groin Stretch",
+    "bodyParts": [
+      "Stretching"
+    ],
+    "targetMuscles": [
+      "Hips and Thoracic Spine"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Stretching",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Assume the starting position for the seated groin stretch.",
+      "Slowly move into the stretch until you feel a gentle release or stretch in the target muscle.",
+      "Hold the position, breathing deeply, and relax your body.",
+      "Slowly release the stretch and return to the starting position."
+    ],
+    "tips": [
+      "Breathing deeply and exhaling slowly helps relax the muscles.",
+      "Never bounce or force a stretch to the point of pain."
+    ],
+    "commonMistakes": [
+      "Bouncing (ballistic stretching) which can lead to micro-tears.",
+      "Forcing the stretch too far, causing pain or muscle guarding."
+    ],
+    "alternatives": [],
+    "tags": [
+      "stretching",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_STRETCHING_027",
+    "name": "Happy Baby Pose",
+    "bodyParts": [
+      "Stretching"
+    ],
+    "targetMuscles": [
+      "Hips and Thoracic Spine"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Stretching",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Assume the starting position for the happy baby pose.",
+      "Slowly move into the stretch until you feel a gentle release or stretch in the target muscle.",
+      "Hold the position, breathing deeply, and relax your body.",
+      "Slowly release the stretch and return to the starting position."
+    ],
+    "tips": [
+      "Breathing deeply and exhaling slowly helps relax the muscles.",
+      "Never bounce or force a stretch to the point of pain."
+    ],
+    "commonMistakes": [
+      "Bouncing (ballistic stretching) which can lead to micro-tears.",
+      "Forcing the stretch too far, causing pain or muscle guarding."
+    ],
+    "alternatives": [],
+    "tags": [
+      "stretching",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_STRETCHING_028",
+    "name": "Seated Glute Stretch",
+    "bodyParts": [
+      "Stretching"
+    ],
+    "targetMuscles": [
+      "Glutes"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Stretching",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Assume the starting position for the seated glute stretch.",
+      "Slowly move into the stretch until you feel a gentle release or stretch in the target muscle.",
+      "Hold the position, breathing deeply, and relax your body.",
+      "Slowly release the stretch and return to the starting position."
+    ],
+    "tips": [
+      "Breathing deeply and exhaling slowly helps relax the muscles.",
+      "Never bounce or force a stretch to the point of pain."
+    ],
+    "commonMistakes": [
+      "Bouncing (ballistic stretching) which can lead to micro-tears.",
+      "Forcing the stretch too far, causing pain or muscle guarding."
+    ],
+    "alternatives": [],
+    "tags": [
+      "stretching",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_STRETCHING_029",
+    "name": "Supine Glute Stretch",
+    "bodyParts": [
+      "Stretching"
+    ],
+    "targetMuscles": [
+      "Glutes"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Stretching",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Assume the starting position for the supine glute stretch.",
+      "Slowly move into the stretch until you feel a gentle release or stretch in the target muscle.",
+      "Hold the position, breathing deeply, and relax your body.",
+      "Slowly release the stretch and return to the starting position."
+    ],
+    "tips": [
+      "Breathing deeply and exhaling slowly helps relax the muscles.",
+      "Never bounce or force a stretch to the point of pain."
+    ],
+    "commonMistakes": [
+      "Bouncing (ballistic stretching) which can lead to micro-tears.",
+      "Forcing the stretch too far, causing pain or muscle guarding."
+    ],
+    "alternatives": [],
+    "tags": [
+      "stretching",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_STRETCHING_030",
+    "name": "Standing Calf Stretch",
+    "bodyParts": [
+      "Stretching"
+    ],
+    "targetMuscles": [
+      "Calves"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Stretching",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Assume the starting position for the standing calf stretch.",
+      "Slowly move into the stretch until you feel a gentle release or stretch in the target muscle.",
+      "Hold the position, breathing deeply, and relax your body.",
+      "Slowly release the stretch and return to the starting position."
+    ],
+    "tips": [
+      "Breathing deeply and exhaling slowly helps relax the muscles.",
+      "Never bounce or force a stretch to the point of pain."
+    ],
+    "commonMistakes": [
+      "Bouncing (ballistic stretching) which can lead to micro-tears.",
+      "Forcing the stretch too far, causing pain or muscle guarding."
+    ],
+    "alternatives": [],
+    "tags": [
+      "stretching",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_STRETCHING_031",
+    "name": "Wall Calf Stretch",
+    "bodyParts": [
+      "Stretching"
+    ],
+    "targetMuscles": [
+      "Calves"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Stretching",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Assume the starting position for the wall calf stretch.",
+      "Slowly move into the stretch until you feel a gentle release or stretch in the target muscle.",
+      "Hold the position, breathing deeply, and relax your body.",
+      "Slowly release the stretch and return to the starting position."
+    ],
+    "tips": [
+      "Breathing deeply and exhaling slowly helps relax the muscles.",
+      "Never bounce or force a stretch to the point of pain."
+    ],
+    "commonMistakes": [
+      "Bouncing (ballistic stretching) which can lead to micro-tears.",
+      "Forcing the stretch too far, causing pain or muscle guarding."
+    ],
+    "alternatives": [],
+    "tags": [
+      "stretching",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_STRETCHING_032",
+    "name": "Downward Dog Stretch",
+    "bodyParts": [
+      "Stretching"
+    ],
+    "targetMuscles": [
+      "Calves"
+    ],
+    "secondaryMuscles": [
+      "Hamstrings"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Stretching",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Assume the starting position for the downward dog stretch.",
+      "Slowly move into the stretch until you feel a gentle release or stretch in the target muscle.",
+      "Hold the position, breathing deeply, and relax your body.",
+      "Slowly release the stretch and return to the starting position."
+    ],
+    "tips": [
+      "Breathing deeply and exhaling slowly helps relax the muscles.",
+      "Never bounce or force a stretch to the point of pain."
+    ],
+    "commonMistakes": [
+      "Bouncing (ballistic stretching) which can lead to micro-tears.",
+      "Forcing the stretch too far, causing pain or muscle guarding."
+    ],
+    "alternatives": [],
+    "tags": [
+      "stretching",
+      "bodyweight",
+      "compound",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_STRETCHING_033",
+    "name": "Cobra Stretch",
+    "bodyParts": [
+      "Stretching"
+    ],
+    "targetMuscles": [
+      "Spine"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Stretching",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Assume the starting position for the cobra stretch.",
+      "Slowly move into the stretch until you feel a gentle release or stretch in the target muscle.",
+      "Hold the position, breathing deeply, and relax your body.",
+      "Slowly release the stretch and return to the starting position."
+    ],
+    "tips": [
+      "Breathing deeply and exhaling slowly helps relax the muscles.",
+      "Never bounce or force a stretch to the point of pain."
+    ],
+    "commonMistakes": [
+      "Bouncing (ballistic stretching) which can lead to micro-tears.",
+      "Forcing the stretch too far, causing pain or muscle guarding."
+    ],
+    "alternatives": [],
+    "tags": [
+      "stretching",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_STRETCHING_034",
+    "name": "Knees-to-Chest Stretch",
+    "bodyParts": [
+      "Stretching"
+    ],
+    "targetMuscles": [
+      "Spine"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Stretching",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Assume the starting position for the knees-to-chest stretch.",
+      "Slowly move into the stretch until you feel a gentle release or stretch in the target muscle.",
+      "Hold the position, breathing deeply, and relax your body.",
+      "Slowly release the stretch and return to the starting position."
+    ],
+    "tips": [
+      "Breathing deeply and exhaling slowly helps relax the muscles.",
+      "Never bounce or force a stretch to the point of pain."
+    ],
+    "commonMistakes": [
+      "Bouncing (ballistic stretching) which can lead to micro-tears.",
+      "Forcing the stretch too far, causing pain or muscle guarding."
+    ],
+    "alternatives": [],
+    "tags": [
+      "stretching",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_STRETCHING_035",
+    "name": "Supine Spinal Twist",
+    "bodyParts": [
+      "Stretching"
+    ],
+    "targetMuscles": [
+      "Spine"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Stretching",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Assume the starting position for the supine spinal twist.",
+      "Slowly move into the stretch until you feel a gentle release or stretch in the target muscle.",
+      "Hold the position, breathing deeply, and relax your body.",
+      "Slowly release the stretch and return to the starting position."
+    ],
+    "tips": [
+      "Breathing deeply and exhaling slowly helps relax the muscles.",
+      "Never bounce or force a stretch to the point of pain."
+    ],
+    "commonMistakes": [
+      "Bouncing (ballistic stretching) which can lead to micro-tears.",
+      "Forcing the stretch too far, causing pain or muscle guarding."
+    ],
+    "alternatives": [],
+    "tags": [
+      "stretching",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_STRETCHING_036",
+    "name": "Cat Stretch",
+    "bodyParts": [
+      "Stretching"
+    ],
+    "targetMuscles": [
+      "Spine"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Stretching",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Assume the starting position for the cat stretch.",
+      "Slowly move into the stretch until you feel a gentle release or stretch in the target muscle.",
+      "Hold the position, breathing deeply, and relax your body.",
+      "Slowly release the stretch and return to the starting position."
+    ],
+    "tips": [
+      "Breathing deeply and exhaling slowly helps relax the muscles.",
+      "Never bounce or force a stretch to the point of pain."
+    ],
+    "commonMistakes": [
+      "Bouncing (ballistic stretching) which can lead to micro-tears.",
+      "Forcing the stretch too far, causing pain or muscle guarding."
+    ],
+    "alternatives": [],
+    "tags": [
+      "stretching",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_STRETCHING_037",
+    "name": "Child's Pose Stretch",
+    "bodyParts": [
+      "Stretching"
+    ],
+    "targetMuscles": [
+      "Spine"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Stretching",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Assume the starting position for the child's pose stretch.",
+      "Slowly move into the stretch until you feel a gentle release or stretch in the target muscle.",
+      "Hold the position, breathing deeply, and relax your body.",
+      "Slowly release the stretch and return to the starting position."
+    ],
+    "tips": [
+      "Breathing deeply and exhaling slowly helps relax the muscles.",
+      "Never bounce or force a stretch to the point of pain."
+    ],
+    "commonMistakes": [
+      "Bouncing (ballistic stretching) which can lead to micro-tears.",
+      "Forcing the stretch too far, causing pain or muscle guarding."
+    ],
+    "alternatives": [],
+    "tags": [
+      "stretching",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  },
+  {
+    "exerciseId": "EX_STRETCHING_038",
+    "name": "Standing Side Bend Stretch",
+    "bodyParts": [
+      "Stretching"
+    ],
+    "targetMuscles": [
+      "Spine"
+    ],
+    "secondaryMuscles": [
+      "Core",
+      "Hips",
+      "Shoulders"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Stretching",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Assume the starting position for the standing side bend stretch.",
+      "Slowly move into the stretch until you feel a gentle release or stretch in the target muscle.",
+      "Hold the position, breathing deeply, and relax your body.",
+      "Slowly release the stretch and return to the starting position."
+    ],
+    "tips": [
+      "Breathing deeply and exhaling slowly helps relax the muscles.",
+      "Never bounce or force a stretch to the point of pain."
+    ],
+    "commonMistakes": [
+      "Bouncing (ballistic stretching) which can lead to micro-tears.",
+      "Forcing the stretch too far, causing pain or muscle guarding."
+    ],
+    "alternatives": [],
+    "tags": [
+      "stretching",
+      "bodyweight",
+      "isolation",
+      "flexibility"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 0,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 0
+    }
+  }
+]

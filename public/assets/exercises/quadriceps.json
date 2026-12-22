@@ -1,0 +1,2503 @@
+[
+  {
+    "exerciseId": "EX_QUADRICEPS_001",
+    "name": "Back Squat",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Squat",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Place the barbell across your upper traps, grip the bar firmly, and unrack it.",
+      "Stand with feet shoulder-width apart, toes pointing slightly outward.",
+      "Lower your hips down and back until your thighs are parallel or below parallel to the floor.",
+      "Push through the floor, keeping your chest up, to return to a standing position."
+    ],
+    "tips": [
+      "Keep your knees aligned with your toes; do not let them cave inward.",
+      "Maintain a flat back and active core throughout the lift."
+    ],
+    "commonMistakes": [
+      "Letting the knees collapse inwards (valgus collapse).",
+      "Heels lifting off the ground during squats or lunges."
+    ],
+    "alternatives": [],
+    "tags": [
+      "quadriceps",
+      "barbell",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 8,
+      "recoveryHours": 48,
+      "skillLevel": 2,
+      "jointStress": "Medium",
+      "spineLoad": "High",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_QUADRICEPS_002",
+    "name": "High-Bar Back Squat",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Squat",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Place the barbell across your upper traps, grip the bar firmly, and unrack it.",
+      "Stand with feet shoulder-width apart, toes pointing slightly outward.",
+      "Lower your hips down and back until your thighs are parallel or below parallel to the floor.",
+      "Push through the floor, keeping your chest up, to return to a standing position."
+    ],
+    "tips": [
+      "Keep your knees aligned with your toes; do not let them cave inward.",
+      "Maintain a flat back and active core throughout the lift."
+    ],
+    "commonMistakes": [
+      "Letting the knees collapse inwards (valgus collapse).",
+      "Heels lifting off the ground during squats or lunges."
+    ],
+    "alternatives": [],
+    "tags": [
+      "quadriceps",
+      "barbell",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 8,
+      "recoveryHours": 48,
+      "skillLevel": 2,
+      "jointStress": "Medium",
+      "spineLoad": "High",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_QUADRICEPS_003",
+    "name": "Front Squat",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Upper Back",
+      "Core"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Squat",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Place the barbell across your upper traps, grip the bar firmly, and unrack it.",
+      "Stand with feet shoulder-width apart, toes pointing slightly outward.",
+      "Lower your hips down and back until your thighs are parallel or below parallel to the floor.",
+      "Push through the floor, keeping your chest up, to return to a standing position."
+    ],
+    "tips": [
+      "Keep your knees aligned with your toes; do not let them cave inward.",
+      "Maintain a flat back and active core throughout the lift."
+    ],
+    "commonMistakes": [
+      "Letting the knees collapse inwards (valgus collapse).",
+      "Heels lifting off the ground during squats or lunges."
+    ],
+    "alternatives": [],
+    "tags": [
+      "quadriceps",
+      "barbell",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 8,
+      "recoveryHours": 48,
+      "skillLevel": 2,
+      "jointStress": "Medium",
+      "spineLoad": "High",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_QUADRICEPS_004",
+    "name": "Zercher Squat",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Advanced",
+    "exerciseType": "Compound",
+    "movementPattern": "Squat",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Place the barbell across your upper traps, grip the bar firmly, and unrack it.",
+      "Stand with feet shoulder-width apart, toes pointing slightly outward.",
+      "Lower your hips down and back until your thighs are parallel or below parallel to the floor.",
+      "Push through the floor, keeping your chest up, to return to a standing position."
+    ],
+    "tips": [
+      "Keep your knees aligned with your toes; do not let them cave inward.",
+      "Maintain a flat back and active core throughout the lift."
+    ],
+    "commonMistakes": [
+      "Letting the knees collapse inwards (valgus collapse).",
+      "Heels lifting off the ground during squats or lunges."
+    ],
+    "alternatives": [],
+    "tags": [
+      "quadriceps",
+      "barbell",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 8,
+      "recoveryHours": 48,
+      "skillLevel": 3,
+      "jointStress": "Medium",
+      "spineLoad": "High",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_QUADRICEPS_005",
+    "name": "Goblet Squat",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Squat",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the goblet squat.",
+      "Ensure your feet are firmly planted and your posture is balanced.",
+      "Lower your body by bending at the hips and knees, keeping your core tight.",
+      "Drive back up to the starting position through your heels."
+    ],
+    "tips": [
+      "Keep your knees aligned with your toes; do not let them cave inward.",
+      "Maintain a flat back and active core throughout the lift."
+    ],
+    "commonMistakes": [
+      "Letting the knees collapse inwards (valgus collapse).",
+      "Heels lifting off the ground during squats or lunges."
+    ],
+    "alternatives": [],
+    "tags": [
+      "quadriceps",
+      "dumbbell",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_QUADRICEPS_006",
+    "name": "Box Squat",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Squat",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Place the barbell across your upper traps, grip the bar firmly, and unrack it.",
+      "Stand with feet shoulder-width apart, toes pointing slightly outward.",
+      "Lower your hips down and back until your thighs are parallel or below parallel to the floor.",
+      "Push through the floor, keeping your chest up, to return to a standing position."
+    ],
+    "tips": [
+      "Keep your knees aligned with your toes; do not let them cave inward.",
+      "Maintain a flat back and active core throughout the lift."
+    ],
+    "commonMistakes": [
+      "Letting the knees collapse inwards (valgus collapse).",
+      "Heels lifting off the ground during squats or lunges."
+    ],
+    "alternatives": [],
+    "tags": [
+      "quadriceps",
+      "barbell",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 8,
+      "recoveryHours": 48,
+      "skillLevel": 2,
+      "jointStress": "Medium",
+      "spineLoad": "High",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_QUADRICEPS_007",
+    "name": "Pause Squat",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Advanced",
+    "exerciseType": "Compound",
+    "movementPattern": "Squat",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Place the barbell across your upper traps, grip the bar firmly, and unrack it.",
+      "Stand with feet shoulder-width apart, toes pointing slightly outward.",
+      "Lower your hips down and back until your thighs are parallel or below parallel to the floor.",
+      "Push through the floor, keeping your chest up, to return to a standing position."
+    ],
+    "tips": [
+      "Keep your knees aligned with your toes; do not let them cave inward.",
+      "Maintain a flat back and active core throughout the lift."
+    ],
+    "commonMistakes": [
+      "Letting the knees collapse inwards (valgus collapse).",
+      "Heels lifting off the ground during squats or lunges."
+    ],
+    "alternatives": [],
+    "tags": [
+      "quadriceps",
+      "barbell",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 8,
+      "recoveryHours": 48,
+      "skillLevel": 3,
+      "jointStress": "Medium",
+      "spineLoad": "High",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_QUADRICEPS_008",
+    "name": "Tempo Squat",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Advanced",
+    "exerciseType": "Compound",
+    "movementPattern": "Squat",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Place the barbell across your upper traps, grip the bar firmly, and unrack it.",
+      "Stand with feet shoulder-width apart, toes pointing slightly outward.",
+      "Lower your hips down and back until your thighs are parallel or below parallel to the floor.",
+      "Push through the floor, keeping your chest up, to return to a standing position."
+    ],
+    "tips": [
+      "Keep your knees aligned with your toes; do not let them cave inward.",
+      "Maintain a flat back and active core throughout the lift."
+    ],
+    "commonMistakes": [
+      "Letting the knees collapse inwards (valgus collapse).",
+      "Heels lifting off the ground during squats or lunges."
+    ],
+    "alternatives": [],
+    "tags": [
+      "quadriceps",
+      "barbell",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 8,
+      "recoveryHours": 48,
+      "skillLevel": 3,
+      "jointStress": "Medium",
+      "spineLoad": "High",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_QUADRICEPS_009",
+    "name": "Overhead Squat",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Shoulders",
+      "Core"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Advanced",
+    "exerciseType": "Compound",
+    "movementPattern": "Squat",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Place the barbell across your upper traps, grip the bar firmly, and unrack it.",
+      "Stand with feet shoulder-width apart, toes pointing slightly outward.",
+      "Lower your hips down and back until your thighs are parallel or below parallel to the floor.",
+      "Push through the floor, keeping your chest up, to return to a standing position."
+    ],
+    "tips": [
+      "Keep your knees aligned with your toes; do not let them cave inward.",
+      "Maintain a flat back and active core throughout the lift."
+    ],
+    "commonMistakes": [
+      "Letting the knees collapse inwards (valgus collapse).",
+      "Heels lifting off the ground during squats or lunges."
+    ],
+    "alternatives": [],
+    "tags": [
+      "quadriceps",
+      "barbell",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 8,
+      "recoveryHours": 48,
+      "skillLevel": 3,
+      "jointStress": "Medium",
+      "spineLoad": "High",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_QUADRICEPS_010",
+    "name": "Smith Machine Squat",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipments": [
+      "Machine"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Squat",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the smith machine squat.",
+      "Ensure your feet are firmly planted and your posture is balanced.",
+      "Lower your body by bending at the hips and knees, keeping your core tight.",
+      "Drive back up to the starting position through your heels."
+    ],
+    "tips": [
+      "Keep your knees aligned with your toes; do not let them cave inward.",
+      "Maintain a flat back and active core throughout the lift."
+    ],
+    "commonMistakes": [
+      "Letting the knees collapse inwards (valgus collapse).",
+      "Heels lifting off the ground during squats or lunges."
+    ],
+    "alternatives": [],
+    "tags": [
+      "quadriceps",
+      "machine",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_QUADRICEPS_011",
+    "name": "Smith Machine Front Squat",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipments": [
+      "Machine"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Squat",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the smith machine front squat.",
+      "Ensure your feet are firmly planted and your posture is balanced.",
+      "Lower your body by bending at the hips and knees, keeping your core tight.",
+      "Drive back up to the starting position through your heels."
+    ],
+    "tips": [
+      "Keep your knees aligned with your toes; do not let them cave inward.",
+      "Maintain a flat back and active core throughout the lift."
+    ],
+    "commonMistakes": [
+      "Letting the knees collapse inwards (valgus collapse).",
+      "Heels lifting off the ground during squats or lunges."
+    ],
+    "alternatives": [],
+    "tags": [
+      "quadriceps",
+      "machine",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_QUADRICEPS_012",
+    "name": "Hack Squat",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipments": [
+      "Machine"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Squat",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the hack squat.",
+      "Ensure your feet are firmly planted and your posture is balanced.",
+      "Lower your body by bending at the hips and knees, keeping your core tight.",
+      "Drive back up to the starting position through your heels."
+    ],
+    "tips": [
+      "Keep your knees aligned with your toes; do not let them cave inward.",
+      "Maintain a flat back and active core throughout the lift."
+    ],
+    "commonMistakes": [
+      "Letting the knees collapse inwards (valgus collapse).",
+      "Heels lifting off the ground during squats or lunges."
+    ],
+    "alternatives": [],
+    "tags": [
+      "quadriceps",
+      "machine",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_QUADRICEPS_013",
+    "name": "Machine Hack Squat",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipments": [
+      "Machine"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Squat",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the machine hack squat.",
+      "Ensure your feet are firmly planted and your posture is balanced.",
+      "Lower your body by bending at the hips and knees, keeping your core tight.",
+      "Drive back up to the starting position through your heels."
+    ],
+    "tips": [
+      "Keep your knees aligned with your toes; do not let them cave inward.",
+      "Maintain a flat back and active core throughout the lift."
+    ],
+    "commonMistakes": [
+      "Letting the knees collapse inwards (valgus collapse).",
+      "Heels lifting off the ground during squats or lunges."
+    ],
+    "alternatives": [],
+    "tags": [
+      "quadriceps",
+      "machine",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_QUADRICEPS_014",
+    "name": "Leg Press",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Hamstrings"
+    ],
+    "equipments": [
+      "Machine"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Leg Press",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Sit securely in the leg press machine and place your feet on the sled platform.",
+      "Unlock the safety handles and slowly bend your knees to lower the sled toward your chest.",
+      "Press the sled back up by extending your knees, stopping just short of locking them out."
+    ],
+    "tips": [
+      "Do not allow your lower back or tailbone to lift off the seat pad."
+    ],
+    "commonMistakes": [
+      "Letting the knees collapse inwards (valgus collapse).",
+      "Heels lifting off the ground during squats or lunges.",
+      "Locking knees aggressively at the top."
+    ],
+    "alternatives": [],
+    "tags": [
+      "quadriceps",
+      "machine",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_QUADRICEPS_015",
+    "name": "Wide-Stance Leg Press",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Adductors",
+      "Glutes"
+    ],
+    "equipments": [
+      "Machine"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Leg Press",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Sit securely in the leg press machine and place your feet on the sled platform.",
+      "Unlock the safety handles and slowly bend your knees to lower the sled toward your chest.",
+      "Press the sled back up by extending your knees, stopping just short of locking them out."
+    ],
+    "tips": [
+      "Do not allow your lower back or tailbone to lift off the seat pad."
+    ],
+    "commonMistakes": [
+      "Letting the knees collapse inwards (valgus collapse).",
+      "Heels lifting off the ground during squats or lunges.",
+      "Locking knees aggressively at the top."
+    ],
+    "alternatives": [],
+    "tags": [
+      "quadriceps",
+      "machine",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_QUADRICEPS_016",
+    "name": "Narrow-Stance Leg Press",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipments": [
+      "Machine"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Leg Press",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Sit securely in the leg press machine and place your feet on the sled platform.",
+      "Unlock the safety handles and slowly bend your knees to lower the sled toward your chest.",
+      "Press the sled back up by extending your knees, stopping just short of locking them out."
+    ],
+    "tips": [
+      "Do not allow your lower back or tailbone to lift off the seat pad."
+    ],
+    "commonMistakes": [
+      "Letting the knees collapse inwards (valgus collapse).",
+      "Heels lifting off the ground during squats or lunges.",
+      "Locking knees aggressively at the top."
+    ],
+    "alternatives": [],
+    "tags": [
+      "quadriceps",
+      "machine",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_QUADRICEPS_017",
+    "name": "Single-Leg Press",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipments": [
+      "Machine"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Leg Press",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Sit securely in the leg press machine and place your feet on the sled platform.",
+      "Unlock the safety handles and slowly bend your knees to lower the sled toward your chest.",
+      "Press the sled back up by extending your knees, stopping just short of locking them out."
+    ],
+    "tips": [
+      "Do not allow your lower back or tailbone to lift off the seat pad."
+    ],
+    "commonMistakes": [
+      "Letting the knees collapse inwards (valgus collapse).",
+      "Heels lifting off the ground during squats or lunges.",
+      "Locking knees aggressively at the top."
+    ],
+    "alternatives": [],
+    "tags": [
+      "quadriceps",
+      "machine",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 5,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_QUADRICEPS_018",
+    "name": "Leg Extension",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipments": [
+      "Machine"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Extension",
+    "forceType": "Push",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Sit on the machine, placing your shins behind the padded roller bar.",
+      "Hold the handles at the sides and brace your core.",
+      "Extend your legs straight out in front of you, squeezing your quads at the top.",
+      "Slowly lower the weight back to the starting position."
+    ],
+    "tips": [
+      "Keep your knees aligned with your toes; do not let them cave inward.",
+      "Maintain a flat back and active core throughout the lift."
+    ],
+    "commonMistakes": [
+      "Letting the knees collapse inwards (valgus collapse).",
+      "Heels lifting off the ground during squats or lunges."
+    ],
+    "alternatives": [],
+    "tags": [
+      "quadriceps",
+      "machine",
+      "isolation",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_QUADRICEPS_019",
+    "name": "Single-Leg Extension",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipments": [
+      "Machine"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Extension",
+    "forceType": "Push",
+    "mechanic": "Isolation",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Sit on the machine, placing your shins behind the padded roller bar.",
+      "Hold the handles at the sides and brace your core.",
+      "Extend your legs straight out in front of you, squeezing your quads at the top.",
+      "Slowly lower the weight back to the starting position."
+    ],
+    "tips": [
+      "Keep your knees aligned with your toes; do not let them cave inward.",
+      "Maintain a flat back and active core throughout the lift."
+    ],
+    "commonMistakes": [
+      "Letting the knees collapse inwards (valgus collapse).",
+      "Heels lifting off the ground during squats or lunges."
+    ],
+    "alternatives": [],
+    "tags": [
+      "quadriceps",
+      "machine",
+      "isolation",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_QUADRICEPS_020",
+    "name": "Walking Lunge",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Hamstrings"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Lunge",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand tall, holding dumbbells at your sides or a barbell on your back.",
+      "Take a controlled step forward/backward with one leg.",
+      "Lower your hips until your rear knee is just above the floor and front thigh is parallel to the ground.",
+      "Push off the front foot to return to the starting upright position."
+    ],
+    "tips": [
+      "Keep your knees aligned with your toes; do not let them cave inward.",
+      "Maintain a flat back and active core throughout the lift."
+    ],
+    "commonMistakes": [
+      "Letting the knees collapse inwards (valgus collapse).",
+      "Heels lifting off the ground during squats or lunges."
+    ],
+    "alternatives": [],
+    "tags": [
+      "quadriceps",
+      "dumbbell",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_QUADRICEPS_021",
+    "name": "Forward Lunge",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Hamstrings"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Lunge",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand tall, holding dumbbells at your sides or a barbell on your back.",
+      "Take a controlled step forward/backward with one leg.",
+      "Lower your hips until your rear knee is just above the floor and front thigh is parallel to the ground.",
+      "Push off the front foot to return to the starting upright position."
+    ],
+    "tips": [
+      "Keep your knees aligned with your toes; do not let them cave inward.",
+      "Maintain a flat back and active core throughout the lift."
+    ],
+    "commonMistakes": [
+      "Letting the knees collapse inwards (valgus collapse).",
+      "Heels lifting off the ground during squats or lunges."
+    ],
+    "alternatives": [],
+    "tags": [
+      "quadriceps",
+      "dumbbell",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_QUADRICEPS_022",
+    "name": "Reverse Lunge",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Hamstrings"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Lunge",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand tall, holding dumbbells at your sides or a barbell on your back.",
+      "Take a controlled step forward/backward with one leg.",
+      "Lower your hips until your rear knee is just above the floor and front thigh is parallel to the ground.",
+      "Push off the front foot to return to the starting upright position."
+    ],
+    "tips": [
+      "Keep your knees aligned with your toes; do not let them cave inward.",
+      "Maintain a flat back and active core throughout the lift."
+    ],
+    "commonMistakes": [
+      "Letting the knees collapse inwards (valgus collapse).",
+      "Heels lifting off the ground during squats or lunges."
+    ],
+    "alternatives": [],
+    "tags": [
+      "quadriceps",
+      "dumbbell",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_QUADRICEPS_023",
+    "name": "Lateral Lunge",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Adductors",
+      "Glutes"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Lunge",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand tall, holding dumbbells at your sides or a barbell on your back.",
+      "Take a controlled step forward/backward with one leg.",
+      "Lower your hips until your rear knee is just above the floor and front thigh is parallel to the ground.",
+      "Push off the front foot to return to the starting upright position."
+    ],
+    "tips": [
+      "Keep your knees aligned with your toes; do not let them cave inward.",
+      "Maintain a flat back and active core throughout the lift."
+    ],
+    "commonMistakes": [
+      "Letting the knees collapse inwards (valgus collapse).",
+      "Heels lifting off the ground during squats or lunges."
+    ],
+    "alternatives": [],
+    "tags": [
+      "quadriceps",
+      "dumbbell",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 5,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_QUADRICEPS_024",
+    "name": "Curtsy Lunge",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Adductors"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Lunge",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand tall, holding dumbbells at your sides or a barbell on your back.",
+      "Take a controlled step forward/backward with one leg.",
+      "Lower your hips until your rear knee is just above the floor and front thigh is parallel to the ground.",
+      "Push off the front foot to return to the starting upright position."
+    ],
+    "tips": [
+      "Keep your knees aligned with your toes; do not let them cave inward.",
+      "Maintain a flat back and active core throughout the lift."
+    ],
+    "commonMistakes": [
+      "Letting the knees collapse inwards (valgus collapse).",
+      "Heels lifting off the ground during squats or lunges."
+    ],
+    "alternatives": [],
+    "tags": [
+      "quadriceps",
+      "dumbbell",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 5,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_QUADRICEPS_025",
+    "name": "Dumbbell Lunge",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Lunge",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand tall, holding dumbbells at your sides or a barbell on your back.",
+      "Take a controlled step forward/backward with one leg.",
+      "Lower your hips until your rear knee is just above the floor and front thigh is parallel to the ground.",
+      "Push off the front foot to return to the starting upright position."
+    ],
+    "tips": [
+      "Keep your knees aligned with your toes; do not let them cave inward.",
+      "Maintain a flat back and active core throughout the lift."
+    ],
+    "commonMistakes": [
+      "Letting the knees collapse inwards (valgus collapse).",
+      "Heels lifting off the ground during squats or lunges."
+    ],
+    "alternatives": [],
+    "tags": [
+      "quadriceps",
+      "dumbbell",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_QUADRICEPS_026",
+    "name": "Barbell Lunge",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Lunge",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand tall, holding dumbbells at your sides or a barbell on your back.",
+      "Take a controlled step forward/backward with one leg.",
+      "Lower your hips until your rear knee is just above the floor and front thigh is parallel to the ground.",
+      "Push off the front foot to return to the starting upright position."
+    ],
+    "tips": [
+      "Keep your knees aligned with your toes; do not let them cave inward.",
+      "Maintain a flat back and active core throughout the lift."
+    ],
+    "commonMistakes": [
+      "Letting the knees collapse inwards (valgus collapse).",
+      "Heels lifting off the ground during squats or lunges."
+    ],
+    "alternatives": [],
+    "tags": [
+      "quadriceps",
+      "barbell",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 5,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_QUADRICEPS_027",
+    "name": "Bulgarian Split Squat",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Hamstrings"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Lunge",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the bulgarian split squat.",
+      "Ensure your feet are firmly planted and your posture is balanced.",
+      "Lower your body by bending at the hips and knees, keeping your core tight.",
+      "Drive back up to the starting position through your heels."
+    ],
+    "tips": [
+      "Keep your knees aligned with your toes; do not let them cave inward.",
+      "Maintain a flat back and active core throughout the lift."
+    ],
+    "commonMistakes": [
+      "Letting the knees collapse inwards (valgus collapse).",
+      "Heels lifting off the ground during squats or lunges."
+    ],
+    "alternatives": [],
+    "tags": [
+      "quadriceps",
+      "dumbbell",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 5,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_QUADRICEPS_028",
+    "name": "Rear-Foot Elevated Split Squat",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Hamstrings"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Lunge",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the rear-foot elevated split squat.",
+      "Ensure your feet are firmly planted and your posture is balanced.",
+      "Lower your body by bending at the hips and knees, keeping your core tight.",
+      "Drive back up to the starting position through your heels."
+    ],
+    "tips": [
+      "Keep your knees aligned with your toes; do not let them cave inward.",
+      "Maintain a flat back and active core throughout the lift."
+    ],
+    "commonMistakes": [
+      "Letting the knees collapse inwards (valgus collapse).",
+      "Heels lifting off the ground during squats or lunges."
+    ],
+    "alternatives": [],
+    "tags": [
+      "quadriceps",
+      "dumbbell",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 5,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_QUADRICEPS_029",
+    "name": "Split Squat",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Lunge",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the split squat.",
+      "Ensure your feet are firmly planted and your posture is balanced.",
+      "Lower your body by bending at the hips and knees, keeping your core tight.",
+      "Drive back up to the starting position through your heels."
+    ],
+    "tips": [
+      "Keep your knees aligned with your toes; do not let them cave inward.",
+      "Maintain a flat back and active core throughout the lift."
+    ],
+    "commonMistakes": [
+      "Letting the knees collapse inwards (valgus collapse).",
+      "Heels lifting off the ground during squats or lunges."
+    ],
+    "alternatives": [],
+    "tags": [
+      "quadriceps",
+      "dumbbell",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_QUADRICEPS_030",
+    "name": "Step-Up",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Lunge",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": true,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the step-up.",
+      "Ensure your feet are firmly planted and your posture is balanced.",
+      "Lower your body by bending at the hips and knees, keeping your core tight.",
+      "Drive back up to the starting position through your heels."
+    ],
+    "tips": [
+      "Keep your knees aligned with your toes; do not let them cave inward.",
+      "Maintain a flat back and active core throughout the lift."
+    ],
+    "commonMistakes": [
+      "Letting the knees collapse inwards (valgus collapse).",
+      "Heels lifting off the ground during squats or lunges."
+    ],
+    "alternatives": [],
+    "tags": [
+      "quadriceps",
+      "bodyweight",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_QUADRICEPS_031",
+    "name": "Weighted Step-Up",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Lunge",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the weighted step-up.",
+      "Ensure your feet are firmly planted and your posture is balanced.",
+      "Lower your body by bending at the hips and knees, keeping your core tight.",
+      "Drive back up to the starting position through your heels."
+    ],
+    "tips": [
+      "Keep your knees aligned with your toes; do not let them cave inward.",
+      "Maintain a flat back and active core throughout the lift."
+    ],
+    "commonMistakes": [
+      "Letting the knees collapse inwards (valgus collapse).",
+      "Heels lifting off the ground during squats or lunges."
+    ],
+    "alternatives": [],
+    "tags": [
+      "quadriceps",
+      "dumbbell",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 5,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_QUADRICEPS_032",
+    "name": "Lateral Step-Up",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Lunge",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": true,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the lateral step-up.",
+      "Ensure your feet are firmly planted and your posture is balanced.",
+      "Lower your body by bending at the hips and knees, keeping your core tight.",
+      "Drive back up to the starting position through your heels."
+    ],
+    "tips": [
+      "Keep your knees aligned with your toes; do not let them cave inward.",
+      "Maintain a flat back and active core throughout the lift."
+    ],
+    "commonMistakes": [
+      "Letting the knees collapse inwards (valgus collapse).",
+      "Heels lifting off the ground during squats or lunges."
+    ],
+    "alternatives": [],
+    "tags": [
+      "quadriceps",
+      "bodyweight",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 5,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_QUADRICEPS_033",
+    "name": "Pistol Squat",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Advanced",
+    "exerciseType": "Compound",
+    "movementPattern": "Squat",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": true,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the pistol squat.",
+      "Ensure your feet are firmly planted and your posture is balanced.",
+      "Lower your body by bending at the hips and knees, keeping your core tight.",
+      "Drive back up to the starting position through your heels."
+    ],
+    "tips": [
+      "Keep your knees aligned with your toes; do not let them cave inward.",
+      "Maintain a flat back and active core throughout the lift."
+    ],
+    "commonMistakes": [
+      "Letting the knees collapse inwards (valgus collapse).",
+      "Heels lifting off the ground during squats or lunges."
+    ],
+    "alternatives": [],
+    "tags": [
+      "quadriceps",
+      "bodyweight",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 7,
+      "recoveryHours": 48,
+      "skillLevel": 3,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_QUADRICEPS_034",
+    "name": "Assisted Pistol Squat",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Squat",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": true,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the assisted pistol squat.",
+      "Ensure your feet are firmly planted and your posture is balanced.",
+      "Lower your body by bending at the hips and knees, keeping your core tight.",
+      "Drive back up to the starting position through your heels."
+    ],
+    "tips": [
+      "Keep your knees aligned with your toes; do not let them cave inward.",
+      "Maintain a flat back and active core throughout the lift."
+    ],
+    "commonMistakes": [
+      "Letting the knees collapse inwards (valgus collapse).",
+      "Heels lifting off the ground during squats or lunges."
+    ],
+    "alternatives": [],
+    "tags": [
+      "quadriceps",
+      "bodyweight",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 5,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_QUADRICEPS_035",
+    "name": "Sissy Squat",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Squat",
+    "forceType": "Push",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the sissy squat.",
+      "Ensure your feet are firmly planted and your posture is balanced.",
+      "Lower your body by bending at the hips and knees, keeping your core tight.",
+      "Drive back up to the starting position through your heels."
+    ],
+    "tips": [
+      "Keep your knees aligned with your toes; do not let them cave inward.",
+      "Maintain a flat back and active core throughout the lift."
+    ],
+    "commonMistakes": [
+      "Letting the knees collapse inwards (valgus collapse).",
+      "Heels lifting off the ground during squats or lunges."
+    ],
+    "alternatives": [],
+    "tags": [
+      "quadriceps",
+      "bodyweight",
+      "isolation",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 5,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_QUADRICEPS_036",
+    "name": "Spanish Squat",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipments": [
+      "Other"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Squat",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the spanish squat.",
+      "Ensure your feet are firmly planted and your posture is balanced.",
+      "Lower your body by bending at the hips and knees, keeping your core tight.",
+      "Drive back up to the starting position through your heels."
+    ],
+    "tips": [
+      "Keep your knees aligned with your toes; do not let them cave inward.",
+      "Maintain a flat back and active core throughout the lift."
+    ],
+    "commonMistakes": [
+      "Letting the knees collapse inwards (valgus collapse).",
+      "Heels lifting off the ground during squats or lunges."
+    ],
+    "alternatives": [],
+    "tags": [
+      "quadriceps",
+      "other",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 5,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_QUADRICEPS_037",
+    "name": "Wall Sit",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Squat",
+    "forceType": "Push",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the wall sit.",
+      "Ensure your feet are firmly planted and your posture is balanced.",
+      "Lower your body by bending at the hips and knees, keeping your core tight.",
+      "Drive back up to the starting position through your heels."
+    ],
+    "tips": [
+      "Keep your knees aligned with your toes; do not let them cave inward.",
+      "Maintain a flat back and active core throughout the lift."
+    ],
+    "commonMistakes": [
+      "Letting the knees collapse inwards (valgus collapse).",
+      "Heels lifting off the ground during squats or lunges."
+    ],
+    "alternatives": [],
+    "tags": [
+      "quadriceps",
+      "bodyweight",
+      "isolation",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_QUADRICEPS_038",
+    "name": "Weighted Wall Sit",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Squat",
+    "forceType": "Push",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the weighted wall sit.",
+      "Ensure your feet are firmly planted and your posture is balanced.",
+      "Lower your body by bending at the hips and knees, keeping your core tight.",
+      "Drive back up to the starting position through your heels."
+    ],
+    "tips": [
+      "Keep your knees aligned with your toes; do not let them cave inward.",
+      "Maintain a flat back and active core throughout the lift."
+    ],
+    "commonMistakes": [
+      "Letting the knees collapse inwards (valgus collapse).",
+      "Heels lifting off the ground during squats or lunges."
+    ],
+    "alternatives": [],
+    "tags": [
+      "quadriceps",
+      "dumbbell",
+      "isolation",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 5,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_QUADRICEPS_039",
+    "name": "Cyclist Squat",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Squat",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Place the barbell across your upper traps, grip the bar firmly, and unrack it.",
+      "Stand with feet shoulder-width apart, toes pointing slightly outward.",
+      "Lower your hips down and back until your thighs are parallel or below parallel to the floor.",
+      "Push through the floor, keeping your chest up, to return to a standing position."
+    ],
+    "tips": [
+      "Keep your knees aligned with your toes; do not let them cave inward.",
+      "Maintain a flat back and active core throughout the lift."
+    ],
+    "commonMistakes": [
+      "Letting the knees collapse inwards (valgus collapse).",
+      "Heels lifting off the ground during squats or lunges."
+    ],
+    "alternatives": [],
+    "tags": [
+      "quadriceps",
+      "barbell",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 8,
+      "recoveryHours": 48,
+      "skillLevel": 2,
+      "jointStress": "Medium",
+      "spineLoad": "High",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_QUADRICEPS_040",
+    "name": "Landmine Squat",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Squat",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Place the barbell across your upper traps, grip the bar firmly, and unrack it.",
+      "Stand with feet shoulder-width apart, toes pointing slightly outward.",
+      "Lower your hips down and back until your thighs are parallel or below parallel to the floor.",
+      "Push through the floor, keeping your chest up, to return to a standing position."
+    ],
+    "tips": [
+      "Keep your knees aligned with your toes; do not let them cave inward.",
+      "Maintain a flat back and active core throughout the lift."
+    ],
+    "commonMistakes": [
+      "Letting the knees collapse inwards (valgus collapse).",
+      "Heels lifting off the ground during squats or lunges."
+    ],
+    "alternatives": [],
+    "tags": [
+      "quadriceps",
+      "barbell",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 8,
+      "recoveryHours": 48,
+      "skillLevel": 1,
+      "jointStress": "Medium",
+      "spineLoad": "High",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_QUADRICEPS_041",
+    "name": "Trap Bar Squat",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Squat",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Place the barbell across your upper traps, grip the bar firmly, and unrack it.",
+      "Stand with feet shoulder-width apart, toes pointing slightly outward.",
+      "Lower your hips down and back until your thighs are parallel or below parallel to the floor.",
+      "Push through the floor, keeping your chest up, to return to a standing position."
+    ],
+    "tips": [
+      "Keep your knees aligned with your toes; do not let them cave inward.",
+      "Maintain a flat back and active core throughout the lift."
+    ],
+    "commonMistakes": [
+      "Letting the knees collapse inwards (valgus collapse).",
+      "Heels lifting off the ground during squats or lunges."
+    ],
+    "alternatives": [],
+    "tags": [
+      "quadriceps",
+      "barbell",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 8,
+      "recoveryHours": 48,
+      "skillLevel": 2,
+      "jointStress": "Medium",
+      "spineLoad": "High",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_QUADRICEPS_042",
+    "name": "Sled Push",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipments": [
+      "Other"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Carry",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the sled push.",
+      "Ensure your feet are firmly planted and your posture is balanced.",
+      "Lower your body by bending at the hips and knees, keeping your core tight.",
+      "Drive back up to the starting position through your heels."
+    ],
+    "tips": [
+      "Keep your knees aligned with your toes; do not let them cave inward.",
+      "Maintain a flat back and active core throughout the lift."
+    ],
+    "commonMistakes": [
+      "Letting the knees collapse inwards (valgus collapse).",
+      "Heels lifting off the ground during squats or lunges."
+    ],
+    "alternatives": [],
+    "tags": [
+      "quadriceps",
+      "other",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_QUADRICEPS_043",
+    "name": "Reverse Sled Drag",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipments": [
+      "Other"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Carry",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the reverse sled drag.",
+      "Ensure your feet are firmly planted and your posture is balanced.",
+      "Lower your body by bending at the hips and knees, keeping your core tight.",
+      "Drive back up to the starting position through your heels."
+    ],
+    "tips": [
+      "Keep your knees aligned with your toes; do not let them cave inward.",
+      "Maintain a flat back and active core throughout the lift."
+    ],
+    "commonMistakes": [
+      "Letting the knees collapse inwards (valgus collapse).",
+      "Heels lifting off the ground during squats or lunges."
+    ],
+    "alternatives": [],
+    "tags": [
+      "quadriceps",
+      "other",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_QUADRICEPS_044",
+    "name": "Jump Squat",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Cardiovascular System"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Squat",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the jump squat.",
+      "Ensure your feet are firmly planted and your posture is balanced.",
+      "Lower your body by bending at the hips and knees, keeping your core tight.",
+      "Drive back up to the starting position through your heels."
+    ],
+    "tips": [
+      "Keep your knees aligned with your toes; do not let them cave inward.",
+      "Maintain a flat back and active core throughout the lift."
+    ],
+    "commonMistakes": [
+      "Letting the knees collapse inwards (valgus collapse).",
+      "Heels lifting off the ground during squats or lunges."
+    ],
+    "alternatives": [],
+    "tags": [
+      "quadriceps",
+      "bodyweight",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 5,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 120
+    }
+  },
+  {
+    "exerciseId": "EX_QUADRICEPS_045",
+    "name": "Box Jump",
+    "bodyParts": [
+      "Legs"
+    ],
+    "targetMuscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Cardiovascular System"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Squat",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the box jump.",
+      "Ensure your feet are firmly planted and your posture is balanced.",
+      "Lower your body by bending at the hips and knees, keeping your core tight.",
+      "Drive back up to the starting position through your heels."
+    ],
+    "tips": [
+      "Keep your knees aligned with your toes; do not let them cave inward.",
+      "Maintain a flat back and active core throughout the lift."
+    ],
+    "commonMistakes": [
+      "Letting the knees collapse inwards (valgus collapse).",
+      "Heels lifting off the ground during squats or lunges."
+    ],
+    "alternatives": [],
+    "tags": [
+      "quadriceps",
+      "bodyweight",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 5,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 120
+    }
+  }
+]

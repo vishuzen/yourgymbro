@@ -1,0 +1,1660 @@
+[
+  {
+    "exerciseId": "EX_BICEPS_001",
+    "name": "Barbell Curl",
+    "bodyParts": [
+      "Biceps"
+    ],
+    "targetMuscles": [
+      "Biceps Brachii"
+    ],
+    "secondaryMuscles": [
+      "Brachioradialis",
+      "Wrist Flexors"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand or sit upright for the barbell curl.",
+      "Hold the weight/handle with your palms facing up (or neutral if a hammer curl).",
+      "Curl the weight up toward your shoulders by bending at the elbows, keeping your upper arms stationary.",
+      "Lower the weight back down slowly and under control to the starting position."
+    ],
+    "tips": [
+      "Keep your elbows pinned to your sides and do not swing your torso.",
+      "Fully extend your arms at the bottom to get a complete range of motion."
+    ],
+    "commonMistakes": [
+      "Using momentum or swinging the upper body.",
+      "Letting the elbows drift forward, which transfers load to the shoulders."
+    ],
+    "alternatives": [],
+    "tags": [
+      "biceps",
+      "barbell",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 18,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_BICEPS_002",
+    "name": "EZ Bar Curl",
+    "bodyParts": [
+      "Biceps"
+    ],
+    "targetMuscles": [
+      "Biceps Brachii"
+    ],
+    "secondaryMuscles": [
+      "Brachioradialis",
+      "Wrist Flexors"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand or sit upright for the ez bar curl.",
+      "Hold the weight/handle with your palms facing up (or neutral if a hammer curl).",
+      "Curl the weight up toward your shoulders by bending at the elbows, keeping your upper arms stationary.",
+      "Lower the weight back down slowly and under control to the starting position."
+    ],
+    "tips": [
+      "Keep your elbows pinned to your sides and do not swing your torso.",
+      "Fully extend your arms at the bottom to get a complete range of motion."
+    ],
+    "commonMistakes": [
+      "Using momentum or swinging the upper body.",
+      "Letting the elbows drift forward, which transfers load to the shoulders."
+    ],
+    "alternatives": [],
+    "tags": [
+      "biceps",
+      "barbell",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 18,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_BICEPS_003",
+    "name": "Standing Barbell Curl",
+    "bodyParts": [
+      "Biceps"
+    ],
+    "targetMuscles": [
+      "Biceps Brachii"
+    ],
+    "secondaryMuscles": [
+      "Brachioradialis",
+      "Wrist Flexors"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand or sit upright for the standing barbell curl.",
+      "Hold the weight/handle with your palms facing up (or neutral if a hammer curl).",
+      "Curl the weight up toward your shoulders by bending at the elbows, keeping your upper arms stationary.",
+      "Lower the weight back down slowly and under control to the starting position."
+    ],
+    "tips": [
+      "Keep your elbows pinned to your sides and do not swing your torso.",
+      "Fully extend your arms at the bottom to get a complete range of motion."
+    ],
+    "commonMistakes": [
+      "Using momentum or swinging the upper body.",
+      "Letting the elbows drift forward, which transfers load to the shoulders."
+    ],
+    "alternatives": [],
+    "tags": [
+      "biceps",
+      "barbell",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 18,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_BICEPS_004",
+    "name": "Wide-Grip Barbell Curl",
+    "bodyParts": [
+      "Biceps"
+    ],
+    "targetMuscles": [
+      "Biceps Brachii Short Head"
+    ],
+    "secondaryMuscles": [
+      "Brachioradialis",
+      "Wrist Flexors"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand or sit upright for the wide-grip barbell curl.",
+      "Hold the weight/handle with your palms facing up (or neutral if a hammer curl).",
+      "Curl the weight up toward your shoulders by bending at the elbows, keeping your upper arms stationary.",
+      "Lower the weight back down slowly and under control to the starting position."
+    ],
+    "tips": [
+      "Keep your elbows pinned to your sides and do not swing your torso.",
+      "Fully extend your arms at the bottom to get a complete range of motion."
+    ],
+    "commonMistakes": [
+      "Using momentum or swinging the upper body.",
+      "Letting the elbows drift forward, which transfers load to the shoulders."
+    ],
+    "alternatives": [],
+    "tags": [
+      "biceps",
+      "barbell",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 24,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_BICEPS_005",
+    "name": "Close-Grip Barbell Curl",
+    "bodyParts": [
+      "Biceps"
+    ],
+    "targetMuscles": [
+      "Biceps Brachii Long Head"
+    ],
+    "secondaryMuscles": [
+      "Brachioradialis",
+      "Wrist Flexors"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand or sit upright for the close-grip barbell curl.",
+      "Hold the weight/handle with your palms facing up (or neutral if a hammer curl).",
+      "Curl the weight up toward your shoulders by bending at the elbows, keeping your upper arms stationary.",
+      "Lower the weight back down slowly and under control to the starting position."
+    ],
+    "tips": [
+      "Keep your elbows pinned to your sides and do not swing your torso.",
+      "Fully extend your arms at the bottom to get a complete range of motion."
+    ],
+    "commonMistakes": [
+      "Using momentum or swinging the upper body.",
+      "Letting the elbows drift forward, which transfers load to the shoulders."
+    ],
+    "alternatives": [],
+    "tags": [
+      "biceps",
+      "barbell",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 24,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_BICEPS_006",
+    "name": "Drag Curl",
+    "bodyParts": [
+      "Biceps"
+    ],
+    "targetMuscles": [
+      "Biceps Brachii Long Head"
+    ],
+    "secondaryMuscles": [
+      "Brachioradialis",
+      "Wrist Flexors"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand or sit upright for the drag curl.",
+      "Hold the weight/handle with your palms facing up (or neutral if a hammer curl).",
+      "Curl the weight up toward your shoulders by bending at the elbows, keeping your upper arms stationary.",
+      "Lower the weight back down slowly and under control to the starting position."
+    ],
+    "tips": [
+      "Keep your elbows pinned to your sides and do not swing your torso.",
+      "Fully extend your arms at the bottom to get a complete range of motion."
+    ],
+    "commonMistakes": [
+      "Using momentum or swinging the upper body.",
+      "Letting the elbows drift forward, which transfers load to the shoulders."
+    ],
+    "alternatives": [],
+    "tags": [
+      "biceps",
+      "barbell",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 24,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_BICEPS_007",
+    "name": "Dumbbell Curl",
+    "bodyParts": [
+      "Biceps"
+    ],
+    "targetMuscles": [
+      "Biceps Brachii"
+    ],
+    "secondaryMuscles": [
+      "Brachioradialis",
+      "Wrist Flexors"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand or sit upright for the dumbbell curl.",
+      "Hold the weight/handle with your palms facing up (or neutral if a hammer curl).",
+      "Curl the weight up toward your shoulders by bending at the elbows, keeping your upper arms stationary.",
+      "Lower the weight back down slowly and under control to the starting position."
+    ],
+    "tips": [
+      "Keep your elbows pinned to your sides and do not swing your torso.",
+      "Fully extend your arms at the bottom to get a complete range of motion."
+    ],
+    "commonMistakes": [
+      "Using momentum or swinging the upper body.",
+      "Letting the elbows drift forward, which transfers load to the shoulders."
+    ],
+    "alternatives": [],
+    "tags": [
+      "biceps",
+      "dumbbell",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 18,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_BICEPS_008",
+    "name": "Alternating Dumbbell Curl",
+    "bodyParts": [
+      "Biceps"
+    ],
+    "targetMuscles": [
+      "Biceps Brachii"
+    ],
+    "secondaryMuscles": [
+      "Brachioradialis",
+      "Wrist Flexors"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand or sit upright for the alternating dumbbell curl.",
+      "Hold the weight/handle with your palms facing up (or neutral if a hammer curl).",
+      "Curl the weight up toward your shoulders by bending at the elbows, keeping your upper arms stationary.",
+      "Lower the weight back down slowly and under control to the starting position."
+    ],
+    "tips": [
+      "Keep your elbows pinned to your sides and do not swing your torso.",
+      "Fully extend your arms at the bottom to get a complete range of motion."
+    ],
+    "commonMistakes": [
+      "Using momentum or swinging the upper body.",
+      "Letting the elbows drift forward, which transfers load to the shoulders."
+    ],
+    "alternatives": [],
+    "tags": [
+      "biceps",
+      "dumbbell",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 18,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_BICEPS_009",
+    "name": "Seated Dumbbell Curl",
+    "bodyParts": [
+      "Biceps"
+    ],
+    "targetMuscles": [
+      "Biceps Brachii"
+    ],
+    "secondaryMuscles": [
+      "Brachioradialis",
+      "Wrist Flexors"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand or sit upright for the seated dumbbell curl.",
+      "Hold the weight/handle with your palms facing up (or neutral if a hammer curl).",
+      "Curl the weight up toward your shoulders by bending at the elbows, keeping your upper arms stationary.",
+      "Lower the weight back down slowly and under control to the starting position."
+    ],
+    "tips": [
+      "Keep your elbows pinned to your sides and do not swing your torso.",
+      "Fully extend your arms at the bottom to get a complete range of motion."
+    ],
+    "commonMistakes": [
+      "Using momentum or swinging the upper body.",
+      "Letting the elbows drift forward, which transfers load to the shoulders."
+    ],
+    "alternatives": [],
+    "tags": [
+      "biceps",
+      "dumbbell",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 18,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_BICEPS_010",
+    "name": "Incline Dumbbell Curl",
+    "bodyParts": [
+      "Biceps"
+    ],
+    "targetMuscles": [
+      "Biceps Brachii Long Head"
+    ],
+    "secondaryMuscles": [
+      "Brachioradialis",
+      "Wrist Flexors"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand or sit upright for the incline dumbbell curl.",
+      "Hold the weight/handle with your palms facing up (or neutral if a hammer curl).",
+      "Curl the weight up toward your shoulders by bending at the elbows, keeping your upper arms stationary.",
+      "Lower the weight back down slowly and under control to the starting position."
+    ],
+    "tips": [
+      "Keep your elbows pinned to your sides and do not swing your torso.",
+      "Fully extend your arms at the bottom to get a complete range of motion."
+    ],
+    "commonMistakes": [
+      "Using momentum or swinging the upper body.",
+      "Letting the elbows drift forward, which transfers load to the shoulders."
+    ],
+    "alternatives": [],
+    "tags": [
+      "biceps",
+      "dumbbell",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 24,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_BICEPS_011",
+    "name": "Concentration Curl",
+    "bodyParts": [
+      "Biceps"
+    ],
+    "targetMuscles": [
+      "Biceps Brachii Short Head"
+    ],
+    "secondaryMuscles": [
+      "Brachioradialis",
+      "Wrist Flexors"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand or sit upright for the concentration curl.",
+      "Hold the weight/handle with your palms facing up (or neutral if a hammer curl).",
+      "Curl the weight up toward your shoulders by bending at the elbows, keeping your upper arms stationary.",
+      "Lower the weight back down slowly and under control to the starting position."
+    ],
+    "tips": [
+      "Keep your elbows pinned to your sides and do not swing your torso.",
+      "Fully extend your arms at the bottom to get a complete range of motion."
+    ],
+    "commonMistakes": [
+      "Using momentum or swinging the upper body.",
+      "Letting the elbows drift forward, which transfers load to the shoulders."
+    ],
+    "alternatives": [],
+    "tags": [
+      "biceps",
+      "dumbbell",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 18,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_BICEPS_012",
+    "name": "Hammer Curl",
+    "bodyParts": [
+      "Biceps"
+    ],
+    "targetMuscles": [
+      "Brachialis"
+    ],
+    "secondaryMuscles": [
+      "Biceps Brachii",
+      "Brachioradialis"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand or sit holding dumbbells/handles with a neutral grip (palms facing each other).",
+      "Curl the weight up while maintaining the neutral hand position.",
+      "Lower the weight slowly under control."
+    ],
+    "tips": [
+      "Keep your elbows pinned to your sides and do not swing your torso.",
+      "Fully extend your arms at the bottom to get a complete range of motion.",
+      "This movement emphasizes the brachialis and brachioradialis muscles."
+    ],
+    "commonMistakes": [
+      "Using momentum or swinging the upper body.",
+      "Letting the elbows drift forward, which transfers load to the shoulders."
+    ],
+    "alternatives": [],
+    "tags": [
+      "biceps",
+      "dumbbell",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 18,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_BICEPS_013",
+    "name": "Cross-Body Hammer Curl",
+    "bodyParts": [
+      "Biceps"
+    ],
+    "targetMuscles": [
+      "Brachialis"
+    ],
+    "secondaryMuscles": [
+      "Biceps Brachii",
+      "Brachioradialis"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand or sit holding dumbbells/handles with a neutral grip (palms facing each other).",
+      "Curl the weight up while maintaining the neutral hand position.",
+      "Lower the weight slowly under control."
+    ],
+    "tips": [
+      "Keep your elbows pinned to your sides and do not swing your torso.",
+      "Fully extend your arms at the bottom to get a complete range of motion.",
+      "This movement emphasizes the brachialis and brachioradialis muscles."
+    ],
+    "commonMistakes": [
+      "Using momentum or swinging the upper body.",
+      "Letting the elbows drift forward, which transfers load to the shoulders."
+    ],
+    "alternatives": [],
+    "tags": [
+      "biceps",
+      "dumbbell",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 24,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_BICEPS_014",
+    "name": "Zottman Curl",
+    "bodyParts": [
+      "Biceps"
+    ],
+    "targetMuscles": [
+      "Biceps Brachii"
+    ],
+    "secondaryMuscles": [
+      "Brachioradialis",
+      "Wrist Extensors"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand or sit upright for the zottman curl.",
+      "Hold the weight/handle with your palms facing up (or neutral if a hammer curl).",
+      "Curl the weight up toward your shoulders by bending at the elbows, keeping your upper arms stationary.",
+      "Lower the weight back down slowly and under control to the starting position."
+    ],
+    "tips": [
+      "Keep your elbows pinned to your sides and do not swing your torso.",
+      "Fully extend your arms at the bottom to get a complete range of motion."
+    ],
+    "commonMistakes": [
+      "Using momentum or swinging the upper body.",
+      "Letting the elbows drift forward, which transfers load to the shoulders."
+    ],
+    "alternatives": [],
+    "tags": [
+      "biceps",
+      "dumbbell",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 24,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_BICEPS_015",
+    "name": "Spider Curl",
+    "bodyParts": [
+      "Biceps"
+    ],
+    "targetMuscles": [
+      "Biceps Brachii Short Head"
+    ],
+    "secondaryMuscles": [
+      "Brachioradialis",
+      "Wrist Flexors"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand or sit upright for the spider curl.",
+      "Hold the weight/handle with your palms facing up (or neutral if a hammer curl).",
+      "Curl the weight up toward your shoulders by bending at the elbows, keeping your upper arms stationary.",
+      "Lower the weight back down slowly and under control to the starting position."
+    ],
+    "tips": [
+      "Keep your elbows pinned to your sides and do not swing your torso.",
+      "Fully extend your arms at the bottom to get a complete range of motion."
+    ],
+    "commonMistakes": [
+      "Using momentum or swinging the upper body.",
+      "Letting the elbows drift forward, which transfers load to the shoulders."
+    ],
+    "alternatives": [],
+    "tags": [
+      "biceps",
+      "dumbbell",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 24,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_BICEPS_016",
+    "name": "Preacher Curl",
+    "bodyParts": [
+      "Biceps"
+    ],
+    "targetMuscles": [
+      "Biceps Brachii Short Head"
+    ],
+    "secondaryMuscles": [
+      "Brachioradialis",
+      "Wrist Flexors"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Sit at the preacher bench and rest your upper arms flat on the pad.",
+      "Hold the barbell/dumbbells with an underhand grip, arms extended.",
+      "Curl the weight up toward your chin, keeping your arms flat on the pad.",
+      "Lower the weight back down slowly until your arms are fully extended."
+    ],
+    "tips": [
+      "Keep your elbows pinned to your sides and do not swing your torso.",
+      "Fully extend your arms at the bottom to get a complete range of motion.",
+      "Ensure your armpits are securely tucked against the top of the pad."
+    ],
+    "commonMistakes": [
+      "Using momentum or swinging the upper body.",
+      "Letting the elbows drift forward, which transfers load to the shoulders.",
+      "Not performing a full range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "biceps",
+      "barbell",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 18,
+      "skillLevel": 1,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_BICEPS_017",
+    "name": "EZ Bar Preacher Curl",
+    "bodyParts": [
+      "Biceps"
+    ],
+    "targetMuscles": [
+      "Biceps Brachii Short Head"
+    ],
+    "secondaryMuscles": [
+      "Brachioradialis",
+      "Wrist Flexors"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Sit at the preacher bench and rest your upper arms flat on the pad.",
+      "Hold the barbell/dumbbells with an underhand grip, arms extended.",
+      "Curl the weight up toward your chin, keeping your arms flat on the pad.",
+      "Lower the weight back down slowly until your arms are fully extended."
+    ],
+    "tips": [
+      "Keep your elbows pinned to your sides and do not swing your torso.",
+      "Fully extend your arms at the bottom to get a complete range of motion.",
+      "Ensure your armpits are securely tucked against the top of the pad."
+    ],
+    "commonMistakes": [
+      "Using momentum or swinging the upper body.",
+      "Letting the elbows drift forward, which transfers load to the shoulders.",
+      "Not performing a full range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "biceps",
+      "barbell",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 18,
+      "skillLevel": 1,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_BICEPS_018",
+    "name": "Dumbbell Preacher Curl",
+    "bodyParts": [
+      "Biceps"
+    ],
+    "targetMuscles": [
+      "Biceps Brachii Short Head"
+    ],
+    "secondaryMuscles": [
+      "Brachioradialis",
+      "Wrist Flexors"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Sit at the preacher bench and rest your upper arms flat on the pad.",
+      "Hold the barbell/dumbbells with an underhand grip, arms extended.",
+      "Curl the weight up toward your chin, keeping your arms flat on the pad.",
+      "Lower the weight back down slowly until your arms are fully extended."
+    ],
+    "tips": [
+      "Keep your elbows pinned to your sides and do not swing your torso.",
+      "Fully extend your arms at the bottom to get a complete range of motion.",
+      "Ensure your armpits are securely tucked against the top of the pad."
+    ],
+    "commonMistakes": [
+      "Using momentum or swinging the upper body.",
+      "Letting the elbows drift forward, which transfers load to the shoulders.",
+      "Not performing a full range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "biceps",
+      "dumbbell",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 18,
+      "skillLevel": 1,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_BICEPS_019",
+    "name": "Machine Preacher Curl",
+    "bodyParts": [
+      "Biceps"
+    ],
+    "targetMuscles": [
+      "Biceps Brachii Short Head"
+    ],
+    "secondaryMuscles": [
+      "Brachioradialis",
+      "Wrist Flexors"
+    ],
+    "equipments": [
+      "Machine"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Sit at the preacher bench and rest your upper arms flat on the pad.",
+      "Hold the barbell/dumbbells with an underhand grip, arms extended.",
+      "Curl the weight up toward your chin, keeping your arms flat on the pad.",
+      "Lower the weight back down slowly until your arms are fully extended."
+    ],
+    "tips": [
+      "Keep your elbows pinned to your sides and do not swing your torso.",
+      "Fully extend your arms at the bottom to get a complete range of motion.",
+      "Ensure your armpits are securely tucked against the top of the pad."
+    ],
+    "commonMistakes": [
+      "Using momentum or swinging the upper body.",
+      "Letting the elbows drift forward, which transfers load to the shoulders.",
+      "Not performing a full range of motion."
+    ],
+    "alternatives": [],
+    "tags": [
+      "biceps",
+      "machine",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 18,
+      "skillLevel": 1,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_BICEPS_020",
+    "name": "Cable Curl",
+    "bodyParts": [
+      "Biceps"
+    ],
+    "targetMuscles": [
+      "Biceps Brachii"
+    ],
+    "secondaryMuscles": [
+      "Brachioradialis",
+      "Wrist Flexors"
+    ],
+    "equipments": [
+      "Cable"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand or sit upright for the cable curl.",
+      "Hold the weight/handle with your palms facing up (or neutral if a hammer curl).",
+      "Curl the weight up toward your shoulders by bending at the elbows, keeping your upper arms stationary.",
+      "Lower the weight back down slowly and under control to the starting position."
+    ],
+    "tips": [
+      "Keep your elbows pinned to your sides and do not swing your torso.",
+      "Fully extend your arms at the bottom to get a complete range of motion."
+    ],
+    "commonMistakes": [
+      "Using momentum or swinging the upper body.",
+      "Letting the elbows drift forward, which transfers load to the shoulders."
+    ],
+    "alternatives": [],
+    "tags": [
+      "biceps",
+      "cable",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 18,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_BICEPS_021",
+    "name": "Straight Bar Cable Curl",
+    "bodyParts": [
+      "Biceps"
+    ],
+    "targetMuscles": [
+      "Biceps Brachii"
+    ],
+    "secondaryMuscles": [
+      "Brachioradialis",
+      "Wrist Flexors"
+    ],
+    "equipments": [
+      "Cable"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand or sit upright for the straight bar cable curl.",
+      "Hold the weight/handle with your palms facing up (or neutral if a hammer curl).",
+      "Curl the weight up toward your shoulders by bending at the elbows, keeping your upper arms stationary.",
+      "Lower the weight back down slowly and under control to the starting position."
+    ],
+    "tips": [
+      "Keep your elbows pinned to your sides and do not swing your torso.",
+      "Fully extend your arms at the bottom to get a complete range of motion."
+    ],
+    "commonMistakes": [
+      "Using momentum or swinging the upper body.",
+      "Letting the elbows drift forward, which transfers load to the shoulders."
+    ],
+    "alternatives": [],
+    "tags": [
+      "biceps",
+      "cable",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 18,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_BICEPS_022",
+    "name": "EZ Bar Cable Curl",
+    "bodyParts": [
+      "Biceps"
+    ],
+    "targetMuscles": [
+      "Biceps Brachii"
+    ],
+    "secondaryMuscles": [
+      "Brachioradialis",
+      "Wrist Flexors"
+    ],
+    "equipments": [
+      "Cable"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand or sit upright for the ez bar cable curl.",
+      "Hold the weight/handle with your palms facing up (or neutral if a hammer curl).",
+      "Curl the weight up toward your shoulders by bending at the elbows, keeping your upper arms stationary.",
+      "Lower the weight back down slowly and under control to the starting position."
+    ],
+    "tips": [
+      "Keep your elbows pinned to your sides and do not swing your torso.",
+      "Fully extend your arms at the bottom to get a complete range of motion."
+    ],
+    "commonMistakes": [
+      "Using momentum or swinging the upper body.",
+      "Letting the elbows drift forward, which transfers load to the shoulders."
+    ],
+    "alternatives": [],
+    "tags": [
+      "biceps",
+      "cable",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 18,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_BICEPS_023",
+    "name": "Rope Cable Curl",
+    "bodyParts": [
+      "Biceps"
+    ],
+    "targetMuscles": [
+      "Biceps Brachii"
+    ],
+    "secondaryMuscles": [
+      "Brachioradialis",
+      "Wrist Flexors"
+    ],
+    "equipments": [
+      "Cable"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand or sit upright for the rope cable curl.",
+      "Hold the weight/handle with your palms facing up (or neutral if a hammer curl).",
+      "Curl the weight up toward your shoulders by bending at the elbows, keeping your upper arms stationary.",
+      "Lower the weight back down slowly and under control to the starting position."
+    ],
+    "tips": [
+      "Keep your elbows pinned to your sides and do not swing your torso.",
+      "Fully extend your arms at the bottom to get a complete range of motion."
+    ],
+    "commonMistakes": [
+      "Using momentum or swinging the upper body.",
+      "Letting the elbows drift forward, which transfers load to the shoulders."
+    ],
+    "alternatives": [],
+    "tags": [
+      "biceps",
+      "cable",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 18,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_BICEPS_024",
+    "name": "Single-Arm Cable Curl",
+    "bodyParts": [
+      "Biceps"
+    ],
+    "targetMuscles": [
+      "Biceps Brachii"
+    ],
+    "secondaryMuscles": [
+      "Brachioradialis",
+      "Wrist Flexors"
+    ],
+    "equipments": [
+      "Cable"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand or sit upright for the single-arm cable curl.",
+      "Hold the weight/handle with your palms facing up (or neutral if a hammer curl).",
+      "Curl the weight up toward your shoulders by bending at the elbows, keeping your upper arms stationary.",
+      "Lower the weight back down slowly and under control to the starting position."
+    ],
+    "tips": [
+      "Keep your elbows pinned to your sides and do not swing your torso.",
+      "Fully extend your arms at the bottom to get a complete range of motion."
+    ],
+    "commonMistakes": [
+      "Using momentum or swinging the upper body.",
+      "Letting the elbows drift forward, which transfers load to the shoulders."
+    ],
+    "alternatives": [],
+    "tags": [
+      "biceps",
+      "cable",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 18,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_BICEPS_025",
+    "name": "High Cable Curl",
+    "bodyParts": [
+      "Biceps"
+    ],
+    "targetMuscles": [
+      "Biceps Brachii Short Head"
+    ],
+    "secondaryMuscles": [
+      "Brachioradialis",
+      "Wrist Flexors"
+    ],
+    "equipments": [
+      "Cable"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand or sit upright for the high cable curl.",
+      "Hold the weight/handle with your palms facing up (or neutral if a hammer curl).",
+      "Curl the weight up toward your shoulders by bending at the elbows, keeping your upper arms stationary.",
+      "Lower the weight back down slowly and under control to the starting position."
+    ],
+    "tips": [
+      "Keep your elbows pinned to your sides and do not swing your torso.",
+      "Fully extend your arms at the bottom to get a complete range of motion."
+    ],
+    "commonMistakes": [
+      "Using momentum or swinging the upper body.",
+      "Letting the elbows drift forward, which transfers load to the shoulders."
+    ],
+    "alternatives": [],
+    "tags": [
+      "biceps",
+      "cable",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 24,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_BICEPS_026",
+    "name": "Bayesian Cable Curl",
+    "bodyParts": [
+      "Biceps"
+    ],
+    "targetMuscles": [
+      "Biceps Brachii Long Head"
+    ],
+    "secondaryMuscles": [
+      "Brachioradialis",
+      "Wrist Flexors"
+    ],
+    "equipments": [
+      "Cable"
+    ],
+    "difficulty": "Advanced",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand or sit upright for the bayesian cable curl.",
+      "Hold the weight/handle with your palms facing up (or neutral if a hammer curl).",
+      "Curl the weight up toward your shoulders by bending at the elbows, keeping your upper arms stationary.",
+      "Lower the weight back down slowly and under control to the starting position."
+    ],
+    "tips": [
+      "Keep your elbows pinned to your sides and do not swing your torso.",
+      "Fully extend your arms at the bottom to get a complete range of motion."
+    ],
+    "commonMistakes": [
+      "Using momentum or swinging the upper body.",
+      "Letting the elbows drift forward, which transfers load to the shoulders."
+    ],
+    "alternatives": [],
+    "tags": [
+      "biceps",
+      "cable",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 5,
+      "recoveryHours": 36,
+      "skillLevel": 3,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_BICEPS_027",
+    "name": "Cable Hammer Curl",
+    "bodyParts": [
+      "Biceps"
+    ],
+    "targetMuscles": [
+      "Brachialis"
+    ],
+    "secondaryMuscles": [
+      "Biceps Brachii",
+      "Brachioradialis"
+    ],
+    "equipments": [
+      "Cable"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand or sit holding dumbbells/handles with a neutral grip (palms facing each other).",
+      "Curl the weight up while maintaining the neutral hand position.",
+      "Lower the weight slowly under control."
+    ],
+    "tips": [
+      "Keep your elbows pinned to your sides and do not swing your torso.",
+      "Fully extend your arms at the bottom to get a complete range of motion.",
+      "This movement emphasizes the brachialis and brachioradialis muscles."
+    ],
+    "commonMistakes": [
+      "Using momentum or swinging the upper body.",
+      "Letting the elbows drift forward, which transfers load to the shoulders."
+    ],
+    "alternatives": [],
+    "tags": [
+      "biceps",
+      "cable",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 18,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_BICEPS_028",
+    "name": "Machine Biceps Curl",
+    "bodyParts": [
+      "Biceps"
+    ],
+    "targetMuscles": [
+      "Biceps Brachii"
+    ],
+    "secondaryMuscles": [
+      "Brachioradialis",
+      "Wrist Flexors"
+    ],
+    "equipments": [
+      "Machine"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Curl",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand or sit upright for the machine biceps curl.",
+      "Hold the weight/handle with your palms facing up (or neutral if a hammer curl).",
+      "Curl the weight up toward your shoulders by bending at the elbows, keeping your upper arms stationary.",
+      "Lower the weight back down slowly and under control to the starting position."
+    ],
+    "tips": [
+      "Keep your elbows pinned to your sides and do not swing your torso.",
+      "Fully extend your arms at the bottom to get a complete range of motion."
+    ],
+    "commonMistakes": [
+      "Using momentum or swinging the upper body.",
+      "Letting the elbows drift forward, which transfers load to the shoulders."
+    ],
+    "alternatives": [],
+    "tags": [
+      "biceps",
+      "machine",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 18,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_BICEPS_029",
+    "name": "Chin-Up",
+    "bodyParts": [
+      "Biceps"
+    ],
+    "targetMuscles": [
+      "Biceps Brachii"
+    ],
+    "secondaryMuscles": [
+      "Latissimus Dorsi",
+      "Rear Deltoid"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Vertical Pull",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand or sit upright for the chin-up.",
+      "Hold the weight/handle with your palms facing up (or neutral if a hammer curl).",
+      "Curl the weight up toward your shoulders by bending at the elbows, keeping your upper arms stationary.",
+      "Lower the weight back down slowly and under control to the starting position."
+    ],
+    "tips": [
+      "Keep your elbows pinned to your sides and do not swing your torso.",
+      "Fully extend your arms at the bottom to get a complete range of motion."
+    ],
+    "commonMistakes": [
+      "Using momentum or swinging the upper body.",
+      "Letting the elbows drift forward, which transfers load to the shoulders."
+    ],
+    "alternatives": [],
+    "tags": [
+      "biceps",
+      "bodyweight",
+      "compound",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 24,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_BICEPS_030",
+    "name": "Weighted Chin-Up",
+    "bodyParts": [
+      "Biceps"
+    ],
+    "targetMuscles": [
+      "Biceps Brachii"
+    ],
+    "secondaryMuscles": [
+      "Latissimus Dorsi",
+      "Rear Deltoid"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Advanced",
+    "exerciseType": "Compound",
+    "movementPattern": "Vertical Pull",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand or sit upright for the weighted chin-up.",
+      "Hold the weight/handle with your palms facing up (or neutral if a hammer curl).",
+      "Curl the weight up toward your shoulders by bending at the elbows, keeping your upper arms stationary.",
+      "Lower the weight back down slowly and under control to the starting position."
+    ],
+    "tips": [
+      "Keep your elbows pinned to your sides and do not swing your torso.",
+      "Fully extend your arms at the bottom to get a complete range of motion."
+    ],
+    "commonMistakes": [
+      "Using momentum or swinging the upper body.",
+      "Letting the elbows drift forward, which transfers load to the shoulders."
+    ],
+    "alternatives": [],
+    "tags": [
+      "biceps",
+      "bodyweight",
+      "compound",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 5,
+      "recoveryHours": 36,
+      "skillLevel": 3,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  }
+]

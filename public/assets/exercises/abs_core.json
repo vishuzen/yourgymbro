@@ -1,0 +1,2248 @@
+[
+  {
+    "exerciseId": "EX_ABSCORE_001",
+    "name": "Crunch",
+    "bodyParts": [
+      "Core"
+    ],
+    "targetMuscles": [
+      "Rectus Abdominis"
+    ],
+    "secondaryMuscles": [
+      "Obliques",
+      "Hip Flexors"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Core",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Lie on your back with knees bent and feet flat on the floor.",
+      "Place your hands lightly behind your head or crossed over your chest.",
+      "Contract your abs to lift your shoulders off the floor while keeping your lower back flat.",
+      "Slowly lower back down to the starting position."
+    ],
+    "tips": [
+      "Focus on quality of movement and breathing, not speed.",
+      "Keep your neck neutral and avoid pulling on your head."
+    ],
+    "commonMistakes": [
+      "Using your hip flexors instead of your abdominals.",
+      "Arching the lower back during planks or holds."
+    ],
+    "alternatives": [],
+    "tags": [
+      "core",
+      "bodyweight",
+      "isolation",
+      "abs"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 12,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_ABSCORE_002",
+    "name": "Decline Crunch",
+    "bodyParts": [
+      "Core"
+    ],
+    "targetMuscles": [
+      "Rectus Abdominis"
+    ],
+    "secondaryMuscles": [
+      "Obliques",
+      "Hip Flexors"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Core",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Lie on your back with knees bent and feet flat on the floor.",
+      "Place your hands lightly behind your head or crossed over your chest.",
+      "Contract your abs to lift your shoulders off the floor while keeping your lower back flat.",
+      "Slowly lower back down to the starting position."
+    ],
+    "tips": [
+      "Focus on quality of movement and breathing, not speed.",
+      "Keep your neck neutral and avoid pulling on your head."
+    ],
+    "commonMistakes": [
+      "Using your hip flexors instead of your abdominals.",
+      "Arching the lower back during planks or holds."
+    ],
+    "alternatives": [],
+    "tags": [
+      "core",
+      "bodyweight",
+      "isolation",
+      "abs"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_ABSCORE_003",
+    "name": "Weighted Crunch",
+    "bodyParts": [
+      "Core"
+    ],
+    "targetMuscles": [
+      "Rectus Abdominis"
+    ],
+    "secondaryMuscles": [
+      "Obliques",
+      "Hip Flexors"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Core",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Lie on your back with knees bent and feet flat on the floor.",
+      "Place your hands lightly behind your head or crossed over your chest.",
+      "Contract your abs to lift your shoulders off the floor while keeping your lower back flat.",
+      "Slowly lower back down to the starting position."
+    ],
+    "tips": [
+      "Focus on quality of movement and breathing, not speed.",
+      "Keep your neck neutral and avoid pulling on your head."
+    ],
+    "commonMistakes": [
+      "Using your hip flexors instead of your abdominals.",
+      "Arching the lower back during planks or holds."
+    ],
+    "alternatives": [],
+    "tags": [
+      "core",
+      "dumbbell",
+      "isolation",
+      "abs"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_ABSCORE_004",
+    "name": "Machine Crunch",
+    "bodyParts": [
+      "Core"
+    ],
+    "targetMuscles": [
+      "Rectus Abdominis"
+    ],
+    "secondaryMuscles": [
+      "Obliques",
+      "Hip Flexors"
+    ],
+    "equipments": [
+      "Machine"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Core",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Lie on your back with knees bent and feet flat on the floor.",
+      "Place your hands lightly behind your head or crossed over your chest.",
+      "Contract your abs to lift your shoulders off the floor while keeping your lower back flat.",
+      "Slowly lower back down to the starting position."
+    ],
+    "tips": [
+      "Focus on quality of movement and breathing, not speed.",
+      "Keep your neck neutral and avoid pulling on your head."
+    ],
+    "commonMistakes": [
+      "Using your hip flexors instead of your abdominals.",
+      "Arching the lower back during planks or holds."
+    ],
+    "alternatives": [],
+    "tags": [
+      "core",
+      "machine",
+      "isolation",
+      "abs"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 12,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_ABSCORE_005",
+    "name": "Sit-Up",
+    "bodyParts": [
+      "Core"
+    ],
+    "targetMuscles": [
+      "Rectus Abdominis"
+    ],
+    "secondaryMuscles": [
+      "Obliques",
+      "Hip Flexors"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Core",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the sit-up.",
+      "Engage your abdominal muscles and brace your deep core.",
+      "Perform the movement slowly, focusing on stabilizing your spine or flexing your torso.",
+      "Slowly return to the starting position."
+    ],
+    "tips": [
+      "Focus on quality of movement and breathing, not speed.",
+      "Keep your neck neutral and avoid pulling on your head."
+    ],
+    "commonMistakes": [
+      "Using your hip flexors instead of your abdominals.",
+      "Arching the lower back during planks or holds."
+    ],
+    "alternatives": [],
+    "tags": [
+      "core",
+      "bodyweight",
+      "isolation",
+      "abs"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 12,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_ABSCORE_006",
+    "name": "Weighted Sit-Up",
+    "bodyParts": [
+      "Core"
+    ],
+    "targetMuscles": [
+      "Rectus Abdominis"
+    ],
+    "secondaryMuscles": [
+      "Obliques",
+      "Hip Flexors"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Core",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the weighted sit-up.",
+      "Engage your abdominal muscles and brace your deep core.",
+      "Perform the movement slowly, focusing on stabilizing your spine or flexing your torso.",
+      "Slowly return to the starting position."
+    ],
+    "tips": [
+      "Focus on quality of movement and breathing, not speed.",
+      "Keep your neck neutral and avoid pulling on your head."
+    ],
+    "commonMistakes": [
+      "Using your hip flexors instead of your abdominals.",
+      "Arching the lower back during planks or holds."
+    ],
+    "alternatives": [],
+    "tags": [
+      "core",
+      "dumbbell",
+      "isolation",
+      "abs"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Medium",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_ABSCORE_007",
+    "name": "Abmat Sit-Up",
+    "bodyParts": [
+      "Core"
+    ],
+    "targetMuscles": [
+      "Rectus Abdominis"
+    ],
+    "secondaryMuscles": [
+      "Obliques",
+      "Hip Flexors"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Core",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the abmat sit-up.",
+      "Engage your abdominal muscles and brace your deep core.",
+      "Perform the movement slowly, focusing on stabilizing your spine or flexing your torso.",
+      "Slowly return to the starting position."
+    ],
+    "tips": [
+      "Focus on quality of movement and breathing, not speed.",
+      "Keep your neck neutral and avoid pulling on your head."
+    ],
+    "commonMistakes": [
+      "Using your hip flexors instead of your abdominals.",
+      "Arching the lower back during planks or holds."
+    ],
+    "alternatives": [],
+    "tags": [
+      "core",
+      "bodyweight",
+      "isolation",
+      "abs"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 12,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_ABSCORE_008",
+    "name": "Reverse Crunch",
+    "bodyParts": [
+      "Core"
+    ],
+    "targetMuscles": [
+      "Lower Rectus Abdominis"
+    ],
+    "secondaryMuscles": [
+      "Obliques",
+      "Hip Flexors"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Core",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Lie on your back with knees bent and feet flat on the floor.",
+      "Place your hands lightly behind your head or crossed over your chest.",
+      "Contract your abs to lift your shoulders off the floor while keeping your lower back flat.",
+      "Slowly lower back down to the starting position."
+    ],
+    "tips": [
+      "Focus on quality of movement and breathing, not speed.",
+      "Keep your neck neutral and avoid pulling on your head."
+    ],
+    "commonMistakes": [
+      "Using your hip flexors instead of your abdominals.",
+      "Arching the lower back during planks or holds."
+    ],
+    "alternatives": [],
+    "tags": [
+      "core",
+      "bodyweight",
+      "isolation",
+      "abs"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 12,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_ABSCORE_009",
+    "name": "Bench Reverse Crunch",
+    "bodyParts": [
+      "Core"
+    ],
+    "targetMuscles": [
+      "Lower Rectus Abdominis"
+    ],
+    "secondaryMuscles": [
+      "Obliques",
+      "Hip Flexors"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Core",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Lie on your back with knees bent and feet flat on the floor.",
+      "Place your hands lightly behind your head or crossed over your chest.",
+      "Contract your abs to lift your shoulders off the floor while keeping your lower back flat.",
+      "Slowly lower back down to the starting position."
+    ],
+    "tips": [
+      "Focus on quality of movement and breathing, not speed.",
+      "Keep your neck neutral and avoid pulling on your head."
+    ],
+    "commonMistakes": [
+      "Using your hip flexors instead of your abdominals.",
+      "Arching the lower back during planks or holds."
+    ],
+    "alternatives": [],
+    "tags": [
+      "core",
+      "bodyweight",
+      "isolation",
+      "abs"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 12,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_ABSCORE_010",
+    "name": "Leg Raise",
+    "bodyParts": [
+      "Core"
+    ],
+    "targetMuscles": [
+      "Lower Rectus Abdominis"
+    ],
+    "secondaryMuscles": [
+      "Obliques",
+      "Hip Flexors"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Core",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Lie on your back with legs straight, hands under your hips for support.",
+      "Slowly lift your legs up to a 90-degree angle, keeping them as straight as possible.",
+      "Lower your legs back down slowly, stopping just before they touch the floor.",
+      "Repeat for repetitions."
+    ],
+    "tips": [
+      "Focus on quality of movement and breathing, not speed.",
+      "Keep your neck neutral and avoid pulling on your head."
+    ],
+    "commonMistakes": [
+      "Using your hip flexors instead of your abdominals.",
+      "Arching the lower back during planks or holds."
+    ],
+    "alternatives": [],
+    "tags": [
+      "core",
+      "bodyweight",
+      "isolation",
+      "abs"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 12,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_ABSCORE_011",
+    "name": "Hanging Leg Raise",
+    "bodyParts": [
+      "Core"
+    ],
+    "targetMuscles": [
+      "Lower Rectus Abdominis"
+    ],
+    "secondaryMuscles": [
+      "Obliques",
+      "Hip Flexors"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Advanced",
+    "exerciseType": "Isolation",
+    "movementPattern": "Core",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Lie on your back with legs straight, hands under your hips for support.",
+      "Slowly lift your legs up to a 90-degree angle, keeping them as straight as possible.",
+      "Lower your legs back down slowly, stopping just before they touch the floor.",
+      "Repeat for repetitions."
+    ],
+    "tips": [
+      "Focus on quality of movement and breathing, not speed.",
+      "Keep your neck neutral and avoid pulling on your head."
+    ],
+    "commonMistakes": [
+      "Using your hip flexors instead of your abdominals.",
+      "Arching the lower back during planks or holds."
+    ],
+    "alternatives": [],
+    "tags": [
+      "core",
+      "bodyweight",
+      "isolation",
+      "abs"
+    ],
+    "ai": {
+      "fatigueScore": 5,
+      "recoveryHours": 36,
+      "skillLevel": 3,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_ABSCORE_012",
+    "name": "Captain's Chair Leg Raise",
+    "bodyParts": [
+      "Core"
+    ],
+    "targetMuscles": [
+      "Lower Rectus Abdominis"
+    ],
+    "secondaryMuscles": [
+      "Obliques",
+      "Hip Flexors"
+    ],
+    "equipments": [
+      "Machine"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Core",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Lie on your back with legs straight, hands under your hips for support.",
+      "Slowly lift your legs up to a 90-degree angle, keeping them as straight as possible.",
+      "Lower your legs back down slowly, stopping just before they touch the floor.",
+      "Repeat for repetitions."
+    ],
+    "tips": [
+      "Focus on quality of movement and breathing, not speed.",
+      "Keep your neck neutral and avoid pulling on your head."
+    ],
+    "commonMistakes": [
+      "Using your hip flexors instead of your abdominals.",
+      "Arching the lower back during planks or holds."
+    ],
+    "alternatives": [],
+    "tags": [
+      "core",
+      "machine",
+      "isolation",
+      "abs"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 12,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_ABSCORE_013",
+    "name": "Lying Leg Raise",
+    "bodyParts": [
+      "Core"
+    ],
+    "targetMuscles": [
+      "Lower Rectus Abdominis"
+    ],
+    "secondaryMuscles": [
+      "Obliques",
+      "Hip Flexors"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Core",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Lie on your back with legs straight, hands under your hips for support.",
+      "Slowly lift your legs up to a 90-degree angle, keeping them as straight as possible.",
+      "Lower your legs back down slowly, stopping just before they touch the floor.",
+      "Repeat for repetitions."
+    ],
+    "tips": [
+      "Focus on quality of movement and breathing, not speed.",
+      "Keep your neck neutral and avoid pulling on your head."
+    ],
+    "commonMistakes": [
+      "Using your hip flexors instead of your abdominals.",
+      "Arching the lower back during planks or holds."
+    ],
+    "alternatives": [],
+    "tags": [
+      "core",
+      "bodyweight",
+      "isolation",
+      "abs"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 12,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_ABSCORE_014",
+    "name": "Flutter Kick",
+    "bodyParts": [
+      "Core"
+    ],
+    "targetMuscles": [
+      "Lower Rectus Abdominis"
+    ],
+    "secondaryMuscles": [
+      "Obliques",
+      "Hip Flexors"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Core",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the flutter kick.",
+      "Engage your abdominal muscles and brace your deep core.",
+      "Perform the movement slowly, focusing on stabilizing your spine or flexing your torso.",
+      "Slowly return to the starting position."
+    ],
+    "tips": [
+      "Focus on quality of movement and breathing, not speed.",
+      "Keep your neck neutral and avoid pulling on your head."
+    ],
+    "commonMistakes": [
+      "Using your hip flexors instead of your abdominals.",
+      "Arching the lower back during planks or holds."
+    ],
+    "alternatives": [],
+    "tags": [
+      "core",
+      "bodyweight",
+      "isolation",
+      "abs"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 12,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_ABSCORE_015",
+    "name": "Scissor Kick",
+    "bodyParts": [
+      "Core"
+    ],
+    "targetMuscles": [
+      "Lower Rectus Abdominis"
+    ],
+    "secondaryMuscles": [
+      "Obliques",
+      "Hip Flexors"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Core",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the scissor kick.",
+      "Engage your abdominal muscles and brace your deep core.",
+      "Perform the movement slowly, focusing on stabilizing your spine or flexing your torso.",
+      "Slowly return to the starting position."
+    ],
+    "tips": [
+      "Focus on quality of movement and breathing, not speed.",
+      "Keep your neck neutral and avoid pulling on your head."
+    ],
+    "commonMistakes": [
+      "Using your hip flexors instead of your abdominals.",
+      "Arching the lower back during planks or holds."
+    ],
+    "alternatives": [],
+    "tags": [
+      "core",
+      "bodyweight",
+      "isolation",
+      "abs"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 12,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_ABSCORE_016",
+    "name": "Toe Touch",
+    "bodyParts": [
+      "Core"
+    ],
+    "targetMuscles": [
+      "Rectus Abdominis"
+    ],
+    "secondaryMuscles": [
+      "Obliques",
+      "Hip Flexors"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Core",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the toe touch.",
+      "Engage your abdominal muscles and brace your deep core.",
+      "Perform the movement slowly, focusing on stabilizing your spine or flexing your torso.",
+      "Slowly return to the starting position."
+    ],
+    "tips": [
+      "Focus on quality of movement and breathing, not speed.",
+      "Keep your neck neutral and avoid pulling on your head."
+    ],
+    "commonMistakes": [
+      "Using your hip flexors instead of your abdominals.",
+      "Arching the lower back during planks or holds."
+    ],
+    "alternatives": [],
+    "tags": [
+      "core",
+      "bodyweight",
+      "isolation",
+      "abs"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 12,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_ABSCORE_017",
+    "name": "V-Up",
+    "bodyParts": [
+      "Core"
+    ],
+    "targetMuscles": [
+      "Rectus Abdominis"
+    ],
+    "secondaryMuscles": [
+      "Obliques",
+      "Hip Flexors"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Advanced",
+    "exerciseType": "Isolation",
+    "movementPattern": "Core",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the v-up.",
+      "Engage your abdominal muscles and brace your deep core.",
+      "Perform the movement slowly, focusing on stabilizing your spine or flexing your torso.",
+      "Slowly return to the starting position."
+    ],
+    "tips": [
+      "Focus on quality of movement and breathing, not speed.",
+      "Keep your neck neutral and avoid pulling on your head."
+    ],
+    "commonMistakes": [
+      "Using your hip flexors instead of your abdominals.",
+      "Arching the lower back during planks or holds."
+    ],
+    "alternatives": [],
+    "tags": [
+      "core",
+      "bodyweight",
+      "isolation",
+      "abs"
+    ],
+    "ai": {
+      "fatigueScore": 5,
+      "recoveryHours": 36,
+      "skillLevel": 3,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_ABSCORE_018",
+    "name": "Jackknife Sit-Up",
+    "bodyParts": [
+      "Core"
+    ],
+    "targetMuscles": [
+      "Rectus Abdominis"
+    ],
+    "secondaryMuscles": [
+      "Obliques",
+      "Hip Flexors"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Core",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the jackknife sit-up.",
+      "Engage your abdominal muscles and brace your deep core.",
+      "Perform the movement slowly, focusing on stabilizing your spine or flexing your torso.",
+      "Slowly return to the starting position."
+    ],
+    "tips": [
+      "Focus on quality of movement and breathing, not speed.",
+      "Keep your neck neutral and avoid pulling on your head."
+    ],
+    "commonMistakes": [
+      "Using your hip flexors instead of your abdominals.",
+      "Arching the lower back during planks or holds."
+    ],
+    "alternatives": [],
+    "tags": [
+      "core",
+      "bodyweight",
+      "isolation",
+      "abs"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_ABSCORE_019",
+    "name": "Mountain Climber",
+    "bodyParts": [
+      "Core"
+    ],
+    "targetMuscles": [
+      "Rectus Abdominis"
+    ],
+    "secondaryMuscles": [
+      "Cardiovascular System"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Core",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the mountain climber.",
+      "Engage your abdominal muscles and brace your deep core.",
+      "Perform the movement slowly, focusing on stabilizing your spine or flexing your torso.",
+      "Slowly return to the starting position."
+    ],
+    "tips": [
+      "Focus on quality of movement and breathing, not speed.",
+      "Keep your neck neutral and avoid pulling on your head."
+    ],
+    "commonMistakes": [
+      "Using your hip flexors instead of your abdominals.",
+      "Arching the lower back during planks or holds."
+    ],
+    "alternatives": [],
+    "tags": [
+      "core",
+      "bodyweight",
+      "compound",
+      "abs"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 12,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_ABSCORE_020",
+    "name": "Cross-Body Mountain Climber",
+    "bodyParts": [
+      "Core"
+    ],
+    "targetMuscles": [
+      "Obliques"
+    ],
+    "secondaryMuscles": [
+      "Cardiovascular System"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Core",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the cross-body mountain climber.",
+      "Engage your abdominal muscles and brace your deep core.",
+      "Perform the movement slowly, focusing on stabilizing your spine or flexing your torso.",
+      "Slowly return to the starting position."
+    ],
+    "tips": [
+      "Focus on quality of movement and breathing, not speed.",
+      "Keep your neck neutral and avoid pulling on your head."
+    ],
+    "commonMistakes": [
+      "Using your hip flexors instead of your abdominals.",
+      "Arching the lower back during planks or holds."
+    ],
+    "alternatives": [],
+    "tags": [
+      "core",
+      "bodyweight",
+      "compound",
+      "abs"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_ABSCORE_021",
+    "name": "Bicycle Crunch",
+    "bodyParts": [
+      "Core"
+    ],
+    "targetMuscles": [
+      "Obliques"
+    ],
+    "secondaryMuscles": [
+      "Obliques",
+      "Hip Flexors"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Core",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Lie on your back with knees bent and feet flat on the floor.",
+      "Place your hands lightly behind your head or crossed over your chest.",
+      "Contract your abs to lift your shoulders off the floor while keeping your lower back flat.",
+      "Slowly lower back down to the starting position."
+    ],
+    "tips": [
+      "Focus on quality of movement and breathing, not speed.",
+      "Keep your neck neutral and avoid pulling on your head."
+    ],
+    "commonMistakes": [
+      "Using your hip flexors instead of your abdominals.",
+      "Arching the lower back during planks or holds."
+    ],
+    "alternatives": [],
+    "tags": [
+      "core",
+      "bodyweight",
+      "isolation",
+      "abs"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 12,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_ABSCORE_022",
+    "name": "Heel Touch",
+    "bodyParts": [
+      "Core"
+    ],
+    "targetMuscles": [
+      "Obliques"
+    ],
+    "secondaryMuscles": [
+      "Obliques",
+      "Hip Flexors"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Core",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the heel touch.",
+      "Engage your abdominal muscles and brace your deep core.",
+      "Perform the movement slowly, focusing on stabilizing your spine or flexing your torso.",
+      "Slowly return to the starting position."
+    ],
+    "tips": [
+      "Focus on quality of movement and breathing, not speed.",
+      "Keep your neck neutral and avoid pulling on your head."
+    ],
+    "commonMistakes": [
+      "Using your hip flexors instead of your abdominals.",
+      "Arching the lower back during planks or holds."
+    ],
+    "alternatives": [],
+    "tags": [
+      "core",
+      "bodyweight",
+      "isolation",
+      "abs"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 12,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_ABSCORE_023",
+    "name": "Russian Twist",
+    "bodyParts": [
+      "Core"
+    ],
+    "targetMuscles": [
+      "Obliques"
+    ],
+    "secondaryMuscles": [
+      "Obliques",
+      "Hip Flexors"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Core",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the russian twist.",
+      "Engage your abdominal muscles and brace your deep core.",
+      "Perform the movement slowly, focusing on stabilizing your spine or flexing your torso.",
+      "Slowly return to the starting position."
+    ],
+    "tips": [
+      "Focus on quality of movement and breathing, not speed.",
+      "Keep your neck neutral and avoid pulling on your head."
+    ],
+    "commonMistakes": [
+      "Using your hip flexors instead of your abdominals.",
+      "Arching the lower back during planks or holds."
+    ],
+    "alternatives": [],
+    "tags": [
+      "core",
+      "bodyweight",
+      "isolation",
+      "abs"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 12,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_ABSCORE_024",
+    "name": "Weighted Russian Twist",
+    "bodyParts": [
+      "Core"
+    ],
+    "targetMuscles": [
+      "Obliques"
+    ],
+    "secondaryMuscles": [
+      "Obliques",
+      "Hip Flexors"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Core",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the weighted russian twist.",
+      "Engage your abdominal muscles and brace your deep core.",
+      "Perform the movement slowly, focusing on stabilizing your spine or flexing your torso.",
+      "Slowly return to the starting position."
+    ],
+    "tips": [
+      "Focus on quality of movement and breathing, not speed.",
+      "Keep your neck neutral and avoid pulling on your head."
+    ],
+    "commonMistakes": [
+      "Using your hip flexors instead of your abdominals.",
+      "Arching the lower back during planks or holds."
+    ],
+    "alternatives": [],
+    "tags": [
+      "core",
+      "dumbbell",
+      "isolation",
+      "abs"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_ABSCORE_025",
+    "name": "Cable Wood Chop",
+    "bodyParts": [
+      "Core"
+    ],
+    "targetMuscles": [
+      "Obliques"
+    ],
+    "secondaryMuscles": [
+      "Obliques",
+      "Hip Flexors"
+    ],
+    "equipments": [
+      "Cable"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Core",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the cable wood chop.",
+      "Engage your abdominal muscles and brace your deep core.",
+      "Perform the movement slowly, focusing on stabilizing your spine or flexing your torso.",
+      "Slowly return to the starting position."
+    ],
+    "tips": [
+      "Focus on quality of movement and breathing, not speed.",
+      "Keep your neck neutral and avoid pulling on your head."
+    ],
+    "commonMistakes": [
+      "Using your hip flexors instead of your abdominals.",
+      "Arching the lower back during planks or holds."
+    ],
+    "alternatives": [],
+    "tags": [
+      "core",
+      "cable",
+      "compound",
+      "abs"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_ABSCORE_026",
+    "name": "Reverse Cable Wood Chop",
+    "bodyParts": [
+      "Core"
+    ],
+    "targetMuscles": [
+      "Obliques"
+    ],
+    "secondaryMuscles": [
+      "Obliques",
+      "Hip Flexors"
+    ],
+    "equipments": [
+      "Cable"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Core",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the reverse cable wood chop.",
+      "Engage your abdominal muscles and brace your deep core.",
+      "Perform the movement slowly, focusing on stabilizing your spine or flexing your torso.",
+      "Slowly return to the starting position."
+    ],
+    "tips": [
+      "Focus on quality of movement and breathing, not speed.",
+      "Keep your neck neutral and avoid pulling on your head."
+    ],
+    "commonMistakes": [
+      "Using your hip flexors instead of your abdominals.",
+      "Arching the lower back during planks or holds."
+    ],
+    "alternatives": [],
+    "tags": [
+      "core",
+      "cable",
+      "compound",
+      "abs"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_ABSCORE_027",
+    "name": "Landmine Rotation",
+    "bodyParts": [
+      "Core"
+    ],
+    "targetMuscles": [
+      "Obliques"
+    ],
+    "secondaryMuscles": [
+      "Obliques",
+      "Hip Flexors"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Advanced",
+    "exerciseType": "Compound",
+    "movementPattern": "Core",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the landmine rotation.",
+      "Engage your abdominal muscles and brace your deep core.",
+      "Perform the movement slowly, focusing on stabilizing your spine or flexing your torso.",
+      "Slowly return to the starting position."
+    ],
+    "tips": [
+      "Focus on quality of movement and breathing, not speed.",
+      "Keep your neck neutral and avoid pulling on your head."
+    ],
+    "commonMistakes": [
+      "Using your hip flexors instead of your abdominals.",
+      "Arching the lower back during planks or holds."
+    ],
+    "alternatives": [],
+    "tags": [
+      "core",
+      "barbell",
+      "compound",
+      "abs"
+    ],
+    "ai": {
+      "fatigueScore": 5,
+      "recoveryHours": 36,
+      "skillLevel": 3,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_ABSCORE_028",
+    "name": "Plank",
+    "bodyParts": [
+      "Core"
+    ],
+    "targetMuscles": [
+      "Transverse Abdominis"
+    ],
+    "secondaryMuscles": [
+      "Obliques",
+      "Hip Flexors"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Core",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Position yourself on your forearms (or hands) and toes, forming a straight line from head to heels.",
+      "Squeeze your glutes, brace your core, and pull your belly button toward your spine.",
+      "Hold this rigid position for the desired duration while breathing normally."
+    ],
+    "tips": [
+      "Focus on quality of movement and breathing, not speed.",
+      "Keep your neck neutral and avoid pulling on your head."
+    ],
+    "commonMistakes": [
+      "Using your hip flexors instead of your abdominals.",
+      "Arching the lower back during planks or holds."
+    ],
+    "alternatives": [],
+    "tags": [
+      "core",
+      "bodyweight",
+      "isolation",
+      "abs"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 12,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_ABSCORE_029",
+    "name": "Forearm Plank",
+    "bodyParts": [
+      "Core"
+    ],
+    "targetMuscles": [
+      "Transverse Abdominis"
+    ],
+    "secondaryMuscles": [
+      "Obliques",
+      "Hip Flexors"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Core",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Position yourself on your forearms (or hands) and toes, forming a straight line from head to heels.",
+      "Squeeze your glutes, brace your core, and pull your belly button toward your spine.",
+      "Hold this rigid position for the desired duration while breathing normally."
+    ],
+    "tips": [
+      "Focus on quality of movement and breathing, not speed.",
+      "Keep your neck neutral and avoid pulling on your head."
+    ],
+    "commonMistakes": [
+      "Using your hip flexors instead of your abdominals.",
+      "Arching the lower back during planks or holds."
+    ],
+    "alternatives": [],
+    "tags": [
+      "core",
+      "bodyweight",
+      "isolation",
+      "abs"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 12,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_ABSCORE_030",
+    "name": "Side Plank",
+    "bodyParts": [
+      "Core"
+    ],
+    "targetMuscles": [
+      "Obliques"
+    ],
+    "secondaryMuscles": [
+      "Obliques",
+      "Hip Flexors"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Core",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": true,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Position yourself on your forearms (or hands) and toes, forming a straight line from head to heels.",
+      "Squeeze your glutes, brace your core, and pull your belly button toward your spine.",
+      "Hold this rigid position for the desired duration while breathing normally."
+    ],
+    "tips": [
+      "Focus on quality of movement and breathing, not speed.",
+      "Keep your neck neutral and avoid pulling on your head."
+    ],
+    "commonMistakes": [
+      "Using your hip flexors instead of your abdominals.",
+      "Arching the lower back during planks or holds."
+    ],
+    "alternatives": [],
+    "tags": [
+      "core",
+      "bodyweight",
+      "isolation",
+      "abs"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 12,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_ABSCORE_031",
+    "name": "Weighted Plank",
+    "bodyParts": [
+      "Core"
+    ],
+    "targetMuscles": [
+      "Transverse Abdominis"
+    ],
+    "secondaryMuscles": [
+      "Obliques",
+      "Hip Flexors"
+    ],
+    "equipments": [
+      "Other"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Core",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Position yourself on your forearms (or hands) and toes, forming a straight line from head to heels.",
+      "Squeeze your glutes, brace your core, and pull your belly button toward your spine.",
+      "Hold this rigid position for the desired duration while breathing normally."
+    ],
+    "tips": [
+      "Focus on quality of movement and breathing, not speed.",
+      "Keep your neck neutral and avoid pulling on your head."
+    ],
+    "commonMistakes": [
+      "Using your hip flexors instead of your abdominals.",
+      "Arching the lower back during planks or holds."
+    ],
+    "alternatives": [],
+    "tags": [
+      "core",
+      "other",
+      "isolation",
+      "abs"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_ABSCORE_032",
+    "name": "Plank Shoulder Tap",
+    "bodyParts": [
+      "Core"
+    ],
+    "targetMuscles": [
+      "Transverse Abdominis"
+    ],
+    "secondaryMuscles": [
+      "Obliques",
+      "Hip Flexors"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Core",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Position yourself on your forearms (or hands) and toes, forming a straight line from head to heels.",
+      "Squeeze your glutes, brace your core, and pull your belly button toward your spine.",
+      "Hold this rigid position for the desired duration while breathing normally."
+    ],
+    "tips": [
+      "Focus on quality of movement and breathing, not speed.",
+      "Keep your neck neutral and avoid pulling on your head."
+    ],
+    "commonMistakes": [
+      "Using your hip flexors instead of your abdominals.",
+      "Arching the lower back during planks or holds."
+    ],
+    "alternatives": [],
+    "tags": [
+      "core",
+      "bodyweight",
+      "isolation",
+      "abs"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_ABSCORE_033",
+    "name": "Plank Reach",
+    "bodyParts": [
+      "Core"
+    ],
+    "targetMuscles": [
+      "Transverse Abdominis"
+    ],
+    "secondaryMuscles": [
+      "Obliques",
+      "Hip Flexors"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Core",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Position yourself on your forearms (or hands) and toes, forming a straight line from head to heels.",
+      "Squeeze your glutes, brace your core, and pull your belly button toward your spine.",
+      "Hold this rigid position for the desired duration while breathing normally."
+    ],
+    "tips": [
+      "Focus on quality of movement and breathing, not speed.",
+      "Keep your neck neutral and avoid pulling on your head."
+    ],
+    "commonMistakes": [
+      "Using your hip flexors instead of your abdominals.",
+      "Arching the lower back during planks or holds."
+    ],
+    "alternatives": [],
+    "tags": [
+      "core",
+      "bodyweight",
+      "isolation",
+      "abs"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_ABSCORE_034",
+    "name": "Dead Bug",
+    "bodyParts": [
+      "Core"
+    ],
+    "targetMuscles": [
+      "Transverse Abdominis"
+    ],
+    "secondaryMuscles": [
+      "Obliques",
+      "Hip Flexors"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Core",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the dead bug.",
+      "Engage your abdominal muscles and brace your deep core.",
+      "Perform the movement slowly, focusing on stabilizing your spine or flexing your torso.",
+      "Slowly return to the starting position."
+    ],
+    "tips": [
+      "Focus on quality of movement and breathing, not speed.",
+      "Keep your neck neutral and avoid pulling on your head."
+    ],
+    "commonMistakes": [
+      "Using your hip flexors instead of your abdominals.",
+      "Arching the lower back during planks or holds."
+    ],
+    "alternatives": [],
+    "tags": [
+      "core",
+      "bodyweight",
+      "isolation",
+      "abs"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 12,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_ABSCORE_035",
+    "name": "Bird Dog",
+    "bodyParts": [
+      "Core"
+    ],
+    "targetMuscles": [
+      "Spinal Extensors"
+    ],
+    "secondaryMuscles": [
+      "Obliques",
+      "Hip Flexors"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Core",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the bird dog.",
+      "Engage your abdominal muscles and brace your deep core.",
+      "Perform the movement slowly, focusing on stabilizing your spine or flexing your torso.",
+      "Slowly return to the starting position."
+    ],
+    "tips": [
+      "Focus on quality of movement and breathing, not speed.",
+      "Keep your neck neutral and avoid pulling on your head."
+    ],
+    "commonMistakes": [
+      "Using your hip flexors instead of your abdominals.",
+      "Arching the lower back during planks or holds."
+    ],
+    "alternatives": [],
+    "tags": [
+      "core",
+      "bodyweight",
+      "isolation",
+      "abs"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 12,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_ABSCORE_036",
+    "name": "Hollow Body Hold",
+    "bodyParts": [
+      "Core"
+    ],
+    "targetMuscles": [
+      "Transverse Abdominis"
+    ],
+    "secondaryMuscles": [
+      "Obliques",
+      "Hip Flexors"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Core",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the hollow body hold.",
+      "Engage your abdominal muscles and brace your deep core.",
+      "Perform the movement slowly, focusing on stabilizing your spine or flexing your torso.",
+      "Slowly return to the starting position."
+    ],
+    "tips": [
+      "Focus on quality of movement and breathing, not speed.",
+      "Keep your neck neutral and avoid pulling on your head."
+    ],
+    "commonMistakes": [
+      "Using your hip flexors instead of your abdominals.",
+      "Arching the lower back during planks or holds."
+    ],
+    "alternatives": [],
+    "tags": [
+      "core",
+      "bodyweight",
+      "isolation",
+      "abs"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_ABSCORE_037",
+    "name": "Ab Wheel Rollout",
+    "bodyParts": [
+      "Core"
+    ],
+    "targetMuscles": [
+      "Transverse Abdominis"
+    ],
+    "secondaryMuscles": [
+      "Obliques",
+      "Hip Flexors"
+    ],
+    "equipments": [
+      "Other"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Core",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the ab wheel rollout.",
+      "Engage your abdominal muscles and brace your deep core.",
+      "Perform the movement slowly, focusing on stabilizing your spine or flexing your torso.",
+      "Slowly return to the starting position."
+    ],
+    "tips": [
+      "Focus on quality of movement and breathing, not speed.",
+      "Keep your neck neutral and avoid pulling on your head."
+    ],
+    "commonMistakes": [
+      "Using your hip flexors instead of your abdominals.",
+      "Arching the lower back during planks or holds."
+    ],
+    "alternatives": [],
+    "tags": [
+      "core",
+      "other",
+      "compound",
+      "abs"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_ABSCORE_038",
+    "name": "Barbell Rollout",
+    "bodyParts": [
+      "Core"
+    ],
+    "targetMuscles": [
+      "Transverse Abdominis"
+    ],
+    "secondaryMuscles": [
+      "Obliques",
+      "Hip Flexors"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Advanced",
+    "exerciseType": "Compound",
+    "movementPattern": "Core",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the barbell rollout.",
+      "Engage your abdominal muscles and brace your deep core.",
+      "Perform the movement slowly, focusing on stabilizing your spine or flexing your torso.",
+      "Slowly return to the starting position."
+    ],
+    "tips": [
+      "Focus on quality of movement and breathing, not speed.",
+      "Keep your neck neutral and avoid pulling on your head."
+    ],
+    "commonMistakes": [
+      "Using your hip flexors instead of your abdominals.",
+      "Arching the lower back during planks or holds."
+    ],
+    "alternatives": [],
+    "tags": [
+      "core",
+      "barbell",
+      "compound",
+      "abs"
+    ],
+    "ai": {
+      "fatigueScore": 5,
+      "recoveryHours": 36,
+      "skillLevel": 3,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_ABSCORE_039",
+    "name": "Stability Ball Rollout",
+    "bodyParts": [
+      "Core"
+    ],
+    "targetMuscles": [
+      "Transverse Abdominis"
+    ],
+    "secondaryMuscles": [
+      "Obliques",
+      "Hip Flexors"
+    ],
+    "equipments": [
+      "Other"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Core",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the stability ball rollout.",
+      "Engage your abdominal muscles and brace your deep core.",
+      "Perform the movement slowly, focusing on stabilizing your spine or flexing your torso.",
+      "Slowly return to the starting position."
+    ],
+    "tips": [
+      "Focus on quality of movement and breathing, not speed.",
+      "Keep your neck neutral and avoid pulling on your head."
+    ],
+    "commonMistakes": [
+      "Using your hip flexors instead of your abdominals.",
+      "Arching the lower back during planks or holds."
+    ],
+    "alternatives": [],
+    "tags": [
+      "core",
+      "other",
+      "compound",
+      "abs"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 12,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_ABSCORE_040",
+    "name": "Pallof Press",
+    "bodyParts": [
+      "Core"
+    ],
+    "targetMuscles": [
+      "Transverse Abdominis"
+    ],
+    "secondaryMuscles": [
+      "Obliques",
+      "Hip Flexors"
+    ],
+    "equipments": [
+      "Cable"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Core",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the pallof press.",
+      "Engage your abdominal muscles and brace your deep core.",
+      "Perform the movement slowly, focusing on stabilizing your spine or flexing your torso.",
+      "Slowly return to the starting position."
+    ],
+    "tips": [
+      "Focus on quality of movement and breathing, not speed.",
+      "Keep your neck neutral and avoid pulling on your head."
+    ],
+    "commonMistakes": [
+      "Using your hip flexors instead of your abdominals.",
+      "Arching the lower back during planks or holds."
+    ],
+    "alternatives": [],
+    "tags": [
+      "core",
+      "cable",
+      "isolation",
+      "abs"
+    ],
+    "ai": {
+      "fatigueScore": 1,
+      "recoveryHours": 12,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_ABSCORE_041",
+    "name": "Suitcase Carry",
+    "bodyParts": [
+      "Core"
+    ],
+    "targetMuscles": [
+      "Obliques"
+    ],
+    "secondaryMuscles": [
+      "Grip Muscles"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Carry",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the suitcase carry.",
+      "Engage your abdominal muscles and brace your deep core.",
+      "Perform the movement slowly, focusing on stabilizing your spine or flexing your torso.",
+      "Slowly return to the starting position."
+    ],
+    "tips": [
+      "Focus on quality of movement and breathing, not speed.",
+      "Keep your neck neutral and avoid pulling on your head."
+    ],
+    "commonMistakes": [
+      "Using your hip flexors instead of your abdominals.",
+      "Arching the lower back during planks or holds."
+    ],
+    "alternatives": [],
+    "tags": [
+      "core",
+      "dumbbell",
+      "compound",
+      "abs"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Medium",
+      "recommendedRest": 60
+    }
+  }
+]

@@ -1,0 +1,2280 @@
+[
+  {
+    "exerciseId": "EX_SHOULDERS_001",
+    "name": "Barbell Overhead Press",
+    "bodyParts": [
+      "Shoulders"
+    ],
+    "targetMuscles": [
+      "Anterior Deltoid"
+    ],
+    "secondaryMuscles": [
+      "Triceps Brachii",
+      "Trapezius"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Vertical Push",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand or sit upright, holding the weight at shoulder height with palms facing forward.",
+      "Brace your core and press the weight straight overhead until arms are locked.",
+      "Lower the weight back down slowly to shoulder height under control."
+    ],
+    "tips": [
+      "Avoid hyperextending your lower back at the top.",
+      "Keep your head aligned."
+    ],
+    "commonMistakes": [
+      "Arching the lower back.",
+      "Flaring the elbows wide open under heavy load."
+    ],
+    "alternatives": [],
+    "tags": [
+      "shoulders",
+      "barbell",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 5,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Medium",
+      "spineLoad": "High",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_SHOULDERS_002",
+    "name": "Standing Barbell Overhead Press",
+    "bodyParts": [
+      "Shoulders"
+    ],
+    "targetMuscles": [
+      "Anterior Deltoid"
+    ],
+    "secondaryMuscles": [
+      "Triceps Brachii",
+      "Trapezius"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Vertical Push",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand or sit upright, holding the weight at shoulder height with palms facing forward.",
+      "Brace your core and press the weight straight overhead until arms are locked.",
+      "Lower the weight back down slowly to shoulder height under control."
+    ],
+    "tips": [
+      "Avoid hyperextending your lower back at the top.",
+      "Keep your head aligned."
+    ],
+    "commonMistakes": [
+      "Arching the lower back.",
+      "Flaring the elbows wide open under heavy load."
+    ],
+    "alternatives": [],
+    "tags": [
+      "shoulders",
+      "barbell",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 5,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Medium",
+      "spineLoad": "High",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_SHOULDERS_003",
+    "name": "Seated Barbell Overhead Press",
+    "bodyParts": [
+      "Shoulders"
+    ],
+    "targetMuscles": [
+      "Anterior Deltoid"
+    ],
+    "secondaryMuscles": [
+      "Triceps Brachii",
+      "Trapezius"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Vertical Push",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand or sit upright, holding the weight at shoulder height with palms facing forward.",
+      "Brace your core and press the weight straight overhead until arms are locked.",
+      "Lower the weight back down slowly to shoulder height under control."
+    ],
+    "tips": [
+      "Avoid hyperextending your lower back at the top.",
+      "Keep your head aligned."
+    ],
+    "commonMistakes": [
+      "Arching the lower back.",
+      "Flaring the elbows wide open under heavy load."
+    ],
+    "alternatives": [],
+    "tags": [
+      "shoulders",
+      "barbell",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 5,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_SHOULDERS_004",
+    "name": "Behind-the-Neck Press",
+    "bodyParts": [
+      "Shoulders"
+    ],
+    "targetMuscles": [
+      "Anterior Deltoid"
+    ],
+    "secondaryMuscles": [
+      "Lateral Deltoid",
+      "Triceps Brachii",
+      "Trapezius"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Advanced",
+    "exerciseType": "Compound",
+    "movementPattern": "Vertical Push",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand or sit upright, holding the weight at shoulder height with palms facing forward.",
+      "Brace your core and press the weight straight overhead until arms are locked.",
+      "Lower the weight back down slowly to shoulder height under control."
+    ],
+    "tips": [
+      "Avoid hyperextending your lower back at the top.",
+      "Keep your head aligned."
+    ],
+    "commonMistakes": [
+      "Arching the lower back.",
+      "Flaring the elbows wide open under heavy load."
+    ],
+    "alternatives": [],
+    "tags": [
+      "shoulders",
+      "barbell",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 7,
+      "recoveryHours": 48,
+      "skillLevel": 3,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_SHOULDERS_005",
+    "name": "Push Press",
+    "bodyParts": [
+      "Shoulders"
+    ],
+    "targetMuscles": [
+      "Anterior Deltoid"
+    ],
+    "secondaryMuscles": [
+      "Triceps Brachii",
+      "Trapezius"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Vertical Push",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand or sit upright, holding the weight at shoulder height with palms facing forward.",
+      "Brace your core and press the weight straight overhead until arms are locked.",
+      "Lower the weight back down slowly to shoulder height under control."
+    ],
+    "tips": [
+      "Avoid hyperextending your lower back at the top.",
+      "Keep your head aligned."
+    ],
+    "commonMistakes": [
+      "Arching the lower back.",
+      "Flaring the elbows wide open under heavy load."
+    ],
+    "alternatives": [],
+    "tags": [
+      "shoulders",
+      "barbell",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 5,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_SHOULDERS_006",
+    "name": "Bradford Press",
+    "bodyParts": [
+      "Shoulders"
+    ],
+    "targetMuscles": [
+      "Anterior Deltoid"
+    ],
+    "secondaryMuscles": [
+      "Triceps Brachii",
+      "Trapezius"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Advanced",
+    "exerciseType": "Compound",
+    "movementPattern": "Vertical Push",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand or sit upright, holding the weight at shoulder height with palms facing forward.",
+      "Brace your core and press the weight straight overhead until arms are locked.",
+      "Lower the weight back down slowly to shoulder height under control."
+    ],
+    "tips": [
+      "Avoid hyperextending your lower back at the top.",
+      "Keep your head aligned."
+    ],
+    "commonMistakes": [
+      "Arching the lower back.",
+      "Flaring the elbows wide open under heavy load."
+    ],
+    "alternatives": [],
+    "tags": [
+      "shoulders",
+      "barbell",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 7,
+      "recoveryHours": 48,
+      "skillLevel": 3,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_SHOULDERS_007",
+    "name": "Z Press",
+    "bodyParts": [
+      "Shoulders"
+    ],
+    "targetMuscles": [
+      "Anterior Deltoid"
+    ],
+    "secondaryMuscles": [
+      "Triceps Brachii",
+      "Trapezius"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Advanced",
+    "exerciseType": "Compound",
+    "movementPattern": "Vertical Push",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand or sit upright, holding the weight at shoulder height with palms facing forward.",
+      "Brace your core and press the weight straight overhead until arms are locked.",
+      "Lower the weight back down slowly to shoulder height under control."
+    ],
+    "tips": [
+      "Avoid hyperextending your lower back at the top.",
+      "Keep your head aligned."
+    ],
+    "commonMistakes": [
+      "Arching the lower back.",
+      "Flaring the elbows wide open under heavy load."
+    ],
+    "alternatives": [],
+    "tags": [
+      "shoulders",
+      "barbell",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 7,
+      "recoveryHours": 48,
+      "skillLevel": 3,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_SHOULDERS_008",
+    "name": "Dumbbell Shoulder Press",
+    "bodyParts": [
+      "Shoulders"
+    ],
+    "targetMuscles": [
+      "Anterior Deltoid"
+    ],
+    "secondaryMuscles": [
+      "Triceps Brachii",
+      "Trapezius"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Vertical Push",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand or sit upright, holding the weight at shoulder height with palms facing forward.",
+      "Brace your core and press the weight straight overhead until arms are locked.",
+      "Lower the weight back down slowly to shoulder height under control."
+    ],
+    "tips": [
+      "Avoid hyperextending your lower back at the top.",
+      "Keep your head aligned."
+    ],
+    "commonMistakes": [
+      "Arching the lower back.",
+      "Flaring the elbows wide open under heavy load."
+    ],
+    "alternatives": [],
+    "tags": [
+      "shoulders",
+      "dumbbell",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_SHOULDERS_009",
+    "name": "Seated Dumbbell Shoulder Press",
+    "bodyParts": [
+      "Shoulders"
+    ],
+    "targetMuscles": [
+      "Anterior Deltoid"
+    ],
+    "secondaryMuscles": [
+      "Triceps Brachii",
+      "Trapezius"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Vertical Push",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand or sit upright, holding the weight at shoulder height with palms facing forward.",
+      "Brace your core and press the weight straight overhead until arms are locked.",
+      "Lower the weight back down slowly to shoulder height under control."
+    ],
+    "tips": [
+      "Avoid hyperextending your lower back at the top.",
+      "Keep your head aligned."
+    ],
+    "commonMistakes": [
+      "Arching the lower back.",
+      "Flaring the elbows wide open under heavy load."
+    ],
+    "alternatives": [],
+    "tags": [
+      "shoulders",
+      "dumbbell",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_SHOULDERS_010",
+    "name": "Standing Dumbbell Shoulder Press",
+    "bodyParts": [
+      "Shoulders"
+    ],
+    "targetMuscles": [
+      "Anterior Deltoid"
+    ],
+    "secondaryMuscles": [
+      "Triceps Brachii",
+      "Trapezius"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Vertical Push",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand or sit upright, holding the weight at shoulder height with palms facing forward.",
+      "Brace your core and press the weight straight overhead until arms are locked.",
+      "Lower the weight back down slowly to shoulder height under control."
+    ],
+    "tips": [
+      "Avoid hyperextending your lower back at the top.",
+      "Keep your head aligned."
+    ],
+    "commonMistakes": [
+      "Arching the lower back.",
+      "Flaring the elbows wide open under heavy load."
+    ],
+    "alternatives": [],
+    "tags": [
+      "shoulders",
+      "dumbbell",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 5,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_SHOULDERS_011",
+    "name": "Arnold Press",
+    "bodyParts": [
+      "Shoulders"
+    ],
+    "targetMuscles": [
+      "Anterior Deltoid"
+    ],
+    "secondaryMuscles": [
+      "Lateral Deltoid",
+      "Triceps Brachii"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Vertical Push",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand or sit upright, holding the weight at shoulder height with palms facing forward.",
+      "Brace your core and press the weight straight overhead until arms are locked.",
+      "Lower the weight back down slowly to shoulder height under control."
+    ],
+    "tips": [
+      "Avoid hyperextending your lower back at the top.",
+      "Keep your head aligned."
+    ],
+    "commonMistakes": [
+      "Arching the lower back.",
+      "Flaring the elbows wide open under heavy load."
+    ],
+    "alternatives": [],
+    "tags": [
+      "shoulders",
+      "dumbbell",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 5,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_SHOULDERS_012",
+    "name": "Alternating Dumbbell Shoulder Press",
+    "bodyParts": [
+      "Shoulders"
+    ],
+    "targetMuscles": [
+      "Anterior Deltoid"
+    ],
+    "secondaryMuscles": [
+      "Triceps Brachii",
+      "Trapezius"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Vertical Push",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand or sit upright, holding the weight at shoulder height with palms facing forward.",
+      "Brace your core and press the weight straight overhead until arms are locked.",
+      "Lower the weight back down slowly to shoulder height under control."
+    ],
+    "tips": [
+      "Avoid hyperextending your lower back at the top.",
+      "Keep your head aligned."
+    ],
+    "commonMistakes": [
+      "Arching the lower back.",
+      "Flaring the elbows wide open under heavy load."
+    ],
+    "alternatives": [],
+    "tags": [
+      "shoulders",
+      "dumbbell",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 5,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_SHOULDERS_013",
+    "name": "Single-Arm Dumbbell Shoulder Press",
+    "bodyParts": [
+      "Shoulders"
+    ],
+    "targetMuscles": [
+      "Anterior Deltoid"
+    ],
+    "secondaryMuscles": [
+      "Triceps Brachii",
+      "Trapezius"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Vertical Push",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand or sit upright, holding the weight at shoulder height with palms facing forward.",
+      "Brace your core and press the weight straight overhead until arms are locked.",
+      "Lower the weight back down slowly to shoulder height under control."
+    ],
+    "tips": [
+      "Avoid hyperextending your lower back at the top.",
+      "Keep your head aligned."
+    ],
+    "commonMistakes": [
+      "Arching the lower back.",
+      "Flaring the elbows wide open under heavy load."
+    ],
+    "alternatives": [],
+    "tags": [
+      "shoulders",
+      "dumbbell",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 5,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_SHOULDERS_014",
+    "name": "Neutral-Grip Dumbbell Press",
+    "bodyParts": [
+      "Shoulders"
+    ],
+    "targetMuscles": [
+      "Anterior Deltoid"
+    ],
+    "secondaryMuscles": [
+      "Triceps Brachii",
+      "Trapezius"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Vertical Push",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand or sit upright, holding the weight at shoulder height with palms facing forward.",
+      "Brace your core and press the weight straight overhead until arms are locked.",
+      "Lower the weight back down slowly to shoulder height under control."
+    ],
+    "tips": [
+      "Avoid hyperextending your lower back at the top.",
+      "Keep your head aligned."
+    ],
+    "commonMistakes": [
+      "Arching the lower back.",
+      "Flaring the elbows wide open under heavy load."
+    ],
+    "alternatives": [],
+    "tags": [
+      "shoulders",
+      "dumbbell",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_SHOULDERS_015",
+    "name": "Machine Shoulder Press",
+    "bodyParts": [
+      "Shoulders"
+    ],
+    "targetMuscles": [
+      "Anterior Deltoid"
+    ],
+    "secondaryMuscles": [
+      "Triceps Brachii",
+      "Trapezius"
+    ],
+    "equipments": [
+      "Machine"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Vertical Push",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand or sit upright, holding the weight at shoulder height with palms facing forward.",
+      "Brace your core and press the weight straight overhead until arms are locked.",
+      "Lower the weight back down slowly to shoulder height under control."
+    ],
+    "tips": [
+      "Avoid hyperextending your lower back at the top.",
+      "Keep your head aligned."
+    ],
+    "commonMistakes": [
+      "Arching the lower back.",
+      "Flaring the elbows wide open under heavy load."
+    ],
+    "alternatives": [],
+    "tags": [
+      "shoulders",
+      "machine",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_SHOULDERS_016",
+    "name": "Smith Machine Shoulder Press",
+    "bodyParts": [
+      "Shoulders"
+    ],
+    "targetMuscles": [
+      "Anterior Deltoid"
+    ],
+    "secondaryMuscles": [
+      "Triceps Brachii",
+      "Trapezius"
+    ],
+    "equipments": [
+      "Machine"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Vertical Push",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand or sit upright, holding the weight at shoulder height with palms facing forward.",
+      "Brace your core and press the weight straight overhead until arms are locked.",
+      "Lower the weight back down slowly to shoulder height under control."
+    ],
+    "tips": [
+      "Avoid hyperextending your lower back at the top.",
+      "Keep your head aligned."
+    ],
+    "commonMistakes": [
+      "Arching the lower back.",
+      "Flaring the elbows wide open under heavy load."
+    ],
+    "alternatives": [],
+    "tags": [
+      "shoulders",
+      "machine",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_SHOULDERS_017",
+    "name": "Hammer Strength Shoulder Press",
+    "bodyParts": [
+      "Shoulders"
+    ],
+    "targetMuscles": [
+      "Anterior Deltoid"
+    ],
+    "secondaryMuscles": [
+      "Triceps Brachii",
+      "Trapezius"
+    ],
+    "equipments": [
+      "Machine"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Vertical Push",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand or sit upright, holding the weight at shoulder height with palms facing forward.",
+      "Brace your core and press the weight straight overhead until arms are locked.",
+      "Lower the weight back down slowly to shoulder height under control."
+    ],
+    "tips": [
+      "Avoid hyperextending your lower back at the top.",
+      "Keep your head aligned."
+    ],
+    "commonMistakes": [
+      "Arching the lower back.",
+      "Flaring the elbows wide open under heavy load."
+    ],
+    "alternatives": [],
+    "tags": [
+      "shoulders",
+      "machine",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_SHOULDERS_018",
+    "name": "Dumbbell Lateral Raise",
+    "bodyParts": [
+      "Shoulders"
+    ],
+    "targetMuscles": [
+      "Lateral Deltoid"
+    ],
+    "secondaryMuscles": [
+      "Anterior Deltoid",
+      "Trapezius"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Lateral Raise",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand tall, holding weights at your sides with a slight bend in your elbows.",
+      "Raise your arms out to the sides until they are parallel to the floor.",
+      "Slowly lower the weights back to the starting position."
+    ],
+    "tips": [
+      "Lead with your elbows.",
+      "Keep your shoulders down and neck relaxed."
+    ],
+    "commonMistakes": [
+      "Swinging the hips to lift the weights.",
+      "Bending the elbows too much."
+    ],
+    "alternatives": [],
+    "tags": [
+      "shoulders",
+      "dumbbell",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_SHOULDERS_019",
+    "name": "Single-Arm Dumbbell Lateral Raise",
+    "bodyParts": [
+      "Shoulders"
+    ],
+    "targetMuscles": [
+      "Lateral Deltoid"
+    ],
+    "secondaryMuscles": [
+      "Anterior Deltoid",
+      "Trapezius"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Lateral Raise",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand tall, holding weights at your sides with a slight bend in your elbows.",
+      "Raise your arms out to the sides until they are parallel to the floor.",
+      "Slowly lower the weights back to the starting position."
+    ],
+    "tips": [
+      "Lead with your elbows.",
+      "Keep your shoulders down and neck relaxed."
+    ],
+    "commonMistakes": [
+      "Swinging the hips to lift the weights.",
+      "Bending the elbows too much."
+    ],
+    "alternatives": [],
+    "tags": [
+      "shoulders",
+      "dumbbell",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_SHOULDERS_020",
+    "name": "Seated Dumbbell Lateral Raise",
+    "bodyParts": [
+      "Shoulders"
+    ],
+    "targetMuscles": [
+      "Lateral Deltoid"
+    ],
+    "secondaryMuscles": [
+      "Anterior Deltoid",
+      "Trapezius"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Lateral Raise",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand tall, holding weights at your sides with a slight bend in your elbows.",
+      "Raise your arms out to the sides until they are parallel to the floor.",
+      "Slowly lower the weights back to the starting position."
+    ],
+    "tips": [
+      "Lead with your elbows.",
+      "Keep your shoulders down and neck relaxed."
+    ],
+    "commonMistakes": [
+      "Swinging the hips to lift the weights.",
+      "Bending the elbows too much."
+    ],
+    "alternatives": [],
+    "tags": [
+      "shoulders",
+      "dumbbell",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_SHOULDERS_021",
+    "name": "Leaning Dumbbell Lateral Raise",
+    "bodyParts": [
+      "Shoulders"
+    ],
+    "targetMuscles": [
+      "Lateral Deltoid"
+    ],
+    "secondaryMuscles": [
+      "Triceps Brachii",
+      "Trapezius"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Lateral Raise",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand tall, holding weights at your sides with a slight bend in your elbows.",
+      "Raise your arms out to the sides until they are parallel to the floor.",
+      "Slowly lower the weights back to the starting position."
+    ],
+    "tips": [
+      "Lead with your elbows.",
+      "Keep your shoulders down and neck relaxed."
+    ],
+    "commonMistakes": [
+      "Swinging the hips to lift the weights.",
+      "Bending the elbows too much."
+    ],
+    "alternatives": [],
+    "tags": [
+      "shoulders",
+      "dumbbell",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 5,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_SHOULDERS_022",
+    "name": "Incline Dumbbell Lateral Raise",
+    "bodyParts": [
+      "Shoulders"
+    ],
+    "targetMuscles": [
+      "Lateral Deltoid"
+    ],
+    "secondaryMuscles": [
+      "Triceps Brachii",
+      "Trapezius"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Lateral Raise",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand tall, holding weights at your sides with a slight bend in your elbows.",
+      "Raise your arms out to the sides until they are parallel to the floor.",
+      "Slowly lower the weights back to the starting position."
+    ],
+    "tips": [
+      "Lead with your elbows.",
+      "Keep your shoulders down and neck relaxed."
+    ],
+    "commonMistakes": [
+      "Swinging the hips to lift the weights.",
+      "Bending the elbows too much."
+    ],
+    "alternatives": [],
+    "tags": [
+      "shoulders",
+      "dumbbell",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 5,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_SHOULDERS_023",
+    "name": "Cable Lateral Raise",
+    "bodyParts": [
+      "Shoulders"
+    ],
+    "targetMuscles": [
+      "Lateral Deltoid"
+    ],
+    "secondaryMuscles": [
+      "Triceps Brachii",
+      "Trapezius"
+    ],
+    "equipments": [
+      "Cable"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Lateral Raise",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand tall, holding weights at your sides with a slight bend in your elbows.",
+      "Raise your arms out to the sides until they are parallel to the floor.",
+      "Slowly lower the weights back to the starting position."
+    ],
+    "tips": [
+      "Lead with your elbows.",
+      "Keep your shoulders down and neck relaxed."
+    ],
+    "commonMistakes": [
+      "Swinging the hips to lift the weights.",
+      "Bending the elbows too much."
+    ],
+    "alternatives": [],
+    "tags": [
+      "shoulders",
+      "cable",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_SHOULDERS_024",
+    "name": "Single-Arm Cable Lateral Raise",
+    "bodyParts": [
+      "Shoulders"
+    ],
+    "targetMuscles": [
+      "Lateral Deltoid"
+    ],
+    "secondaryMuscles": [
+      "Triceps Brachii",
+      "Trapezius"
+    ],
+    "equipments": [
+      "Cable"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Lateral Raise",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand tall, holding weights at your sides with a slight bend in your elbows.",
+      "Raise your arms out to the sides until they are parallel to the floor.",
+      "Slowly lower the weights back to the starting position."
+    ],
+    "tips": [
+      "Lead with your elbows.",
+      "Keep your shoulders down and neck relaxed."
+    ],
+    "commonMistakes": [
+      "Swinging the hips to lift the weights.",
+      "Bending the elbows too much."
+    ],
+    "alternatives": [],
+    "tags": [
+      "shoulders",
+      "cable",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_SHOULDERS_025",
+    "name": "Behind-the-Back Cable Lateral Raise",
+    "bodyParts": [
+      "Shoulders"
+    ],
+    "targetMuscles": [
+      "Lateral Deltoid"
+    ],
+    "secondaryMuscles": [
+      "Triceps Brachii",
+      "Trapezius"
+    ],
+    "equipments": [
+      "Cable"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Lateral Raise",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand tall, holding weights at your sides with a slight bend in your elbows.",
+      "Raise your arms out to the sides until they are parallel to the floor.",
+      "Slowly lower the weights back to the starting position."
+    ],
+    "tips": [
+      "Lead with your elbows.",
+      "Keep your shoulders down and neck relaxed."
+    ],
+    "commonMistakes": [
+      "Swinging the hips to lift the weights.",
+      "Bending the elbows too much."
+    ],
+    "alternatives": [],
+    "tags": [
+      "shoulders",
+      "cable",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 5,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_SHOULDERS_026",
+    "name": "Cable Y Raise",
+    "bodyParts": [
+      "Shoulders"
+    ],
+    "targetMuscles": [
+      "Lateral Deltoid"
+    ],
+    "secondaryMuscles": [
+      "Triceps Brachii",
+      "Trapezius"
+    ],
+    "equipments": [
+      "Cable"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Lateral Raise",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand tall, holding weights at your sides with a slight bend in your elbows.",
+      "Raise your arms out to the sides until they are parallel to the floor.",
+      "Slowly lower the weights back to the starting position."
+    ],
+    "tips": [
+      "Lead with your elbows.",
+      "Keep your shoulders down and neck relaxed."
+    ],
+    "commonMistakes": [
+      "Swinging the hips to lift the weights.",
+      "Bending the elbows too much."
+    ],
+    "alternatives": [],
+    "tags": [
+      "shoulders",
+      "cable",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 5,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_SHOULDERS_027",
+    "name": "Machine Lateral Raise",
+    "bodyParts": [
+      "Shoulders"
+    ],
+    "targetMuscles": [
+      "Lateral Deltoid"
+    ],
+    "secondaryMuscles": [
+      "Triceps Brachii",
+      "Trapezius"
+    ],
+    "equipments": [
+      "Machine"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Lateral Raise",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand tall, holding weights at your sides with a slight bend in your elbows.",
+      "Raise your arms out to the sides until they are parallel to the floor.",
+      "Slowly lower the weights back to the starting position."
+    ],
+    "tips": [
+      "Lead with your elbows.",
+      "Keep your shoulders down and neck relaxed."
+    ],
+    "commonMistakes": [
+      "Swinging the hips to lift the weights.",
+      "Bending the elbows too much."
+    ],
+    "alternatives": [],
+    "tags": [
+      "shoulders",
+      "machine",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_SHOULDERS_028",
+    "name": "Dumbbell Front Raise",
+    "bodyParts": [
+      "Shoulders"
+    ],
+    "targetMuscles": [
+      "Anterior Deltoid"
+    ],
+    "secondaryMuscles": [
+      "Triceps Brachii",
+      "Trapezius"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Front Raise",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand tall with the weight in front of your thighs.",
+      "Raise the weight straight out in front of you until your arms are parallel to the floor.",
+      "Slowly lower the weight back to your thighs."
+    ],
+    "tips": [
+      "Avoid shrugging your shoulders to prevent dominant trap usage.",
+      "Use a weight you can control without swinging your body."
+    ],
+    "commonMistakes": [
+      "Using excessive body momentum.",
+      "Lifting the weight too high, which puts unnecessary stress on the shoulder joint."
+    ],
+    "alternatives": [],
+    "tags": [
+      "shoulders",
+      "dumbbell",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_SHOULDERS_029",
+    "name": "Alternating Dumbbell Front Raise",
+    "bodyParts": [
+      "Shoulders"
+    ],
+    "targetMuscles": [
+      "Anterior Deltoid"
+    ],
+    "secondaryMuscles": [
+      "Triceps Brachii",
+      "Trapezius"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Front Raise",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand tall with the weight in front of your thighs.",
+      "Raise the weight straight out in front of you until your arms are parallel to the floor.",
+      "Slowly lower the weight back to your thighs."
+    ],
+    "tips": [
+      "Avoid shrugging your shoulders to prevent dominant trap usage.",
+      "Use a weight you can control without swinging your body."
+    ],
+    "commonMistakes": [
+      "Using excessive body momentum.",
+      "Lifting the weight too high, which puts unnecessary stress on the shoulder joint."
+    ],
+    "alternatives": [],
+    "tags": [
+      "shoulders",
+      "dumbbell",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_SHOULDERS_030",
+    "name": "Plate Front Raise",
+    "bodyParts": [
+      "Shoulders"
+    ],
+    "targetMuscles": [
+      "Anterior Deltoid"
+    ],
+    "secondaryMuscles": [
+      "Triceps Brachii",
+      "Trapezius"
+    ],
+    "equipments": [
+      "Other"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Front Raise",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand tall with the weight in front of your thighs.",
+      "Raise the weight straight out in front of you until your arms are parallel to the floor.",
+      "Slowly lower the weight back to your thighs."
+    ],
+    "tips": [
+      "Avoid shrugging your shoulders to prevent dominant trap usage.",
+      "Use a weight you can control without swinging your body."
+    ],
+    "commonMistakes": [
+      "Using excessive body momentum.",
+      "Lifting the weight too high, which puts unnecessary stress on the shoulder joint."
+    ],
+    "alternatives": [],
+    "tags": [
+      "shoulders",
+      "other",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_SHOULDERS_031",
+    "name": "Barbell Front Raise",
+    "bodyParts": [
+      "Shoulders"
+    ],
+    "targetMuscles": [
+      "Anterior Deltoid"
+    ],
+    "secondaryMuscles": [
+      "Triceps Brachii",
+      "Trapezius"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Front Raise",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand tall with the weight in front of your thighs.",
+      "Raise the weight straight out in front of you until your arms are parallel to the floor.",
+      "Slowly lower the weight back to your thighs."
+    ],
+    "tips": [
+      "Avoid shrugging your shoulders to prevent dominant trap usage.",
+      "Use a weight you can control without swinging your body."
+    ],
+    "commonMistakes": [
+      "Using excessive body momentum.",
+      "Lifting the weight too high, which puts unnecessary stress on the shoulder joint."
+    ],
+    "alternatives": [],
+    "tags": [
+      "shoulders",
+      "barbell",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 5,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_SHOULDERS_032",
+    "name": "Cable Front Raise",
+    "bodyParts": [
+      "Shoulders"
+    ],
+    "targetMuscles": [
+      "Anterior Deltoid"
+    ],
+    "secondaryMuscles": [
+      "Triceps Brachii",
+      "Trapezius"
+    ],
+    "equipments": [
+      "Cable"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Front Raise",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand tall with the weight in front of your thighs.",
+      "Raise the weight straight out in front of you until your arms are parallel to the floor.",
+      "Slowly lower the weight back to your thighs."
+    ],
+    "tips": [
+      "Avoid shrugging your shoulders to prevent dominant trap usage.",
+      "Use a weight you can control without swinging your body."
+    ],
+    "commonMistakes": [
+      "Using excessive body momentum.",
+      "Lifting the weight too high, which puts unnecessary stress on the shoulder joint."
+    ],
+    "alternatives": [],
+    "tags": [
+      "shoulders",
+      "cable",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_SHOULDERS_033",
+    "name": "Rope Front Raise",
+    "bodyParts": [
+      "Shoulders"
+    ],
+    "targetMuscles": [
+      "Anterior Deltoid"
+    ],
+    "secondaryMuscles": [
+      "Triceps Brachii",
+      "Trapezius"
+    ],
+    "equipments": [
+      "Cable"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Front Raise",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand tall with the weight in front of your thighs.",
+      "Raise the weight straight out in front of you until your arms are parallel to the floor.",
+      "Slowly lower the weight back to your thighs."
+    ],
+    "tips": [
+      "Avoid shrugging your shoulders to prevent dominant trap usage.",
+      "Use a weight you can control without swinging your body."
+    ],
+    "commonMistakes": [
+      "Using excessive body momentum.",
+      "Lifting the weight too high, which puts unnecessary stress on the shoulder joint."
+    ],
+    "alternatives": [],
+    "tags": [
+      "shoulders",
+      "cable",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_SHOULDERS_034",
+    "name": "Reverse Pec Deck Fly",
+    "bodyParts": [
+      "Shoulders"
+    ],
+    "targetMuscles": [
+      "Rear Deltoid"
+    ],
+    "secondaryMuscles": [
+      "Trapezius",
+      "Rhomboids"
+    ],
+    "equipments": [
+      "Machine"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Fly",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare for the reverse pec deck fly.",
+      "Ensure proper alignment and engage your core.",
+      "Perform the movement strictly focusing on the shoulder muscles.",
+      "Slowly lower to the starting position."
+    ],
+    "tips": [
+      "Avoid shrugging your shoulders to prevent dominant trap usage.",
+      "Use a weight you can control without swinging your body."
+    ],
+    "commonMistakes": [
+      "Using excessive body momentum.",
+      "Lifting the weight too high, which puts unnecessary stress on the shoulder joint."
+    ],
+    "alternatives": [],
+    "tags": [
+      "shoulders",
+      "machine",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_SHOULDERS_035",
+    "name": "Bent-Over Dumbbell Reverse Fly",
+    "bodyParts": [
+      "Shoulders"
+    ],
+    "targetMuscles": [
+      "Rear Deltoid"
+    ],
+    "secondaryMuscles": [
+      "Trapezius",
+      "Rhomboids"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Fly",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare for the bent-over dumbbell reverse fly.",
+      "Ensure proper alignment and engage your core.",
+      "Perform the movement strictly focusing on the shoulder muscles.",
+      "Slowly lower to the starting position."
+    ],
+    "tips": [
+      "Avoid shrugging your shoulders to prevent dominant trap usage.",
+      "Use a weight you can control without swinging your body."
+    ],
+    "commonMistakes": [
+      "Using excessive body momentum.",
+      "Lifting the weight too high, which puts unnecessary stress on the shoulder joint."
+    ],
+    "alternatives": [],
+    "tags": [
+      "shoulders",
+      "dumbbell",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_SHOULDERS_036",
+    "name": "Cable Reverse Fly",
+    "bodyParts": [
+      "Shoulders"
+    ],
+    "targetMuscles": [
+      "Rear Deltoid"
+    ],
+    "secondaryMuscles": [
+      "Trapezius",
+      "Rhomboids"
+    ],
+    "equipments": [
+      "Cable"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Fly",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare for the cable reverse fly.",
+      "Ensure proper alignment and engage your core.",
+      "Perform the movement strictly focusing on the shoulder muscles.",
+      "Slowly lower to the starting position."
+    ],
+    "tips": [
+      "Avoid shrugging your shoulders to prevent dominant trap usage.",
+      "Use a weight you can control without swinging your body."
+    ],
+    "commonMistakes": [
+      "Using excessive body momentum.",
+      "Lifting the weight too high, which puts unnecessary stress on the shoulder joint."
+    ],
+    "alternatives": [],
+    "tags": [
+      "shoulders",
+      "cable",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_SHOULDERS_037",
+    "name": "Face Pull",
+    "bodyParts": [
+      "Shoulders"
+    ],
+    "targetMuscles": [
+      "Rear Deltoid"
+    ],
+    "secondaryMuscles": [
+      "Trapezius",
+      "Lateral Deltoid"
+    ],
+    "equipments": [
+      "Cable"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Horizontal Pull",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare for the face pull.",
+      "Ensure proper alignment and engage your core.",
+      "Perform the movement strictly focusing on the shoulder muscles.",
+      "Slowly lower to the starting position."
+    ],
+    "tips": [
+      "Avoid shrugging your shoulders to prevent dominant trap usage.",
+      "Use a weight you can control without swinging your body."
+    ],
+    "commonMistakes": [
+      "Using excessive body momentum.",
+      "Lifting the weight too high, which puts unnecessary stress on the shoulder joint."
+    ],
+    "alternatives": [],
+    "tags": [
+      "shoulders",
+      "cable",
+      "compound",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_SHOULDERS_038",
+    "name": "Band Pull-Apart",
+    "bodyParts": [
+      "Shoulders"
+    ],
+    "targetMuscles": [
+      "Rear Deltoid"
+    ],
+    "secondaryMuscles": [
+      "Trapezius",
+      "Rhomboids"
+    ],
+    "equipments": [
+      "Other"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Fly",
+    "forceType": "Pull",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare for the band pull-apart.",
+      "Ensure proper alignment and engage your core.",
+      "Perform the movement strictly focusing on the shoulder muscles.",
+      "Slowly lower to the starting position."
+    ],
+    "tips": [
+      "Avoid shrugging your shoulders to prevent dominant trap usage.",
+      "Use a weight you can control without swinging your body."
+    ],
+    "commonMistakes": [
+      "Using excessive body momentum.",
+      "Lifting the weight too high, which puts unnecessary stress on the shoulder joint."
+    ],
+    "alternatives": [],
+    "tags": [
+      "shoulders",
+      "other",
+      "isolation",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 3,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_SHOULDERS_039",
+    "name": "Cable Upright Row",
+    "bodyParts": [
+      "Shoulders"
+    ],
+    "targetMuscles": [
+      "Lateral Deltoid"
+    ],
+    "secondaryMuscles": [
+      "Trapezius",
+      "Biceps Brachii"
+    ],
+    "equipments": [
+      "Cable"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Pull",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare for the cable upright row.",
+      "Ensure proper alignment and engage your core.",
+      "Perform the movement strictly focusing on the shoulder muscles.",
+      "Slowly lower to the starting position."
+    ],
+    "tips": [
+      "Avoid shrugging your shoulders to prevent dominant trap usage.",
+      "Use a weight you can control without swinging your body."
+    ],
+    "commonMistakes": [
+      "Using excessive body momentum.",
+      "Lifting the weight too high, which puts unnecessary stress on the shoulder joint."
+    ],
+    "alternatives": [],
+    "tags": [
+      "shoulders",
+      "cable",
+      "compound",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 5,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_SHOULDERS_040",
+    "name": "Barbell Upright Row",
+    "bodyParts": [
+      "Shoulders"
+    ],
+    "targetMuscles": [
+      "Lateral Deltoid"
+    ],
+    "secondaryMuscles": [
+      "Trapezius",
+      "Biceps Brachii"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Pull",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare for the barbell upright row.",
+      "Ensure proper alignment and engage your core.",
+      "Perform the movement strictly focusing on the shoulder muscles.",
+      "Slowly lower to the starting position."
+    ],
+    "tips": [
+      "Avoid shrugging your shoulders to prevent dominant trap usage.",
+      "Use a weight you can control without swinging your body."
+    ],
+    "commonMistakes": [
+      "Using excessive body momentum.",
+      "Lifting the weight too high, which puts unnecessary stress on the shoulder joint."
+    ],
+    "alternatives": [],
+    "tags": [
+      "shoulders",
+      "barbell",
+      "compound",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 5,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_SHOULDERS_041",
+    "name": "EZ Bar Upright Row",
+    "bodyParts": [
+      "Shoulders"
+    ],
+    "targetMuscles": [
+      "Lateral Deltoid"
+    ],
+    "secondaryMuscles": [
+      "Trapezius",
+      "Biceps Brachii"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Pull",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare for the ez bar upright row.",
+      "Ensure proper alignment and engage your core.",
+      "Perform the movement strictly focusing on the shoulder muscles.",
+      "Slowly lower to the starting position."
+    ],
+    "tips": [
+      "Avoid shrugging your shoulders to prevent dominant trap usage.",
+      "Use a weight you can control without swinging your body."
+    ],
+    "commonMistakes": [
+      "Using excessive body momentum.",
+      "Lifting the weight too high, which puts unnecessary stress on the shoulder joint."
+    ],
+    "alternatives": [],
+    "tags": [
+      "shoulders",
+      "barbell",
+      "compound",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 5,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_SHOULDERS_042",
+    "name": "Dumbbell Upright Row",
+    "bodyParts": [
+      "Shoulders"
+    ],
+    "targetMuscles": [
+      "Lateral Deltoid"
+    ],
+    "secondaryMuscles": [
+      "Trapezius",
+      "Biceps Brachii"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Pull",
+    "forceType": "Pull",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Prepare for the dumbbell upright row.",
+      "Ensure proper alignment and engage your core.",
+      "Perform the movement strictly focusing on the shoulder muscles.",
+      "Slowly lower to the starting position."
+    ],
+    "tips": [
+      "Avoid shrugging your shoulders to prevent dominant trap usage.",
+      "Use a weight you can control without swinging your body."
+    ],
+    "commonMistakes": [
+      "Using excessive body momentum.",
+      "Lifting the weight too high, which puts unnecessary stress on the shoulder joint."
+    ],
+    "alternatives": [],
+    "tags": [
+      "shoulders",
+      "dumbbell",
+      "compound",
+      "pull"
+    ],
+    "ai": {
+      "fatigueScore": 5,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  }
+]

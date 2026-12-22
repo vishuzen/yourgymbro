@@ -1,0 +1,1648 @@
+[
+  {
+    "exerciseId": "EX_TRICEPS_001",
+    "name": "Close-Grip Bench Press",
+    "bodyParts": [
+      "Triceps"
+    ],
+    "targetMuscles": [
+      "Triceps Brachii"
+    ],
+    "secondaryMuscles": [
+      "Anterior Deltoid",
+      "Pectoralis Major"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Horizontal Push",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the close-grip bench press.",
+      "Keep your upper arms locked and stationary next to your body/head.",
+      "Extend your elbows to press/push the load until your arms are straight.",
+      "Slowly return to the starting position, maintaining tension."
+    ],
+    "tips": [
+      "Focus on moving only the forearm; keep your shoulder and upper arm still.",
+      "Squeeze the triceps hard at full extension."
+    ],
+    "commonMistakes": [
+      "Flaring the elbows out wide.",
+      "Using shoulder/chest momentum to push the weight down."
+    ],
+    "alternatives": [],
+    "tags": [
+      "triceps",
+      "barbell",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_TRICEPS_002",
+    "name": "Close-Grip Smith Machine Bench Press",
+    "bodyParts": [
+      "Triceps"
+    ],
+    "targetMuscles": [
+      "Triceps Brachii"
+    ],
+    "secondaryMuscles": [
+      "Anterior Deltoid",
+      "Pectoralis Major"
+    ],
+    "equipments": [
+      "Machine"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Horizontal Push",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the close-grip smith machine bench press.",
+      "Keep your upper arms locked and stationary next to your body/head.",
+      "Extend your elbows to press/push the load until your arms are straight.",
+      "Slowly return to the starting position, maintaining tension."
+    ],
+    "tips": [
+      "Focus on moving only the forearm; keep your shoulder and upper arm still.",
+      "Squeeze the triceps hard at full extension."
+    ],
+    "commonMistakes": [
+      "Flaring the elbows out wide.",
+      "Using shoulder/chest momentum to push the weight down."
+    ],
+    "alternatives": [],
+    "tags": [
+      "triceps",
+      "machine",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_TRICEPS_003",
+    "name": "JM Press",
+    "bodyParts": [
+      "Triceps"
+    ],
+    "targetMuscles": [
+      "Triceps Brachii"
+    ],
+    "secondaryMuscles": [
+      "Anterior Deltoid",
+      "Pectoralis Major"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Advanced",
+    "exerciseType": "Compound",
+    "movementPattern": "Horizontal Push",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the jm press.",
+      "Keep your upper arms locked and stationary next to your body/head.",
+      "Extend your elbows to press/push the load until your arms are straight.",
+      "Slowly return to the starting position, maintaining tension."
+    ],
+    "tips": [
+      "Focus on moving only the forearm; keep your shoulder and upper arm still.",
+      "Squeeze the triceps hard at full extension."
+    ],
+    "commonMistakes": [
+      "Flaring the elbows out wide.",
+      "Using shoulder/chest momentum to push the weight down."
+    ],
+    "alternatives": [],
+    "tags": [
+      "triceps",
+      "barbell",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 6,
+      "recoveryHours": 48,
+      "skillLevel": 3,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_TRICEPS_004",
+    "name": "Barbell Skull Crusher",
+    "bodyParts": [
+      "Triceps"
+    ],
+    "targetMuscles": [
+      "Triceps Brachii Long Head"
+    ],
+    "secondaryMuscles": [
+      "Anterior Deltoid",
+      "Pectoralis Major"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Extension",
+    "forceType": "Push",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Lie flat on the bench holding the bar/dumbbell straight above your shoulders.",
+      "Bend at the elbows to lower the weight toward your forehead/behind your head.",
+      "Drive the weight back up to the starting position by extending your elbows."
+    ],
+    "tips": [
+      "Focus on moving only the forearm; keep your shoulder and upper arm still.",
+      "Squeeze the triceps hard at full extension.",
+      "Keep your elbows pointing straight forward, not outward."
+    ],
+    "commonMistakes": [
+      "Flaring the elbows out wide.",
+      "Using shoulder/chest momentum to push the weight down."
+    ],
+    "alternatives": [],
+    "tags": [
+      "triceps",
+      "barbell",
+      "isolation",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_TRICEPS_005",
+    "name": "EZ Bar Skull Crusher",
+    "bodyParts": [
+      "Triceps"
+    ],
+    "targetMuscles": [
+      "Triceps Brachii Long Head"
+    ],
+    "secondaryMuscles": [
+      "Anterior Deltoid",
+      "Pectoralis Major"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Extension",
+    "forceType": "Push",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Lie flat on the bench holding the bar/dumbbell straight above your shoulders.",
+      "Bend at the elbows to lower the weight toward your forehead/behind your head.",
+      "Drive the weight back up to the starting position by extending your elbows."
+    ],
+    "tips": [
+      "Focus on moving only the forearm; keep your shoulder and upper arm still.",
+      "Squeeze the triceps hard at full extension.",
+      "Keep your elbows pointing straight forward, not outward."
+    ],
+    "commonMistakes": [
+      "Flaring the elbows out wide.",
+      "Using shoulder/chest momentum to push the weight down."
+    ],
+    "alternatives": [],
+    "tags": [
+      "triceps",
+      "barbell",
+      "isolation",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_TRICEPS_006",
+    "name": "Decline Skull Crusher",
+    "bodyParts": [
+      "Triceps"
+    ],
+    "targetMuscles": [
+      "Triceps Brachii Long Head"
+    ],
+    "secondaryMuscles": [
+      "Anterior Deltoid",
+      "Pectoralis Major"
+    ],
+    "equipments": [
+      "Barbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Extension",
+    "forceType": "Push",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Lie flat on the bench holding the bar/dumbbell straight above your shoulders.",
+      "Bend at the elbows to lower the weight toward your forehead/behind your head.",
+      "Drive the weight back up to the starting position by extending your elbows."
+    ],
+    "tips": [
+      "Focus on moving only the forearm; keep your shoulder and upper arm still.",
+      "Squeeze the triceps hard at full extension.",
+      "Keep your elbows pointing straight forward, not outward."
+    ],
+    "commonMistakes": [
+      "Flaring the elbows out wide.",
+      "Using shoulder/chest momentum to push the weight down."
+    ],
+    "alternatives": [],
+    "tags": [
+      "triceps",
+      "barbell",
+      "isolation",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_TRICEPS_007",
+    "name": "Lying Dumbbell Triceps Extension",
+    "bodyParts": [
+      "Triceps"
+    ],
+    "targetMuscles": [
+      "Triceps Brachii Long Head"
+    ],
+    "secondaryMuscles": [
+      "Anterior Deltoid",
+      "Pectoralis Major"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Extension",
+    "forceType": "Push",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the lying dumbbell triceps extension.",
+      "Keep your upper arms locked and stationary next to your body/head.",
+      "Extend your elbows to press/push the load until your arms are straight.",
+      "Slowly return to the starting position, maintaining tension."
+    ],
+    "tips": [
+      "Focus on moving only the forearm; keep your shoulder and upper arm still.",
+      "Squeeze the triceps hard at full extension."
+    ],
+    "commonMistakes": [
+      "Flaring the elbows out wide.",
+      "Using shoulder/chest momentum to push the weight down."
+    ],
+    "alternatives": [],
+    "tags": [
+      "triceps",
+      "dumbbell",
+      "isolation",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_TRICEPS_008",
+    "name": "Seated Dumbbell Overhead Triceps Extension",
+    "bodyParts": [
+      "Triceps"
+    ],
+    "targetMuscles": [
+      "Triceps Brachii Long Head"
+    ],
+    "secondaryMuscles": [
+      "Anterior Deltoid",
+      "Pectoralis Major"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Extension",
+    "forceType": "Push",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the seated dumbbell overhead triceps extension.",
+      "Keep your upper arms locked and stationary next to your body/head.",
+      "Extend your elbows to press/push the load until your arms are straight.",
+      "Slowly return to the starting position, maintaining tension."
+    ],
+    "tips": [
+      "Focus on moving only the forearm; keep your shoulder and upper arm still.",
+      "Squeeze the triceps hard at full extension."
+    ],
+    "commonMistakes": [
+      "Flaring the elbows out wide.",
+      "Using shoulder/chest momentum to push the weight down."
+    ],
+    "alternatives": [],
+    "tags": [
+      "triceps",
+      "dumbbell",
+      "isolation",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_TRICEPS_009",
+    "name": "Standing Dumbbell Overhead Triceps Extension",
+    "bodyParts": [
+      "Triceps"
+    ],
+    "targetMuscles": [
+      "Triceps Brachii Long Head"
+    ],
+    "secondaryMuscles": [
+      "Anterior Deltoid",
+      "Pectoralis Major"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Extension",
+    "forceType": "Push",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the standing dumbbell overhead triceps extension.",
+      "Keep your upper arms locked and stationary next to your body/head.",
+      "Extend your elbows to press/push the load until your arms are straight.",
+      "Slowly return to the starting position, maintaining tension."
+    ],
+    "tips": [
+      "Focus on moving only the forearm; keep your shoulder and upper arm still.",
+      "Squeeze the triceps hard at full extension."
+    ],
+    "commonMistakes": [
+      "Flaring the elbows out wide.",
+      "Using shoulder/chest momentum to push the weight down."
+    ],
+    "alternatives": [],
+    "tags": [
+      "triceps",
+      "dumbbell",
+      "isolation",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_TRICEPS_010",
+    "name": "Single-Arm Dumbbell Overhead Extension",
+    "bodyParts": [
+      "Triceps"
+    ],
+    "targetMuscles": [
+      "Triceps Brachii Long Head"
+    ],
+    "secondaryMuscles": [
+      "Anterior Deltoid",
+      "Pectoralis Major"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Extension",
+    "forceType": "Push",
+    "mechanic": "Isolation",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the single-arm dumbbell overhead extension.",
+      "Keep your upper arms locked and stationary next to your body/head.",
+      "Extend your elbows to press/push the load until your arms are straight.",
+      "Slowly return to the starting position, maintaining tension."
+    ],
+    "tips": [
+      "Focus on moving only the forearm; keep your shoulder and upper arm still.",
+      "Squeeze the triceps hard at full extension."
+    ],
+    "commonMistakes": [
+      "Flaring the elbows out wide.",
+      "Using shoulder/chest momentum to push the weight down."
+    ],
+    "alternatives": [],
+    "tags": [
+      "triceps",
+      "dumbbell",
+      "isolation",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_TRICEPS_011",
+    "name": "Dumbbell Tate Press",
+    "bodyParts": [
+      "Triceps"
+    ],
+    "targetMuscles": [
+      "Triceps Brachii Lateral Head"
+    ],
+    "secondaryMuscles": [
+      "Anterior Deltoid",
+      "Pectoralis Major"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Extension",
+    "forceType": "Push",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the dumbbell tate press.",
+      "Keep your upper arms locked and stationary next to your body/head.",
+      "Extend your elbows to press/push the load until your arms are straight.",
+      "Slowly return to the starting position, maintaining tension."
+    ],
+    "tips": [
+      "Focus on moving only the forearm; keep your shoulder and upper arm still.",
+      "Squeeze the triceps hard at full extension."
+    ],
+    "commonMistakes": [
+      "Flaring the elbows out wide.",
+      "Using shoulder/chest momentum to push the weight down."
+    ],
+    "alternatives": [],
+    "tags": [
+      "triceps",
+      "dumbbell",
+      "isolation",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_TRICEPS_012",
+    "name": "Dumbbell Triceps Kickback",
+    "bodyParts": [
+      "Triceps"
+    ],
+    "targetMuscles": [
+      "Triceps Brachii Lateral Head"
+    ],
+    "secondaryMuscles": [
+      "Anterior Deltoid",
+      "Pectoralis Major"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Extension",
+    "forceType": "Push",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the dumbbell triceps kickback.",
+      "Keep your upper arms locked and stationary next to your body/head.",
+      "Extend your elbows to press/push the load until your arms are straight.",
+      "Slowly return to the starting position, maintaining tension."
+    ],
+    "tips": [
+      "Focus on moving only the forearm; keep your shoulder and upper arm still.",
+      "Squeeze the triceps hard at full extension."
+    ],
+    "commonMistakes": [
+      "Flaring the elbows out wide.",
+      "Using shoulder/chest momentum to push the weight down."
+    ],
+    "alternatives": [],
+    "tags": [
+      "triceps",
+      "dumbbell",
+      "isolation",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_TRICEPS_013",
+    "name": "Single-Arm Dumbbell Kickback",
+    "bodyParts": [
+      "Triceps"
+    ],
+    "targetMuscles": [
+      "Triceps Brachii Lateral Head"
+    ],
+    "secondaryMuscles": [
+      "Anterior Deltoid",
+      "Pectoralis Major"
+    ],
+    "equipments": [
+      "Dumbbell"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Extension",
+    "forceType": "Push",
+    "mechanic": "Isolation",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the single-arm dumbbell kickback.",
+      "Keep your upper arms locked and stationary next to your body/head.",
+      "Extend your elbows to press/push the load until your arms are straight.",
+      "Slowly return to the starting position, maintaining tension."
+    ],
+    "tips": [
+      "Focus on moving only the forearm; keep your shoulder and upper arm still.",
+      "Squeeze the triceps hard at full extension."
+    ],
+    "commonMistakes": [
+      "Flaring the elbows out wide.",
+      "Using shoulder/chest momentum to push the weight down."
+    ],
+    "alternatives": [],
+    "tags": [
+      "triceps",
+      "dumbbell",
+      "isolation",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_TRICEPS_014",
+    "name": "Cable Triceps Pushdown",
+    "bodyParts": [
+      "Triceps"
+    ],
+    "targetMuscles": [
+      "Triceps Brachii Lateral Head"
+    ],
+    "secondaryMuscles": [
+      "Anterior Deltoid",
+      "Pectoralis Major"
+    ],
+    "equipments": [
+      "Cable"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Extension",
+    "forceType": "Push",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand facing the cable machine, holding the handle/rope at chest height.",
+      "Pin your elbows to your sides and brace your core.",
+      "Push the cable down by extending your elbows until your arms are straight.",
+      "Slowly allow the cable to return to the starting position."
+    ],
+    "tips": [
+      "Focus on moving only the forearm; keep your shoulder and upper arm still.",
+      "Squeeze the triceps hard at full extension."
+    ],
+    "commonMistakes": [
+      "Flaring the elbows out wide.",
+      "Using shoulder/chest momentum to push the weight down."
+    ],
+    "alternatives": [],
+    "tags": [
+      "triceps",
+      "cable",
+      "isolation",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_TRICEPS_015",
+    "name": "Rope Triceps Pushdown",
+    "bodyParts": [
+      "Triceps"
+    ],
+    "targetMuscles": [
+      "Triceps Brachii Lateral Head"
+    ],
+    "secondaryMuscles": [
+      "Anterior Deltoid",
+      "Pectoralis Major"
+    ],
+    "equipments": [
+      "Cable"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Extension",
+    "forceType": "Push",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand facing the cable machine, holding the handle/rope at chest height.",
+      "Pin your elbows to your sides and brace your core.",
+      "Push the cable down by extending your elbows until your arms are straight.",
+      "Slowly allow the cable to return to the starting position."
+    ],
+    "tips": [
+      "Focus on moving only the forearm; keep your shoulder and upper arm still.",
+      "Squeeze the triceps hard at full extension."
+    ],
+    "commonMistakes": [
+      "Flaring the elbows out wide.",
+      "Using shoulder/chest momentum to push the weight down."
+    ],
+    "alternatives": [],
+    "tags": [
+      "triceps",
+      "cable",
+      "isolation",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_TRICEPS_016",
+    "name": "Reverse-Grip Cable Pushdown",
+    "bodyParts": [
+      "Triceps"
+    ],
+    "targetMuscles": [
+      "Triceps Brachii"
+    ],
+    "secondaryMuscles": [
+      "Anterior Deltoid",
+      "Pectoralis Major"
+    ],
+    "equipments": [
+      "Cable"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Extension",
+    "forceType": "Push",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand facing the cable machine, holding the handle/rope at chest height.",
+      "Pin your elbows to your sides and brace your core.",
+      "Push the cable down by extending your elbows until your arms are straight.",
+      "Slowly allow the cable to return to the starting position."
+    ],
+    "tips": [
+      "Focus on moving only the forearm; keep your shoulder and upper arm still.",
+      "Squeeze the triceps hard at full extension."
+    ],
+    "commonMistakes": [
+      "Flaring the elbows out wide.",
+      "Using shoulder/chest momentum to push the weight down."
+    ],
+    "alternatives": [],
+    "tags": [
+      "triceps",
+      "cable",
+      "isolation",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_TRICEPS_017",
+    "name": "Single-Arm Cable Pushdown",
+    "bodyParts": [
+      "Triceps"
+    ],
+    "targetMuscles": [
+      "Triceps Brachii Lateral Head"
+    ],
+    "secondaryMuscles": [
+      "Anterior Deltoid",
+      "Pectoralis Major"
+    ],
+    "equipments": [
+      "Cable"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Extension",
+    "forceType": "Push",
+    "mechanic": "Isolation",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand facing the cable machine, holding the handle/rope at chest height.",
+      "Pin your elbows to your sides and brace your core.",
+      "Push the cable down by extending your elbows until your arms are straight.",
+      "Slowly allow the cable to return to the starting position."
+    ],
+    "tips": [
+      "Focus on moving only the forearm; keep your shoulder and upper arm still.",
+      "Squeeze the triceps hard at full extension."
+    ],
+    "commonMistakes": [
+      "Flaring the elbows out wide.",
+      "Using shoulder/chest momentum to push the weight down."
+    ],
+    "alternatives": [],
+    "tags": [
+      "triceps",
+      "cable",
+      "isolation",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_TRICEPS_018",
+    "name": "Straight Bar Cable Pushdown",
+    "bodyParts": [
+      "Triceps"
+    ],
+    "targetMuscles": [
+      "Triceps Brachii Lateral Head"
+    ],
+    "secondaryMuscles": [
+      "Anterior Deltoid",
+      "Pectoralis Major"
+    ],
+    "equipments": [
+      "Cable"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Extension",
+    "forceType": "Push",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand facing the cable machine, holding the handle/rope at chest height.",
+      "Pin your elbows to your sides and brace your core.",
+      "Push the cable down by extending your elbows until your arms are straight.",
+      "Slowly allow the cable to return to the starting position."
+    ],
+    "tips": [
+      "Focus on moving only the forearm; keep your shoulder and upper arm still.",
+      "Squeeze the triceps hard at full extension."
+    ],
+    "commonMistakes": [
+      "Flaring the elbows out wide.",
+      "Using shoulder/chest momentum to push the weight down."
+    ],
+    "alternatives": [],
+    "tags": [
+      "triceps",
+      "cable",
+      "isolation",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_TRICEPS_019",
+    "name": "V-Bar Triceps Pushdown",
+    "bodyParts": [
+      "Triceps"
+    ],
+    "targetMuscles": [
+      "Triceps Brachii Lateral Head"
+    ],
+    "secondaryMuscles": [
+      "Anterior Deltoid",
+      "Pectoralis Major"
+    ],
+    "equipments": [
+      "Cable"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Extension",
+    "forceType": "Push",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Stand facing the cable machine, holding the handle/rope at chest height.",
+      "Pin your elbows to your sides and brace your core.",
+      "Push the cable down by extending your elbows until your arms are straight.",
+      "Slowly allow the cable to return to the starting position."
+    ],
+    "tips": [
+      "Focus on moving only the forearm; keep your shoulder and upper arm still.",
+      "Squeeze the triceps hard at full extension."
+    ],
+    "commonMistakes": [
+      "Flaring the elbows out wide.",
+      "Using shoulder/chest momentum to push the weight down."
+    ],
+    "alternatives": [],
+    "tags": [
+      "triceps",
+      "cable",
+      "isolation",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_TRICEPS_020",
+    "name": "Cable Overhead Triceps Extension",
+    "bodyParts": [
+      "Triceps"
+    ],
+    "targetMuscles": [
+      "Triceps Brachii Long Head"
+    ],
+    "secondaryMuscles": [
+      "Anterior Deltoid",
+      "Pectoralis Major"
+    ],
+    "equipments": [
+      "Cable"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Extension",
+    "forceType": "Push",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the cable overhead triceps extension.",
+      "Keep your upper arms locked and stationary next to your body/head.",
+      "Extend your elbows to press/push the load until your arms are straight.",
+      "Slowly return to the starting position, maintaining tension."
+    ],
+    "tips": [
+      "Focus on moving only the forearm; keep your shoulder and upper arm still.",
+      "Squeeze the triceps hard at full extension."
+    ],
+    "commonMistakes": [
+      "Flaring the elbows out wide.",
+      "Using shoulder/chest momentum to push the weight down."
+    ],
+    "alternatives": [],
+    "tags": [
+      "triceps",
+      "cable",
+      "isolation",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_TRICEPS_021",
+    "name": "Rope Overhead Triceps Extension",
+    "bodyParts": [
+      "Triceps"
+    ],
+    "targetMuscles": [
+      "Triceps Brachii Long Head"
+    ],
+    "secondaryMuscles": [
+      "Anterior Deltoid",
+      "Pectoralis Major"
+    ],
+    "equipments": [
+      "Cable"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Extension",
+    "forceType": "Push",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the rope overhead triceps extension.",
+      "Keep your upper arms locked and stationary next to your body/head.",
+      "Extend your elbows to press/push the load until your arms are straight.",
+      "Slowly return to the starting position, maintaining tension."
+    ],
+    "tips": [
+      "Focus on moving only the forearm; keep your shoulder and upper arm still.",
+      "Squeeze the triceps hard at full extension."
+    ],
+    "commonMistakes": [
+      "Flaring the elbows out wide.",
+      "Using shoulder/chest momentum to push the weight down."
+    ],
+    "alternatives": [],
+    "tags": [
+      "triceps",
+      "cable",
+      "isolation",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_TRICEPS_022",
+    "name": "Single-Arm Cable Overhead Extension",
+    "bodyParts": [
+      "Triceps"
+    ],
+    "targetMuscles": [
+      "Triceps Brachii Long Head"
+    ],
+    "secondaryMuscles": [
+      "Anterior Deltoid",
+      "Pectoralis Major"
+    ],
+    "equipments": [
+      "Cable"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Isolation",
+    "movementPattern": "Extension",
+    "forceType": "Push",
+    "mechanic": "Isolation",
+    "isUnilateral": true,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the single-arm cable overhead extension.",
+      "Keep your upper arms locked and stationary next to your body/head.",
+      "Extend your elbows to press/push the load until your arms are straight.",
+      "Slowly return to the starting position, maintaining tension."
+    ],
+    "tips": [
+      "Focus on moving only the forearm; keep your shoulder and upper arm still.",
+      "Squeeze the triceps hard at full extension."
+    ],
+    "commonMistakes": [
+      "Flaring the elbows out wide.",
+      "Using shoulder/chest momentum to push the weight down."
+    ],
+    "alternatives": [],
+    "tags": [
+      "triceps",
+      "cable",
+      "isolation",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_TRICEPS_023",
+    "name": "Cross-Body Cable Triceps Extension",
+    "bodyParts": [
+      "Triceps"
+    ],
+    "targetMuscles": [
+      "Triceps Brachii Lateral Head"
+    ],
+    "secondaryMuscles": [
+      "Anterior Deltoid",
+      "Pectoralis Major"
+    ],
+    "equipments": [
+      "Cable"
+    ],
+    "difficulty": "Advanced",
+    "exerciseType": "Isolation",
+    "movementPattern": "Extension",
+    "forceType": "Push",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the cross-body cable triceps extension.",
+      "Keep your upper arms locked and stationary next to your body/head.",
+      "Extend your elbows to press/push the load until your arms are straight.",
+      "Slowly return to the starting position, maintaining tension."
+    ],
+    "tips": [
+      "Focus on moving only the forearm; keep your shoulder and upper arm still.",
+      "Squeeze the triceps hard at full extension."
+    ],
+    "commonMistakes": [
+      "Flaring the elbows out wide.",
+      "Using shoulder/chest momentum to push the weight down."
+    ],
+    "alternatives": [],
+    "tags": [
+      "triceps",
+      "cable",
+      "isolation",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 6,
+      "recoveryHours": 48,
+      "skillLevel": 3,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_TRICEPS_024",
+    "name": "Machine Triceps Extension",
+    "bodyParts": [
+      "Triceps"
+    ],
+    "targetMuscles": [
+      "Triceps Brachii"
+    ],
+    "secondaryMuscles": [
+      "Anterior Deltoid",
+      "Pectoralis Major"
+    ],
+    "equipments": [
+      "Machine"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Isolation",
+    "movementPattern": "Extension",
+    "forceType": "Push",
+    "mechanic": "Isolation",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the machine triceps extension.",
+      "Keep your upper arms locked and stationary next to your body/head.",
+      "Extend your elbows to press/push the load until your arms are straight.",
+      "Slowly return to the starting position, maintaining tension."
+    ],
+    "tips": [
+      "Focus on moving only the forearm; keep your shoulder and upper arm still.",
+      "Squeeze the triceps hard at full extension."
+    ],
+    "commonMistakes": [
+      "Flaring the elbows out wide.",
+      "Using shoulder/chest momentum to push the weight down."
+    ],
+    "alternatives": [],
+    "tags": [
+      "triceps",
+      "machine",
+      "isolation",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Medium",
+      "spineLoad": "Low",
+      "recommendedRest": 60
+    }
+  },
+  {
+    "exerciseId": "EX_TRICEPS_025",
+    "name": "Dip Machine Triceps Press",
+    "bodyParts": [
+      "Triceps"
+    ],
+    "targetMuscles": [
+      "Triceps Brachii"
+    ],
+    "secondaryMuscles": [
+      "Anterior Deltoid",
+      "Pectoralis Major"
+    ],
+    "equipments": [
+      "Machine"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Decline Push",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": false,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the dip machine triceps press.",
+      "Keep your upper arms locked and stationary next to your body/head.",
+      "Extend your elbows to press/push the load until your arms are straight.",
+      "Slowly return to the starting position, maintaining tension."
+    ],
+    "tips": [
+      "Focus on moving only the forearm; keep your shoulder and upper arm still.",
+      "Squeeze the triceps hard at full extension."
+    ],
+    "commonMistakes": [
+      "Flaring the elbows out wide.",
+      "Using shoulder/chest momentum to push the weight down."
+    ],
+    "alternatives": [],
+    "tags": [
+      "triceps",
+      "machine",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_TRICEPS_026",
+    "name": "Bench Dip",
+    "bodyParts": [
+      "Triceps"
+    ],
+    "targetMuscles": [
+      "Triceps Brachii"
+    ],
+    "secondaryMuscles": [
+      "Anterior Deltoid",
+      "Pectoralis Major"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Decline Push",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Support your bodyweight on the bars or edge of a bench.",
+      "Keep your body upright to keep focus on the triceps.",
+      "Lower your body by bending at the elbows until they form a 90-degree angle.",
+      "Push back up to the starting position by extending your elbows."
+    ],
+    "tips": [
+      "Avoid leaning forward too much, as this shifts tension to the chest."
+    ],
+    "commonMistakes": [
+      "Flaring the elbows out wide.",
+      "Using shoulder/chest momentum to push the weight down."
+    ],
+    "alternatives": [],
+    "tags": [
+      "triceps",
+      "bodyweight",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_TRICEPS_027",
+    "name": "Parallel Bar Dip",
+    "bodyParts": [
+      "Triceps"
+    ],
+    "targetMuscles": [
+      "Triceps Brachii"
+    ],
+    "secondaryMuscles": [
+      "Anterior Deltoid",
+      "Pectoralis Major"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Decline Push",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Support your bodyweight on the bars or edge of a bench.",
+      "Keep your body upright to keep focus on the triceps.",
+      "Lower your body by bending at the elbows until they form a 90-degree angle.",
+      "Push back up to the starting position by extending your elbows."
+    ],
+    "tips": [
+      "Avoid leaning forward too much, as this shifts tension to the chest."
+    ],
+    "commonMistakes": [
+      "Flaring the elbows out wide.",
+      "Using shoulder/chest momentum to push the weight down."
+    ],
+    "alternatives": [],
+    "tags": [
+      "triceps",
+      "bodyweight",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_TRICEPS_028",
+    "name": "Weighted Dip",
+    "bodyParts": [
+      "Triceps"
+    ],
+    "targetMuscles": [
+      "Triceps Brachii"
+    ],
+    "secondaryMuscles": [
+      "Anterior Deltoid",
+      "Pectoralis Major"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Advanced",
+    "exerciseType": "Compound",
+    "movementPattern": "Decline Push",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Support your bodyweight on the bars or edge of a bench.",
+      "Keep your body upright to keep focus on the triceps.",
+      "Lower your body by bending at the elbows until they form a 90-degree angle.",
+      "Push back up to the starting position by extending your elbows."
+    ],
+    "tips": [
+      "Avoid leaning forward too much, as this shifts tension to the chest."
+    ],
+    "commonMistakes": [
+      "Flaring the elbows out wide.",
+      "Using shoulder/chest momentum to push the weight down."
+    ],
+    "alternatives": [],
+    "tags": [
+      "triceps",
+      "bodyweight",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 6,
+      "recoveryHours": 48,
+      "skillLevel": 3,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_TRICEPS_029",
+    "name": "Assisted Dip",
+    "bodyParts": [
+      "Triceps"
+    ],
+    "targetMuscles": [
+      "Triceps Brachii"
+    ],
+    "secondaryMuscles": [
+      "Anterior Deltoid",
+      "Pectoralis Major"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "exerciseType": "Compound",
+    "movementPattern": "Decline Push",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Support your bodyweight on the bars or edge of a bench.",
+      "Keep your body upright to keep focus on the triceps.",
+      "Lower your body by bending at the elbows until they form a 90-degree angle.",
+      "Push back up to the starting position by extending your elbows."
+    ],
+    "tips": [
+      "Avoid leaning forward too much, as this shifts tension to the chest."
+    ],
+    "commonMistakes": [
+      "Flaring the elbows out wide.",
+      "Using shoulder/chest momentum to push the weight down."
+    ],
+    "alternatives": [],
+    "tags": [
+      "triceps",
+      "bodyweight",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 2,
+      "recoveryHours": 24,
+      "skillLevel": 1,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  },
+  {
+    "exerciseId": "EX_TRICEPS_030",
+    "name": "Diamond Push-Up",
+    "bodyParts": [
+      "Triceps"
+    ],
+    "targetMuscles": [
+      "Triceps Brachii"
+    ],
+    "secondaryMuscles": [
+      "Anterior Deltoid",
+      "Pectoralis Major"
+    ],
+    "equipments": [
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "exerciseType": "Compound",
+    "movementPattern": "Horizontal Push",
+    "forceType": "Push",
+    "mechanic": "Compound",
+    "isUnilateral": false,
+    "isBodyweight": true,
+    "gifUrl": "",
+    "videoUrl": "",
+    "instructions": [
+      "Setup correctly for the diamond push-up.",
+      "Keep your upper arms locked and stationary next to your body/head.",
+      "Extend your elbows to press/push the load until your arms are straight.",
+      "Slowly return to the starting position, maintaining tension."
+    ],
+    "tips": [
+      "Focus on moving only the forearm; keep your shoulder and upper arm still.",
+      "Squeeze the triceps hard at full extension."
+    ],
+    "commonMistakes": [
+      "Flaring the elbows out wide.",
+      "Using shoulder/chest momentum to push the weight down."
+    ],
+    "alternatives": [],
+    "tags": [
+      "triceps",
+      "bodyweight",
+      "compound",
+      "push"
+    ],
+    "ai": {
+      "fatigueScore": 4,
+      "recoveryHours": 36,
+      "skillLevel": 2,
+      "jointStress": "Low",
+      "spineLoad": "Low",
+      "recommendedRest": 90
+    }
+  }
+]

@@ -1,0 +1,186 @@
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model User {
+  id           String    @id @default(cuid())
+  email        String    @unique
+  passwordHash String
+  name         String
+  role         String    @default("USER") // "USER" | "ADMIN"
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+
+  profile      Profile?
+  workouts     WorkoutSession[]
+  templates    WorkoutTemplate[]
+  stepLogs     DailyStepLog[]
+  foodLogs     FoodLog[]
+  savedMeals   SavedMeal[]
+  measurements MeasurementLog[]
+  prs          PersonalRecord[]
+}
+
+model Profile {
+  id               String   @id @default(cuid())
+  userId           String   @unique
+  user             User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  height           Float    @default(175)
+  weight           Float    @default(70)
+  heightUnit       String   @default("cm")
+  weightUnit       String   @default("kg")
+  fitnessGoal      String   @default("General")
+  gender           String   @default("Male")
+  avatarUrl        String?  @db.LongText
+  coachName        String   @default("GymBro AI")
+  coachPersonality String   @default("Casual")
+  gymName          String?  @db.Text
+  gymLatitude      Float?
+  gymLongitude     Float?
+  gymRadiusMeters  Float    @default(100)
+  dailyStepGoal    Int      @default(10000)
+  dailyCalorieGoal Int      @default(2200)
+  weeklyPlannerJson String? @db.Text
+  goalsJson        String?  @db.LongText
+  bodyWeightLogsJson String? @db.LongText
+  unlockedAchievementsJson String? @db.Text
+  customExercisesJson String? @db.LongText
+  isCompleted      Boolean  @default(true)
+  updatedAt        DateTime @updatedAt
+}
+
+model WorkoutSession {
+  id              String   @id @default(cuid())
+  userId          String
+  user            User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  templateId      String?
+  name            String
+  startedAt       DateTime
+  endedAt         DateTime
+  durationSeconds Int
+  exercisesJson   String   @db.LongText // Serialized JSON of exercises & sets
+  notes           String?  @db.Text
+  isCompleted     Boolean  @default(true)
+  createdAt       DateTime @default(now())
+}
+
+model WorkoutTemplate {
+  id             String   @id @default(cuid())
+  userId         String?  // null if global official preset
+  user           User?    @relation(fields: [userId], references: [id], onDelete: Cascade)
+  name           String
+  description    String?  @db.Text
+  exercisesJson  String   @db.LongText // Serialized JSON of template exercises & target sets
+  isGlobalPreset Boolean  @default(false)
+  createdAt      DateTime @default(now())
+}
+
+model PersonalRecord {
+  id                 String   @id @default(cuid())
+  userId             String
+  user               User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  exerciseId         String
+  exerciseName       String
+  weight             Float
+  reps               Int
+  estimatedOneRepMax Float
+  date               String
+}
+
+model DailyStepLog {
+  id              String   @id @default(cuid())
+  userId          String
+  user            User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  date            String   // YYYY-MM-DD
+  steps           Int
+  goal            Int
+  distanceKm      Float
+  caloriesBurned  Int
+  activeMinutes   Int
+  hourlyStepsJson String?  @db.Text
+
+  @@unique([userId, date])
+}
+
+model FoodLog {
+  id          String   @id @default(cuid())
+  userId      String
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  date        String   // YYYY-MM-DD
+  mealType    String   // "Breakfast" | "Lunch" | "Dinner" | "Snack"
+  foodName    String
+  portionSize String?
+  calories    Int
+  protein     Int
+  carbs       Int
+  fat         Int
+  healthScore Float?
+  imageUrl    String?  @db.LongText
+  createdAt   DateTime @default(now())
+}
+
+model SavedMeal {
+  id          String   @id @default(cuid())
+  userId      String
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  name        String
+  mealType    String
+  portionSize String?
+  calories    Int
+  protein     Int
+  carbs       Int
+  fat         Int
+}
+
+model MeasurementLog {
+  id       String  @id @default(cuid())
+  userId   String
+  user     User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+  date     String
+  weight   Float?
+  bodyFat  Float?
+  neck     Float?
+  shoulder Float?
+  chest    Float?
+  waist    Float?
+  hips     Float?
+  bicep    Float?
+  thigh    Float?
+  calf     Float?
+}
+
+model SystemConfig {
+  key         String   @id
+  value       String   @db.LongText
+  description String?  @db.Text
+  updatedAt   DateTime @updatedAt
+}
+
+model GlobalExercise {
+  id                   String   @id @default(cuid())
+  exerciseId           String   @unique
+  name                 String
+  category             String
+  bodyPartsJson        String   @db.Text
+  targetMusclesJson    String   @db.Text
+  secondaryMusclesJson String   @db.Text
+  equipmentsJson       String   @db.Text
+  equipment            String
+  difficulty           String   @default("Intermediate")
+  exerciseType         String   @default("Compound")
+  isUnilateral         Boolean  @default(false)
+  isBodyweight         Boolean  @default(false)
+  gifUrl               String   @db.Text
+  videoUrl             String?  @db.Text
+  instructionsJson     String   @db.LongText
+  tipsJson             String   @db.Text
+  tagsJson             String   @db.Text
+  createdAt            DateTime @default(now())
+  updatedAt            DateTime @updatedAt
+}
+
